@@ -94,7 +94,12 @@ export function InitialTile({ l, className = "" }: { l: Pick<Listing, "name" | "
     .join("");
   return (
     <div className={`flex items-center justify-center ${className}`} style={{ background: bg, color: fg }} aria-hidden>
-      <span className="text-[1.6em] font-semibold tracking-[-0.04em]">{initials}</span>
+      {/* Drawn as a mark, not text: it is a monogram standing in for a logo. */}
+      <svg viewBox="0 0 100 100" className="h-[62%] w-[62%]">
+        <text x="50" y="50" dominantBaseline="central" textAnchor="middle" fontSize="46" fontWeight="600" letterSpacing="-2" fill="currentColor">
+          {initials}
+        </text>
+      </svg>
     </div>
   );
 }

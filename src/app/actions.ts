@@ -271,3 +271,28 @@ export async function setListingAdmin(fd: FormData) {
   else insert("overrides", { id, patch });
   revalidatePath("/admin");
 }
+
+// One action per button: a submit button's name/value is not reliably passed
+// to a server action, so each decision has its own entry point.
+const withDecision = (fn: (fd: FormData) => Promise<void>, decision: string) => async (fd: FormData) => {
+  fd.set("decision", decision);
+  await fn(fd);
+};
+export async function approveSubmission(fd: FormData) {
+  await withDecision(moderateSubmission, "approve")(fd);
+}
+export async function rejectSubmission(fd: FormData) {
+  await withDecision(moderateSubmission, "reject")(fd);
+}
+export async function publishReview(fd: FormData) {
+  await withDecision(moderateReview, "approve")(fd);
+}
+export async function removeReview(fd: FormData) {
+  await withDecision(moderateReview, "reject")(fd);
+}
+export async function markReportFixed(fd: FormData) {
+  await withDecision(resolveReport, "resolve")(fd);
+}
+export async function dismissReport(fd: FormData) {
+  await withDecision(resolveReport, "dismiss")(fd);
+}

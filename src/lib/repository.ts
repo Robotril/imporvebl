@@ -10,7 +10,7 @@ import { read, storeVersion } from "./store";
 
 export const includeSampleData = process.env.INCLUDE_SAMPLE_DATA !== "false";
 
-let memo: { v: number; rows: Listing[] } | null = null;
+let memo: { v: string; rows: Listing[] } | null = null;
 
 export function allListings(): Listing[] {
   const v = storeVersion();

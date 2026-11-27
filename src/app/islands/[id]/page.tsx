@@ -16,10 +16,6 @@ import { searchHref } from "@/lib/format";
 
 type P = { params: Promise<{ id: string }> };
 
-export function generateStaticParams() {
-  return islands.map((i) => ({ id: i.id }));
-}
-
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const i = islandById.get((await params).id);
   if (!i) return {};

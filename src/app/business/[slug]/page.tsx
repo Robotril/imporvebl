@@ -9,7 +9,7 @@ import ResultCard, { OpenBadge } from "@/components/ResultCard";
 import TrackLink from "@/components/TrackLink";
 import ViewBeacon from "@/components/ViewBeacon";
 import { ClaimForm, ReportForm, ReviewForm } from "@/components/forms";
-import { InitialTile, Notice, SponsoredLabel, StarRow, Stars, TrustBadge } from "@/components/ui";
+import { Notice, SponsoredLabel, StarRow, Stars, TrustBadge } from "@/components/ui";
 import { allListings, approvedReviews, displayRating, listingBySlug } from "@/lib/repository";
 import { getSession } from "@/lib/session";
 import { openState, formatTime } from "@/lib/search/hours";
@@ -178,10 +178,14 @@ export default async function BusinessPage({ params }: P) {
           </div>
 
           <aside className="space-y-8 lg:col-span-5">
-            <div className="relative aspect-[4/3] overflow-hidden bank">
-              {l.photo ? <Image src={l.photo} alt={`${l.name}`} fill sizes="40vw" className="object-cover" priority /> : <InitialTile l={l} className="h-full w-full text-[72px]" />}
-            </div>
-            {l.photoCredit && <p className="-mt-6 text-small text-muted">{l.photoCredit}</p>}
+            {l.photo && (
+              <div>
+                <div className="relative aspect-[4/3] overflow-hidden bank">
+                  <Image src={l.photo} alt={l.name} fill sizes="40vw" className="object-cover" priority />
+                </div>
+                {l.photoCredit && <p className="mt-2 text-small text-muted">{l.photoCredit}</p>}
+              </div>
+            )}
 
             <div className="bg-paper p-6">
               <h2 className="text-[22px] tracking-[-0.02em]">Location</h2>

@@ -37,7 +37,7 @@ const EXPERIENCES = [
   { key: "exp-pigs", title: "Swim with the pigs of Big Major Cay", q: "swimming pigs tour", island: "exuma" },
   { key: "exp-bluehole", title: "Look down into a blue hole", q: "blue hole", island: "" },
   { key: "exp-pinksand", title: "Walk three miles of pink sand", q: "pink sand beach", island: "eleuthera-harbour-island" },
-  { key: "exp-junkanoo", title: "Hear Junkanoo on Bay Street", q: "junkanoo", island: "nassau-paradise-island" },
+  { key: "exp-sunset", title: "Watch the sun go down from a quiet cay", q: "sunset cruise", island: "exuma" },
 ];
 
 const WORD_TILES: [string, string][] = [
@@ -86,19 +86,19 @@ export default async function Home() {
             {/* The motif at full scale: the bank's curved edge, holding the shallows seen from the air. */}
             <div className="relative -mr-[var(--gutter)] h-[46svh] lg:col-span-4 lg:h-[min(78svh,820px)]" data-reveal style={{ ["--i" as string]: 2 }}>
               <div className="absolute inset-0 overflow-hidden bg-bank bank">
-                {hero && <Image src={hero.src} alt={hero.alt} fill priority sizes="(min-width:1024px) 42vw, 100vw" className="drift object-cover" />}
+                {hero && <Image src={hero.src} alt={hero.alt} fill priority sizes="(min-width:1024px) 42vw, 100vw" className="drift object-cover" style={{ objectPosition: hero.position }} />}
               </div>
             </div>
           </div>
 
           {/* Category tabs: eight front doors, folder-style */}
           <nav aria-label="Popular categories" className="frame relative z-10">
-            <ul className="no-scrollbar -mx-[var(--gutter)] flex gap-1.5 overflow-x-auto px-[var(--gutter)] pb-0 lg:mx-0 lg:grid lg:grid-cols-8 lg:px-0">
+            <ul className="grid grid-cols-2 gap-1.5 sm:grid-cols-4 lg:grid-cols-8">
               {homeCategories.map((c, i) => (
-                <li key={c.id} className="flex-none lg:flex-1">
+                <li key={c.id}>
                   <Link
                     href={searchHref(c.q)}
-                    className="lift flex h-[92px] min-w-[150px] flex-col justify-between px-4 py-3 text-ink bank-sm"
+                    className="lift flex h-[92px] flex-col justify-between px-4 py-3 text-ink bank-sm"
                     style={{ background: TAB_TONES[i] }}
                   >
                     <span className="text-[17px] font-semibold leading-tight tracking-[-0.02em]">{c.label}</span>
@@ -131,7 +131,7 @@ export default async function Home() {
                 ))}
               </ul>
             </div>
-            <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:col-span-8">
+            <ul className="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:col-span-8">
               {d.popular.map((l, i) => {
                 const r = d.rating(l);
                 return (
@@ -173,7 +173,7 @@ export default async function Home() {
               rows={featuredIslandIds.map((id) => {
                 const i = islandById.get(id)!;
                 const p = islandPhoto(id);
-                return { id, name: i.name, character: i.character, count: d.countByIsland.get(id) ?? 0, photo: p ? { src: p.src, alt: p.alt } : undefined };
+                return { id, name: i.name, character: i.character, count: d.countByIsland.get(id) ?? 0, photo: p ? { src: p.src, alt: p.alt, position: p.position } : undefined };
               })}
             />
           </div>
@@ -243,7 +243,8 @@ export default async function Home() {
                       {p && <Image src={p.src} alt={p.alt} fill sizes="(min-width:1024px) 24vw, 50vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />}
                     </div>
                     <h3 className="mt-5 text-[24px] leading-tight tracking-[-0.03em] group-hover:text-bank-ink">{e.title}</h3>
-                    <p className="mt-1 text-[16px] text-muted">{e.island ? islandById.get(e.island)!.name : "Andros, Long Island & Eleuthera"}</p>
+                    <p className="mt-1 text-[16px] text-muted">{e.island ? islandById.get(e.island)!.name : "Long Island, Andros & Eleuthera"}</p>
+                    {p && <p className="mt-1 text-small text-muted">Photo: {p.credit}</p>}
                   </Link>
                 );
               })}
@@ -261,7 +262,7 @@ export default async function Home() {
               <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-5 max-w-sm text-[18px]">
                 The festivals and regattas the islands plan their year around. Dates move each year, so we show the usual timing.
               </p>
-              <Link href="/events" className="link mt-6 inline-block text-[17px] font-medium" data-reveal>
+              <Link href="/events" className="link mt-6 hidden text-[17px] font-medium lg:inline-block" data-reveal>
                 All events
               </Link>
             </div>
@@ -271,7 +272,7 @@ export default async function Home() {
                   <span className="text-[34px] font-semibold leading-none tracking-[-0.04em] sm:text-[44px]">{MONTHS[e.month]}</span>
                   <div>
                     <h3 className="text-[22px] tracking-[-0.025em]">{e.name}</h3>
-                    <p className="mt-1 text-[16px]">{e.description}</p>
+                    <p className="mt-1 max-w-[62ch] text-[16px]">{e.description}</p>
                     <p className="mt-2 text-small text-muted">
                       {e.when} · {e.settlement}, {islandById.get(e.islandId)!.short}
                     </p>
@@ -282,6 +283,9 @@ export default async function Home() {
                 </li>
               ))}
             </ol>
+            <Link href="/events" className="link text-[17px] font-medium lg:hidden">
+              All events
+            </Link>
           </div>
         </section>
 
@@ -358,13 +362,13 @@ export default async function Home() {
                 Popular searches
               </h2>
             </li>
-            {d.searches.slice(0, 11).map((q, i) => {
+            {d.searches.slice(0, 7).map((q, i) => {
               const [bg, fg] = WORD_TILES[(i + 1) % WORD_TILES.length];
               return (
                 <li key={q}>
                   <Link href={searchHref(q)} className="group flex aspect-square flex-col justify-between p-5 transition-[filter] duration-200 hover:brightness-95 md:p-8" style={{ background: bg, color: fg }} data-reveal>
                     <span className="bank-bullet text-[28px] transition-transform duration-300 group-hover:rotate-90" aria-hidden />
-                    <span className="text-[clamp(22px,2.6vw,42px)] font-semibold leading-[1] tracking-[-0.04em]">{q}</span>
+                    <span className="text-[clamp(20px,2.2vw,34px)] font-semibold leading-[1.05] tracking-[-0.035em]">{q}</span>
                   </Link>
                 </li>
               );
@@ -373,7 +377,7 @@ export default async function Home() {
         </section>
 
         {/* ── Close: the action tile ───────────────────────────── */}
-        <section className="py-28 md:py-36" aria-labelledby="cta-h">
+        <section className="pb-20 pt-28 md:pt-36 lg:pb-0" aria-labelledby="cta-h">
           <div className="grid grid-cols-2 gap-2 md:grid-cols-12">
             <div className="col-span-2 order-1 flex min-h-[300px] flex-col justify-center bg-bank p-8 text-ocean md:col-span-8 md:col-start-3 md:min-h-[380px] md:p-12 bank">
               <h2 id="cta-h" className="text-[clamp(30px,3.4vw,52px)] leading-[1]">

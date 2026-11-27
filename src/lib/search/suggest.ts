@@ -61,8 +61,12 @@ export function suggest(listings: Listing[], raw: string, opts: { island?: strin
     for (const p of [c.plural, c.name, ...c.synonyms]) best = Math.max(best, prefixScore(p, qq), prefixScore(p, lastFixed) * 0.8);
     if (best > 0) {
       const weight = c.audience[audience];
-      out.push({ type: "category", label: islandShort ? `${c.plural} in ${islandShort}` : c.plural, q: c.plural.toLowerCase(), island: opts.island, s: best * 2 + weight, detail: "Category" });
+      out.push({ type: "category", label: islandShort ? `${c.plural} in ${islandShort}` : c.plural, q: c.plural.toLowerCase(), island: opts.island, s: best * 2 + weight, detail: "Category", raw: best } as Suggestion & { s: number });
     }
+  }
+  // Typo-tolerant category matches only when nothing matches the prefix as typed.
+  if (out.some((x) => (x as { raw?: number }).raw! >= 1.6)) {
+    for (let i = out.length - 1; i >= 0; i--) if ((out[i] as { raw?: number }).raw! < 1.6) out.splice(i, 1);
   }
   for (const i of islands) {
     const best = Math.max(prefixScore(i.name, qq), ...i.aliases.map((a) => prefixScore(a, qq)), prefixScore(i.name, lastFixed) * 0.9);
@@ -91,6 +95,7 @@ export function suggest(listings: Listing[], raw: string, opts: { island?: strin
   const mixed = [...take("category", 3), ...take("place", 2), ...take("business", 3), ...take("popular", 2)].sort((a, b) => b.s - a.s);
   return mixed.slice(0, 8).map(({ s: _s, ...x }) => {
     void _s;
+    delete (x as { raw?: number }).raw;
     return x;
   });
 }

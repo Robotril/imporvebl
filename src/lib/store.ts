@@ -29,8 +29,18 @@ function resolveDir(): string {
 }
 
 let dir: string | null = null;
-const cache = new Map<Collection, unknown[]>();
-let version = 0;
+// Cached rows per collection, keyed by the file's mtime so that every module
+// instance (Next may load this file separately for pages and server actions)
+// sees writes made by the others.
+const cache = new Map<Collection, { mtime: number; rows: unknown[] }>();
+
+function mtimeOf(c: Collection): number {
+  try {
+    return fs.statSync(file(c)).mtimeMs;
+  } catch {
+    return 0;
+  }
+}
 
 // High-volume logs are append-only JSON Lines; everything else is a JSON array.
 const APPEND_ONLY = new Set<Collection>(["searches", "events"]);
@@ -42,8 +52,51 @@ function file(c: Collection) {
   return path.join(dir, APPEND_ONLY.has(c) ? `${c}.jsonl` : `${c}.json`);
 }
 
+// For append-only logs, remember how many bytes were parsed and read only the tail.
+const offsets = new Map<Collection, number>();
+
+function readAppendOnly<T>(c: Collection): T[] {
+  const hit = cache.get(c);
+  const rows = (hit?.rows ?? []) as T[];
+  let size = 0;
+  try {
+    size = fs.statSync(file(c)).size;
+  } catch {
+    return rows;
+  }
+  const from = offsets.get(c) ?? 0;
+  if (size < from) {
+    offsets.set(c, 0);
+    cache.delete(c);
+    return readAppendOnly<T>(c);
+  }
+  if (size > from) {
+    const fd = fs.openSync(file(c), "r");
+    const buf = Buffer.alloc(size - from);
+    fs.readSync(fd, buf, 0, buf.length, from);
+    fs.closeSync(fd);
+    const text = buf.toString("utf8");
+    const end = text.lastIndexOf("\n") + 1; // only complete lines
+    for (const line of text.slice(0, end).split("\n")) {
+      if (!line) continue;
+      try {
+        rows.push(JSON.parse(line) as T);
+      } catch {
+        /* skip a corrupt line */
+      }
+    }
+    offsets.set(c, from + Buffer.byteLength(text.slice(0, end)));
+    if (rows.length > 50000) rows.splice(0, rows.length - 50000);
+  }
+  cache.set(c, { mtime: 0, rows });
+  return rows;
+}
+
 export function read<T>(c: Collection): T[] {
-  if (cache.has(c)) return cache.get(c) as T[];
+  if (APPEND_ONLY.has(c)) return readAppendOnly<T>(c);
+  const mtime = mtimeOf(c);
+  const hit = cache.get(c);
+  if (hit && hit.mtime === mtime) return hit.rows as T[];
   let rows: T[] = [];
   try {
     const raw = fs.readFileSync(file(c), "utf8");
@@ -62,26 +115,24 @@ export function read<T>(c: Collection): T[] {
   } catch {
     rows = [];
   }
-  cache.set(c, rows);
+  cache.set(c, { mtime, rows });
   return rows;
 }
 
 function write<T>(c: Collection, rows: T[]) {
-  cache.set(c, rows);
-  if (AFFECTS_INDEX.has(c)) version += 1;
   const f = file(c);
-  const tmp = `${f}.${process.pid}.tmp`;
+  const tmp = `${f}.${process.pid}.${Date.now()}.tmp`;
   fs.writeFileSync(tmp, JSON.stringify(rows, null, 2));
   fs.renameSync(tmp, f);
+  cache.set(c, { mtime: mtimeOf(c), rows });
 }
 
 export function insert<T extends object>(c: Collection, row: T & { id?: string }): T & { id: string } {
   const rows = read<T & { id: string }>(c);
   const withId = { ...row, id: row.id ?? crypto.randomUUID() } as T & { id: string };
   if (APPEND_ONLY.has(c)) {
-    rows.push(withId);
-    if (rows.length > 50000) rows.splice(0, rows.length - 50000);
     fs.appendFileSync(file(c), JSON.stringify(withId) + "\n");
+    readAppendOnly(c); // picks up this row (and any written by other instances)
     return withId;
   }
   rows.push(withId);
@@ -106,7 +157,7 @@ export function remove(c: Collection, id: string) {
   );
 }
 
-/** Increments whenever any collection changes; the search index rebuilds on change. */
-export function storeVersion() {
-  return version;
+/** Changes whenever a collection that affects search changes; the index rebuilds on change. */
+export function storeVersion(): string {
+  return [...AFFECTS_INDEX].map((c) => `${c}:${mtimeOf(c)}`).join("|");
 }

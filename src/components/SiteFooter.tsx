@@ -9,8 +9,8 @@ const FILLS = ["#44c2bd", "#123d61", "#8fdcd6", "#1c5078", "#44c2bd", "#f1c04f",
 
 export default function SiteFooter() {
   return (
-    <footer className="bg-ocean text-sand">
-      <div className="frame pt-20">
+    <footer className="bg-ocean pt-2 text-sand">
+      <div className="frame pt-0">
         <div className="flex h-[22svh] min-h-[150px] items-end gap-1 md:h-[34svh] md:max-h-[340px]" aria-hidden>
           {LETTERS.map((ch, i) => (
             <div key={i} className={`flex flex-1 items-end justify-center pb-[2%] ${i === 0 ? "bank-sm" : ""} ${i === LETTERS.length - 1 ? "bank" : ""}`} style={{ height: `${HEIGHTS[i]}%`, background: FILLS[i], color: FILLS[i] === "#123d61" || FILLS[i] === "#1c5078" ? "#f6f2ea" : "#0a2c4a" }}>

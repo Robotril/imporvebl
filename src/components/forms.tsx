@@ -63,7 +63,7 @@ export function ReviewForm({ listingId, signedIn, path }: { listingId: string; s
         <div className="flex gap-1" role="radiogroup" aria-label="Rating">
           {[1, 2, 3, 4, 5].map((n) => (
             <label key={n} className="cursor-pointer">
-              <input type="radio" name="rating" value={n} className="peer sr-only" checked={rating === n} onChange={() => setRating(n)} />
+              <input type="radio" name="rating" value={n} className="peer sr-only" defaultChecked={Number(s.values?.rating) === n} onChange={() => setRating(n)} ref={(el) => { if (el?.checked && rating !== n) setRating(n); }} />
               <span className={`flex h-11 w-11 items-center justify-center transition-colors peer-focus-visible:outline peer-focus-visible:outline-3 peer-focus-visible:outline-bank ${n <= rating ? "bg-gold" : "bg-sand-2"}`}>
                 <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden>
                   <path d="M8 .8l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L.8 6.1l5-.7z" fill={n <= rating ? "#1d2329" : "#545c64"} />

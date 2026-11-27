@@ -109,7 +109,7 @@ export default function SearchBox({
       }}
     >
       <div className={`flex w-full flex-col gap-2 sm:flex-row sm:gap-0 ${dark ? "" : ""}`}>
-        <div className={`relative flex flex-1 items-center bg-paper ${h}`}>
+        <div className={`relative flex w-full flex-none items-center bg-paper sm:flex-1 ${h}`}>
           <svg aria-hidden viewBox="0 0 24 24" className="ml-4 h-5 w-5 flex-none text-muted" fill="none" stroke="currentColor" strokeWidth="2">
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" />
@@ -144,7 +144,11 @@ export default function SearchBox({
               } else if (e.key === "ArrowUp") {
                 e.preventDefault();
                 setActive((a) => Math.max(-1, a - 1));
-              } else if (e.key === "Escape") setOpen(false);
+              } else if (e.key === "Escape" && open && items.length) {
+                // close the suggestions without clearing what was typed
+                e.preventDefault();
+                setOpen(false);
+              }
             }}
             className="h-full min-w-0 flex-1 bg-transparent px-3 text-[17px] text-ink placeholder:text-muted focus:outline-none md:text-lg"
           />

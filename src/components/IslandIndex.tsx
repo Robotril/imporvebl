@@ -9,7 +9,7 @@ export interface IslandRow {
   name: string;
   character: string;
   count: number;
-  photo?: { src: string; alt: string };
+  photo?: { src: string; alt: string; position?: string };
 }
 
 // Index with preview: pointing at an island brings its picture into one fixed
@@ -47,7 +47,7 @@ export default function IslandIndex({ rows }: { rows: IslandRow[] }) {
           <div className="relative aspect-[4/5] overflow-hidden bg-ocean-3 bank">
             {rows.map((r, i) =>
               r.photo ? (
-                <Image key={r.id} src={r.photo.src} alt={i === active ? r.photo.alt : ""} fill sizes="40vw" className={`object-cover transition-opacity duration-[240ms] ${i === active ? "opacity-100" : "opacity-0"}`} priority={i === 0} />
+                <Image key={r.id} src={r.photo.src} alt={i === active ? r.photo.alt : ""} fill sizes="40vw" className={`object-cover transition-opacity duration-[240ms] ${i === active ? "opacity-100" : "opacity-0"}`} style={{ objectPosition: r.photo.position }} priority={i === 0} />
               ) : null,
             )}
           </div>

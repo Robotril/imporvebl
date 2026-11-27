@@ -4,7 +4,7 @@ import { requireRole } from "@/lib/session";
 import { read } from "@/lib/store";
 import { allListings, listingById } from "@/lib/repository";
 import { coverageMatrix, searchAnalytics, staleListings } from "@/lib/analytics";
-import { moderateReview, moderateSubmission, resolveReport, setListingAdmin, signOut } from "@/app/actions";
+import { approveSubmission, dismissReport, markReportFixed, publishReview, rejectSubmission, removeReview, setListingAdmin, signOut } from "@/app/actions";
 import { categories } from "@/lib/data/categories";
 import { islandById, islands } from "@/lib/data/islands";
 import { categoryName, placeLine, searchHref } from "@/lib/format";
@@ -240,15 +240,15 @@ function Queue({ subs }: { subs: Submission[] }) {
               <div><dt className="inline text-muted">Contact: </dt><dd className="inline">{s.payload.contactName} · {s.payload.contactEmail}</dd></div>
               {s.note && <div className="sm:col-span-2"><dt className="inline text-muted">Note: </dt><dd className="inline">{s.note}</dd></div>}
             </dl>
-            <form action={moderateSubmission} className="mt-4 flex flex-wrap items-center gap-3">
+            <form action={approveSubmission} className="mt-4 flex flex-wrap items-center gap-3">
               <input type="hidden" name="id" value={s.id} />
               {s.type === "new" && (
                 <label className="flex items-center gap-2 text-[15px]">
                   <input type="checkbox" name="verified" className="h-5 w-5 accent-ocean" /> Details confirmed (mark verified)
                 </label>
               )}
-              <button name="decision" value="approve" className="btn btn-dark min-h-[42px]">Approve</button>
-              <button name="decision" value="reject" className="btn btn-quiet min-h-[42px]">Reject</button>
+              <button className="btn btn-dark min-h-[42px]">Approve</button>
+              <button formAction={rejectSubmission} className="btn btn-quiet min-h-[42px]">Reject</button>
             </form>
           </li>
         );
@@ -271,15 +271,15 @@ function Reviews({ reviews }: { reviews: (Review & { flagged?: boolean; email?: 
             <span className="tabular font-semibold">{r.rating}/5</span> {r.title && <strong className="font-semibold">{r.title}. </strong>}
             {r.body}
           </p>
-          <form action={moderateReview} className="mt-3 flex flex-wrap items-center gap-3">
+          <form action={publishReview} className="mt-3 flex flex-wrap items-center gap-3">
             <input type="hidden" name="id" value={r.id} />
             {r.receiptOffered && (
               <label className="flex items-center gap-2 text-[15px]">
                 <input type="checkbox" name="verified" className="h-5 w-5 accent-ocean" /> Receipt checked (verified visit)
               </label>
             )}
-            <button name="decision" value="approve" className="btn btn-dark min-h-[42px]">Publish</button>
-            <button name="decision" value="reject" className="btn btn-quiet min-h-[42px]">Remove</button>
+            <button className="btn btn-dark min-h-[42px]">Publish</button>
+            <button formAction={removeReview} className="btn btn-quiet min-h-[42px]">Remove</button>
           </form>
         </li>
       ))}
@@ -303,10 +303,10 @@ function Reports({ reports }: { reports: Report[] }) {
             </p>
             {r.details && <p className="mt-1 text-[16px]">{r.details}</p>}
             <p className="mt-1 text-small text-muted">{when(r.createdAt)}</p>
-            <form action={resolveReport} className="mt-3 flex gap-3">
+            <form action={markReportFixed} className="mt-3 flex gap-3">
               <input type="hidden" name="id" value={r.id} />
-              <button name="decision" value="resolve" className="btn btn-dark min-h-[42px]">Mark fixed</button>
-              <button name="decision" value="dismiss" className="btn btn-quiet min-h-[42px]">Dismiss</button>
+              <button className="btn btn-dark min-h-[42px]">Mark fixed</button>
+              <button formAction={dismissReport} className="btn btn-quiet min-h-[42px]">Dismiss</button>
             </form>
           </li>
         );
