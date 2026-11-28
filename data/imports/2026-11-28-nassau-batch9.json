@@ -1,0 +1,618 @@
+[
+  {
+    "name": "Oh Andros",
+    "categoryId": "fish-fry",
+    "subcategories": [
+      "seafood",
+      "bahamian-food"
+    ],
+    "description": "Seafood restaurant on the Arawak Cay Fish Fry strip.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Arawak Cay",
+        "lat": 25.0775,
+        "lng": -77.3605
+      }
+    ],
+    "phone": "242-326-7115",
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com, hoteles.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Twin Brothers",
+    "categoryId": "fish-fry",
+    "subcategories": [
+      "seafood",
+      "bahamian-food"
+    ],
+    "description": "The largest sit-down restaurant on the Arawak Cay Fish Fry strip, serving seafood and Bahamian dishes.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Arawak Cay",
+        "lat": 25.0774,
+        "lng": -77.361
+      }
+    ],
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasnet.com, afar.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Banana Bay",
+    "categoryId": "fish-fry",
+    "subcategories": [
+      "bahamian-food"
+    ],
+    "description": "Arawak Cay restaurant known for conch fritters and banana bread.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Arawak Cay",
+        "lat": 25.0776,
+        "lng": -77.3612
+      }
+    ],
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (hoteles.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Curly's Restaurant and Bar",
+    "categoryId": "fish-fry",
+    "subcategories": [
+      "bars",
+      "bahamian-food"
+    ],
+    "description": "Local restaurant and bar at the Arawak Cay Fish Fry, known for conch fritters and grouper fingers.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Arawak Cay",
+        "lat": 25.0773,
+        "lng": -77.3608
+      }
+    ],
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (hoteles.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Fish Central",
+    "categoryId": "fish-fry",
+    "subcategories": [
+      "seafood"
+    ],
+    "description": "Late-night local seafood spot at the Arawak Cay Fish Fry.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Arawak Cay",
+        "lat": 25.0772,
+        "lng": -77.3602
+      }
+    ],
+    "services": [],
+    "tags": [
+      "late night",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (tripadvisor.com reviews), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamian Cookin' Restaurant & Bar",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "restaurants"
+    ],
+    "description": "Downtown Bahamian kitchen serving home-style breakfast and lunch.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0765,
+        "lng": -77.341
+      }
+    ],
+    "services": [],
+    "tags": [
+      "local-food",
+      "walkable"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (Fodor's, discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "La Caverna",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Italian restaurant on West Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "West Bay Street",
+        "lat": 25.074,
+        "lng": -77.39,
+        "address": "West Bay Street"
+      }
+    ],
+    "phone": "242-601-0046",
+    "services": [],
+    "tags": [
+      "italian"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (OpenTable), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Anthony's Caribbean Grill",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "seafood"
+    ],
+    "description": "Casual restaurant at the Paradise Island Shopping Centre with seafood and takeout.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Paradise Island",
+        "lat": 25.084,
+        "lng": -77.318,
+        "address": "Paradise Island Shopping Centre"
+      }
+    ],
+    "phone": "242-363-3152",
+    "services": [],
+    "tags": [
+      "family-friendly",
+      "takeout"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (OpenTable), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamia Restaurant",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "restaurants"
+    ],
+    "description": "Bahamian restaurant on Coral Harbour Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Coral Harbour",
+        "lat": 25.0,
+        "lng": -77.46,
+        "address": "Coral Harbour Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (OpenTable), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Purity Bakery",
+    "categoryId": "grocery",
+    "subcategories": [
+      "shopping"
+    ],
+    "description": "Bakery on Market Street known for Bacardi rum cakes, breads and pastries.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.074,
+        "lng": -77.344,
+        "address": "Market Street"
+      }
+    ],
+    "phone": "242-302-3000",
+    "services": [],
+    "tags": [
+      "bakery",
+      "rum cake"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "3S Bakery",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Neighbourhood bakery on Pinedale Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Pinedale",
+        "lat": 25.055,
+        "lng": -77.355,
+        "address": "Pinedale Road"
+      }
+    ],
+    "phone": "242-328-5883",
+    "services": [],
+    "tags": [
+      "bakery",
+      "hot cross buns"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com bakery guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Swiss Pastry Shop",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Long-running pastry shop on Dowdeswell Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.075,
+        "lng": -77.34,
+        "address": "Dowdeswell Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "bakery",
+      "pastries"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com bakery guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Addiction Bakery",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Bakery in Fox Hill.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Fox Hill",
+        "lat": 25.05,
+        "lng": -77.29
+      }
+    ],
+    "services": [],
+    "tags": [
+      "bakery",
+      "cakes"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Joe Merchant's Bakery",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "Bakery café at One Particular Harbour serving coffee and fresh baked goods.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0785,
+        "lng": -77.345,
+        "address": "One Particular Harbour"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "bakery",
+      "coffee"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nassauparadiseisland.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Excel Automotive Diagnostics and Repair",
+    "categoryId": "auto-repair",
+    "subcategories": [],
+    "description": "Auto diagnostics and repair shop on Wilson Terrace.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.34,
+        "address": "Wilson Terrace"
+      }
+    ],
+    "phone": "242-433-8314",
+    "services": [],
+    "tags": [
+      "mechanic",
+      "diagnostics"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Humphrey's Auto Company",
+    "categoryId": "auto-repair",
+    "subcategories": [],
+    "description": "Auto repair and service shop at Acklins Street and Cordeaux Avenue.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.061,
+        "lng": -77.333,
+        "address": "#38 Acklins Street at Cordeaux Avenue"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "mechanic"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (humphreysautocompanylimited.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Smooth's Complete Auto",
+    "categoryId": "auto-repair",
+    "subcategories": [],
+    "description": "Auto repair and body shop on Ajax Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.058,
+        "lng": -77.34,
+        "address": "Ajax Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "mechanic",
+      "body shop"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Lewis Blue Hill Dental Centre",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Dental practice on Blue Hill Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Blue Hill Road",
+        "lat": 25.055,
+        "lng": -77.35,
+        "address": "Blue Hill Road"
+      }
+    ],
+    "phone": "242-325-0170",
+    "services": [],
+    "tags": [
+      "dentist"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "ExQuisite Dental Centre",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Dental practice at Robinson Road and Sixth Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Robinson Road",
+        "lat": 25.052,
+        "lng": -77.33,
+        "address": "Robinson Rd & Sixth St"
+      }
+    ],
+    "phone": "242-326-3368",
+    "services": [],
+    "tags": [
+      "dentist"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Walk-In Dental Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Walk-in dental clinic on Marathon Estates Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Marathon",
+        "lat": 25.052,
+        "lng": -77.32,
+        "address": "36 Marathon Estates Rd"
+      }
+    ],
+    "phone": "242-393-6588",
+    "services": [],
+    "tags": [
+      "dentist",
+      "walk-in"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Rainbow Dental Bahamas",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Dental practice at Mount Royal Avenue and Madeira Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Palmdale",
+        "lat": 25.066,
+        "lng": -77.336,
+        "address": "Mount Royal Ave & Madeira St"
+      }
+    ],
+    "phone": "242-323-1172",
+    "services": [],
+    "tags": [
+      "dentist"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasindex.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Palmdale Vet Clinic",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Veterinary clinic in Palmdale.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Palmdale",
+        "lat": 25.066,
+        "lng": -77.333
+      }
+    ],
+    "phone": "242-325-1354",
+    "services": [],
+    "tags": [
+      "vet",
+      "pets"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Vision Center",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Eye care centre at Harbour Bay Shopping Plaza on East Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harbour Bay",
+        "lat": 25.071,
+        "lng": -77.316,
+        "address": "Harbour Bay Shopping Plaza, East Bay Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "optometrist",
+      "eye exam"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasindex.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
