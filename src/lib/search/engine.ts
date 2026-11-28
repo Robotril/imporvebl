@@ -195,6 +195,12 @@ function scoreDoc(index: Index, d: Doc, u: Understanding, terms: { t: string; w:
     const m = l.categoryId === id ? 1 : d.catIds.has(id) ? 0.75 : 0;
     if (m * w > catMatch) catMatch = m * w;
   }
+  // A listing tagged with the exact word the searcher used ("accountant",
+  // "golf cart") is a category match even if it is filed under a sibling
+  // category: tags are explicit statements about what the business does.
+  if (catMatch === 0 && catWeights.size > 0 && u.allTerms.some((t) => d.fields.tags.includes(t))) {
+    catMatch = 0.6 * Math.max(...catWeights.values());
+  }
   const textExp = catMatch > 0 && expTerms.length ? bm25(index, d, expTerms).score : 0;
   const text = textBase + textExp;
   const freeHits = u.freeTerms.filter((t) => hits.has(t)).length;
