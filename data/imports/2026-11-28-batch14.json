@@ -1,0 +1,517 @@
+[
+  {
+    "name": "Nassau Block Company",
+    "categoryId": "construction",
+    "subcategories": [
+      "hardware"
+    ],
+    "description": "Concrete block maker on Gladstone Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Gladstone Road",
+        "lat": 25.02,
+        "lng": -77.4,
+        "address": "#22 Gladstone Road"
+      }
+    ],
+    "phone": "242-341-8614",
+    "services": [],
+    "tags": [
+      "building supplies",
+      "concrete block"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bidco Block",
+    "categoryId": "construction",
+    "subcategories": [
+      "hardware"
+    ],
+    "description": "Concrete products supplier in Nassau Village.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau Village",
+        "lat": 25.045,
+        "lng": -77.3
+      }
+    ],
+    "phone": "242-393-4962",
+    "services": [],
+    "tags": [
+      "building supplies",
+      "concrete block"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Block & Pre-Slab",
+    "categoryId": "construction",
+    "subcategories": [
+      "hardware"
+    ],
+    "description": "Building materials retailer on East Street South, Domingo Heights.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Domingo Heights",
+        "lat": 25.04,
+        "lng": -77.345,
+        "address": "East Street South"
+      }
+    ],
+    "phone": "242-328-8752",
+    "services": [],
+    "tags": [
+      "building supplies",
+      "concrete block",
+      "pre-slab"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "JBR Building Supplies",
+    "categoryId": "hardware",
+    "subcategories": [
+      "construction"
+    ],
+    "description": "Building supplies store on Wulff Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Wulff Road",
+        "lat": 25.058,
+        "lng": -77.326,
+        "address": "Wulff Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "building supplies",
+      "lumber"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Top Notch Builders",
+    "categoryId": "construction",
+    "subcategories": [],
+    "description": "Building contractor on Adelaide Road, established 2002.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Adelaide",
+        "lat": 25.0,
+        "lng": -77.5,
+        "address": "73 Adelaide Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "contractor",
+      "builder"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (infrapppworld.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "SMG Construction",
+    "categoryId": "construction",
+    "subcategories": [],
+    "description": "Residential and commercial construction company in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.05,
+        "lng": -77.35
+      }
+    ],
+    "phone": "242-362-5795",
+    "services": [],
+    "tags": [
+      "contractor",
+      "builder",
+      "renovation"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (houzz.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Caribbean Concrete Construction",
+    "categoryId": "construction",
+    "subcategories": [],
+    "description": "Building contractor in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.05,
+        "lng": -77.36
+      }
+    ],
+    "phone": "242-377-0114",
+    "services": [],
+    "tags": [
+      "contractor",
+      "concrete"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahama Isles Development Company",
+    "categoryId": "construction",
+    "subcategories": [],
+    "description": "Development and construction company based in Winton Meadows.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Winton Meadows",
+        "lat": 25.06,
+        "lng": -77.28
+      }
+    ],
+    "phone": "242-556-4455",
+    "services": [],
+    "tags": [
+      "developer",
+      "contractor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamastradeinfo.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Red Top Block & Cement Company",
+    "categoryId": "construction",
+    "subcategories": [
+      "hardware"
+    ],
+    "description": "Concrete products supplier in Murphy Town, Abaco.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Murphy Town",
+        "lat": 26.555,
+        "lng": -77.065
+      }
+    ],
+    "phone": "242-367-2891",
+    "services": [],
+    "tags": [
+      "building supplies",
+      "concrete block"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "HGChristie",
+    "categoryId": "real-estate",
+    "subcategories": [],
+    "description": "Real estate brokerage with an office on Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.502,
+        "lng": -76.634
+      }
+    ],
+    "phone": "242-322-1041",
+    "services": [],
+    "tags": [
+      "realtor",
+      "luxury"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (christiesrealestate.com office page), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Automall Bahamas",
+    "categoryId": "car-dealers",
+    "subcategories": [
+      "auto-repair"
+    ],
+    "description": "Car dealer group on Shirley Street selling Toyota (via Executive Motors), Suzuki, Hyundai, Daihatsu, BMW and MINI, with sales and service on Wulff Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.071,
+        "lng": -77.318,
+        "address": "Shirley Street"
+      }
+    ],
+    "phone": "242-397-1700",
+    "services": [],
+    "tags": [
+      "new cars",
+      "Toyota",
+      "BMW",
+      "Hyundai",
+      "Suzuki"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Nassau Motor Company",
+    "categoryId": "car-dealers",
+    "subcategories": [],
+    "description": "Car dealership on Shirley Street selling new Honda models.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.072,
+        "lng": -77.322,
+        "address": "Shirley Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "new cars",
+      "Honda"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bell Channel Inn",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Small hotel on King's Road, Lucaya, with an on-site restaurant.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.51,
+        "lng": -78.635,
+        "address": "Kings Road"
+      }
+    ],
+    "phone": "242-373-1053",
+    "services": [],
+    "tags": [
+      "diving"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (successfulmeetings.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Coral Beach Hotel",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Hotel on Coral Road, Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.505,
+        "lng": -78.66,
+        "address": "Coral Road"
+      }
+    ],
+    "phone": "242-373-1948",
+    "services": [],
+    "tags": [
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (successfulmeetings.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Castaways Resort & Suites",
+    "categoryId": "hotels",
+    "subcategories": [
+      "restaurants"
+    ],
+    "description": "Hotel on East Mall Drive, Freeport, with the Flamingo Restaurant and a pool bar.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.535,
+        "lng": -78.695,
+        "address": "East Mall Drive"
+      }
+    ],
+    "phone": "242-352-6682",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (successfulmeetings.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Royal Islander Hotel",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Hotel on East Mall Drive, Freeport, with a bar and lounge.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.536,
+        "lng": -78.694,
+        "address": "East Mall Drive"
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (older travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Old Bahama Bay Resort & Yacht Harbour",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas"
+    ],
+    "description": "Resort and marina on Bay Shore Road at West End, Grand Bahama.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "West End",
+        "lat": 26.69,
+        "lng": -78.98,
+        "address": "Bay Shore Road"
+      }
+    ],
+    "phone": "242-350-6500",
+    "services": [],
+    "tags": [
+      "marina",
+      "beachfront",
+      "fishing"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (travelweekly.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Pelican Bay Resort",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Hotel on Sea Horse Road at Port Lucaya with a restaurant and poolside bar.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.508,
+        "lng": -78.645,
+        "address": "Sea Horse Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "walkable",
+      "marina"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (travel guide listing), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Memories Grand Bahama Beach & Casino Resort",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "All-inclusive beach resort on Lucaya Beach.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.506,
+        "lng": -78.655
+      }
+    ],
+    "services": [],
+    "tags": [
+      "all-inclusive",
+      "casino",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (oyster.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
