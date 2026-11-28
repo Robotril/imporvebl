@@ -218,6 +218,10 @@ function scoreDoc(index: Index, d: Doc, u: Understanding, terms: { t: string; w:
     score += 14;
     why.push("Name matches");
   }
+  // Every word of the business's name is in the query ("acropolis cafe"):
+  // the searcher is asking for this place, so it beats same-category rivals.
+  const query = new Set(u.allTerms);
+  if (d.fields.name.length && u.freeTerms.length && d.fields.name.every((t) => query.has(t))) score += 20;
 
   // Settlement proximity within the chosen island.
   if (u.settlement && u.islandId) {

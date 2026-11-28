@@ -1,0 +1,884 @@
+[
+  {
+    "name": "Goldwynn Resorts & Residences",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Boutique beachfront resort on Cable Beach with large suite-style rooms.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.0745,
+        "lng": -77.405,
+        "address": "340 West Bay Street"
+      }
+    ],
+    "website": "https://goldwynnresorts.com",
+    "phone": "833-561-9966",
+    "email": "reservations@goldwynnresorts.com",
+    "services": [
+      "Beachfront rooms",
+      "Suites"
+    ],
+    "tags": [
+      "beachfront",
+      "luxury"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (goldwynnresorts.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "British Colonial Nassau",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Historic downtown resort at the west end of Bay Street, with oceanfront pools and a fitness centre.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0785,
+        "lng": -77.3445,
+        "address": "One Bay Street"
+      }
+    ],
+    "website": "https://www.britishcolonial.com",
+    "phone": "242-605-9900",
+    "services": [
+      "Oceanfront pools",
+      "Fitness centre"
+    ],
+    "tags": [
+      "downtown",
+      "historic",
+      "family-friendly"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.britishcolonial.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "A Stone's Throw Away",
+    "categoryId": "guest-houses",
+    "subcategories": [
+      "hotels"
+    ],
+    "description": "Small boutique hotel in Gambier Heights, off West Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Gambier Heights",
+        "lat": 25.067,
+        "lng": -77.471,
+        "address": "Tropical Gardens Road, off West Bay Street"
+      }
+    ],
+    "website": "https://www.astonesthrowaway.com",
+    "phone": "242-327-7030",
+    "email": "contact@astonesthrowaway.com",
+    "services": [],
+    "tags": [
+      "boutique",
+      "quiet"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.astonesthrowaway.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Sandyport Beach Resort",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Western New Providence resort with beach and lagoon suites, including family suites.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Sandyport",
+        "lat": 25.068,
+        "lng": -77.476
+      }
+    ],
+    "website": "https://www.sandyportresort.com",
+    "phone": "242-327-4279",
+    "services": [
+      "Family suites"
+    ],
+    "tags": [
+      "family-friendly",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.sandyportresort.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Aquanaut Adventures",
+    "categoryId": "boat-rentals",
+    "subcategories": [
+      "tours"
+    ],
+    "description": "Private boat charters around Nassau in half-day and full-day options, with pickup at the Nassau Ferry Terminal or Goodman's Bay.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau Harbour",
+        "lat": 25.08,
+        "lng": -77.335
+      }
+    ],
+    "website": "https://aquanaut-adventures.com",
+    "phone": "242-806-5968",
+    "email": "aquaventures242@gmail.com",
+    "services": [
+      "Half-day charter",
+      "Full-day charter"
+    ],
+    "tags": [
+      "private charter"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (aquanaut-adventures.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Nassau Private Tours",
+    "categoryId": "tours",
+    "subcategories": [
+      "transportation"
+    ],
+    "description": "Private sightseeing and history tours of New Providence, plus airport transfers and group transport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0793,
+        "lng": -77.3428,
+        "address": "Woodes Rodgers Walk"
+      }
+    ],
+    "website": "https://www.nassauprivatetours.com",
+    "phone": "242-431-3951",
+    "services": [
+      "Historical tours",
+      "Airport transfers",
+      "Group transport"
+    ],
+    "tags": [
+      "private tour",
+      "cruise passengers"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.nassauprivatetours.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Sandy Toes Rose Island",
+    "categoryId": "tours",
+    "subcategories": [
+      "beaches"
+    ],
+    "description": "Day trips by catamaran from Paradise Island to a private beach on Rose Island, with lunch, an open bar and swimming pigs.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Paradise Island",
+        "lat": 25.084,
+        "lng": -77.322,
+        "label": "Departure point"
+      }
+    ],
+    "website": "https://www.sandytoesbahamas.com",
+    "services": [
+      "Beach day",
+      "Buffet lunch",
+      "Swimming pigs"
+    ],
+    "tags": [
+      "swimming pigs",
+      "cruise passengers",
+      "day trip"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.sandytoesbahamas.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Central Supercenter",
+    "categoryId": "grocery",
+    "subcategories": [
+      "shopping"
+    ],
+    "description": "Supermarket and drinks retailer in Mason's Addition, serving Nassau and shipping to the Family Islands.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Mason's Addition",
+        "lat": 25.072,
+        "lng": -77.338,
+        "address": "75 East Street North"
+      }
+    ],
+    "website": "https://centralsupercenter.com",
+    "phone": "242-356-3689",
+    "email": "info@centralsupercenter.com",
+    "services": [],
+    "tags": [
+      "liquor",
+      "family island orders"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (centralsupercenter.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Mac Electric & Power Generation (MEPG)",
+    "categoryId": "electricians",
+    "subcategories": [],
+    "description": "Licensed electrical contractor for homes and businesses, with generator installation and service. Serves Nassau and Eleuthera.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Pastel Gardens",
+        "lat": 25.045,
+        "lng": -77.385,
+        "address": "Pastel Gardens"
+      }
+    ],
+    "website": "https://mepgn.com",
+    "phone": "242-449-9023",
+    "email": "info@mepgn.com",
+    "services": [
+      "Electrical wiring",
+      "3-phase work",
+      "Generator installation",
+      "Generator service",
+      "After-hours emergency"
+    ],
+    "tags": [
+      "generators",
+      "commercial",
+      "residential"
+    ],
+    "mobile": true,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (mepgn.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Nassau Garages Limited",
+    "categoryId": "auto-repair",
+    "subcategories": [],
+    "description": "Auto repair shop on Harold Road, including Volkswagen and Audi programming.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harold Road",
+        "lat": 25.055,
+        "lng": -77.37,
+        "address": "Harold Road"
+      }
+    ],
+    "website": "https://www.nassaugarageslimited.com",
+    "phone": "242-341-8643",
+    "email": "nassaugaragelimited@gmail.com",
+    "services": [
+      "Repairs",
+      "VW and Audi programming"
+    ],
+    "tags": [
+      "mechanic"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.nassaugarageslimited.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Cartwright's Garage",
+    "categoryId": "auto-repair",
+    "subcategories": [],
+    "description": "Family-run repair shop and parts counter on Mackey Street, in business since the early 1960s. Brakes, suspension and routine servicing.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Palmdale",
+        "lat": 25.064,
+        "lng": -77.33,
+        "address": "#50 Mackey Street"
+      }
+    ],
+    "website": "https://cartwrightsgarage.com",
+    "phone": "242-393-3949",
+    "email": "cartwrightsgarage@yahoo.com",
+    "services": [
+      "Brakes",
+      "Suspension",
+      "Oil and fluids",
+      "Parts"
+    ],
+    "tags": [
+      "mechanic",
+      "family business"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (cartwrightsgarage.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Lowe's Pharmacy",
+    "categoryId": "pharmacies",
+    "subcategories": [],
+    "description": "Bahamian pharmacy and consumer goods chain with several stores across Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harbour Bay",
+        "lat": 25.071,
+        "lng": -77.316,
+        "address": "Harbour Bay",
+        "label": "Harbour Bay"
+      },
+      {
+        "id": "2",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Soldier Road",
+        "lat": 25.035,
+        "lng": -77.33,
+        "address": "Soldier Road",
+        "label": "Soldier Road"
+      }
+    ],
+    "website": "https://www.lowespharmacybahamas.com",
+    "phone": "242-396-7021",
+    "services": [
+      "Prescriptions",
+      "Health and beauty"
+    ],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.lowespharmacybahamas.com), checked 2026-11-28. Opening times differ by store. Location pin approximate."
+  },
+  {
+    "name": "Prescription Parlour Pharmacy",
+    "categoryId": "pharmacies",
+    "subcategories": [],
+    "description": "Pharmacy with branches on East Street South and Carmichael Road, offering online prescription refills.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Street South",
+        "lat": 25.045,
+        "lng": -77.343,
+        "address": "East Street South",
+        "label": "East Street"
+      },
+      {
+        "id": "2",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Carmichael Road",
+        "lat": 25.02,
+        "lng": -77.38,
+        "address": "Carmichael Road",
+        "label": "Carmichael Road"
+      }
+    ],
+    "website": "https://www.theprescriptionparlourpharmacy.com",
+    "services": [
+      "Prescriptions",
+      "Online refills"
+    ],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.theprescriptionparlourpharmacy.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Born Free Charters",
+    "categoryId": "tours",
+    "subcategories": [
+      "boat-rentals"
+    ],
+    "description": "Private and group boat tours from Nassau, from half-day trips to full days in the Exuma Cays or Eleuthera.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.08,
+        "lng": -77.335
+      }
+    ],
+    "website": "https://www.bornfreecharters.com",
+    "phone": "242-376-9200",
+    "services": [
+      "Private charters",
+      "Exuma day trips",
+      "Family tours"
+    ],
+    "tags": [
+      "exuma",
+      "swimming pigs",
+      "day trip"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.bornfreecharters.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "First Strike Charters",
+    "categoryId": "fishing",
+    "subcategories": [
+      "boat-rentals"
+    ],
+    "description": "Fishing and boat charters out of Nassau, including snorkelling and island-hopping trips.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.08,
+        "lng": -77.335
+      }
+    ],
+    "website": "https://firststrikecharters.com",
+    "email": "info@firststrikecharters.com",
+    "services": [
+      "Fishing charters",
+      "Snorkelling"
+    ],
+    "tags": [
+      "deep sea fishing"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (firststrikecharters.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Wahoo Fishing Charters",
+    "categoryId": "fishing",
+    "subcategories": [
+      "tours"
+    ],
+    "description": "Deep-sea and light-tackle fishing charters in Nassau, plus snorkelling, spearfishing and sunset cruises.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.08,
+        "lng": -77.335
+      }
+    ],
+    "website": "https://wahoochartersnassau.com",
+    "phone": "242-477-6388",
+    "email": "wahoo.charters@hotmail.com",
+    "services": [
+      "Deep-sea fishing",
+      "Spearfishing",
+      "Sunset cruise"
+    ],
+    "tags": [
+      "deep sea fishing"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (wahoochartersnassau.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "HHH Charters & Watersports",
+    "categoryId": "tours",
+    "subcategories": [
+      "water-sports"
+    ],
+    "description": "Charters and water sports from East Bay Street, including swimming-pig trips.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.077,
+        "lng": -77.325,
+        "address": "East Bay Street"
+      }
+    ],
+    "website": "https://www.hhhwatersports.com",
+    "services": [],
+    "tags": [
+      "swimming pigs"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.hhhwatersports.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Café Amore",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "Coffee shop on East Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.074,
+        "lng": -77.33,
+        "address": "East Bay Street"
+      }
+    ],
+    "website": "https://www.cafeamorebahamas.com",
+    "phone": "242-804-8300",
+    "email": "cafeamorebahamas@gmail.com",
+    "services": [],
+    "tags": [
+      "coffee"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.cafeamorebahamas.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Acropolis Cafe",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "cafes"
+    ],
+    "description": "Greek café at Madeira and Patton Street, taking phone and WhatsApp orders.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Palmdale",
+        "lat": 25.066,
+        "lng": -77.335,
+        "address": "Madeira & Patton Street"
+      }
+    ],
+    "website": "https://acropolisbahamas.com",
+    "phone": "242-323-0320",
+    "services": [
+      "Takeout",
+      "WhatsApp orders"
+    ],
+    "tags": [
+      "greek"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (acropolisbahamas.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Louis & Steen's",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "New Orleans-inspired coffee house on Windsor Field Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Windsor Field Road",
+        "lat": 25.04,
+        "lng": -77.45,
+        "address": "Windsor Field Road"
+      }
+    ],
+    "website": "https://louisandsteens.com",
+    "email": "brewing@louisandsteens.com",
+    "services": [],
+    "tags": [
+      "coffee"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (louisandsteens.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Callenders & Co.",
+    "categoryId": "lawyers",
+    "subcategories": [],
+    "description": "Law firm practising for over a century, with offices in Nassau and Freeport. Practice areas include real estate and development.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.077,
+        "lng": -77.341
+      }
+    ],
+    "website": "https://callenders-law.com",
+    "phone": "242-322-2511",
+    "services": [
+      "Real estate law"
+    ],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (callenders-law.com), checked 2026-11-28. Nassau office address not listed on the site. Location pin approximate."
+  },
+  {
+    "name": "Clement Maynard & Co.",
+    "categoryId": "lawyers",
+    "subcategories": [],
+    "description": "Law firm in the G. K. Symonette Building on Shirley Street; practice areas include family law.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.074,
+        "lng": -77.337,
+        "address": "G. K. Symonette Building, Shirley Street"
+      }
+    ],
+    "website": "https://www.clementmaynard.com",
+    "phone": "242-323-1234",
+    "email": "info@clementmaynard.com",
+    "services": [
+      "Family law"
+    ],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.clementmaynard.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "TTA Law Chambers",
+    "categoryId": "lawyers",
+    "subcategories": [],
+    "description": "East Shirley Street law chambers handling family law, real estate, wills, immigration and corporate matters.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Shirley Street",
+        "lat": 25.073,
+        "lng": -77.325,
+        "address": "East Shirley Street"
+      }
+    ],
+    "website": "https://ttalawchambers.com",
+    "services": [
+      "Family law",
+      "Real estate law",
+      "Wills",
+      "Immigration",
+      "Corporate services"
+    ],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (ttalawchambers.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "GWS WorldWide Express",
+    "categoryId": "delivery",
+    "subcategories": [],
+    "description": "Nassau courier for same-day and next-day shipping, local door-to-door delivery and international shipments.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.345
+      }
+    ],
+    "website": "https://gwsexpress.com",
+    "phone": "242-393-8516",
+    "email": "info@gwsexpress.com",
+    "services": [
+      "Same-day courier",
+      "International shipping",
+      "Local delivery"
+    ],
+    "tags": [
+      "courier"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (gwsexpress.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Zoom Express",
+    "categoryId": "delivery",
+    "subcategories": [],
+    "description": "Palmdale shipping company offering door-to-door delivery in Nassau and shipping to the main Family Islands.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Palmdale",
+        "lat": 25.066,
+        "lng": -77.334,
+        "address": "#4 Alexander Street, Alexander House"
+      }
+    ],
+    "website": "https://zoomexpress242.com",
+    "phone": "242-601-7444",
+    "email": "info@zoomexpress242.com",
+    "services": [
+      "Door-to-door delivery",
+      "Family Island shipping"
+    ],
+    "tags": [
+      "courier",
+      "family island orders"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (zoomexpress242.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Club One Bahamas",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Gym and fitness club on Sandyport Drive with bootcamp classes.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Sandyport",
+        "lat": 25.068,
+        "lng": -77.477,
+        "address": "Sandyport Drive"
+      }
+    ],
+    "website": "https://www.clubonebahamas.com",
+    "hours": {
+      "0": {
+        "open": "06:00",
+        "close": "14:30"
+      },
+      "1": {
+        "open": "05:00",
+        "close": "22:00"
+      },
+      "2": {
+        "open": "05:00",
+        "close": "22:00"
+      },
+      "3": {
+        "open": "05:00",
+        "close": "22:00"
+      },
+      "4": {
+        "open": "05:00",
+        "close": "22:00"
+      },
+      "5": {
+        "open": "05:00",
+        "close": "20:00"
+      },
+      "6": {
+        "open": "06:00",
+        "close": "16:00"
+      }
+    },
+    "services": [
+      "Gym",
+      "Bootcamp"
+    ],
+    "tags": [
+      "gym",
+      "fitness"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.clubonebahamas.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "J-Line Fitness",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "No-contract gym in Health Haven Plaza with free weights, cardio and personal training.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.345,
+        "address": "Health Haven Plaza"
+      }
+    ],
+    "website": "https://www.jlinefitness.com",
+    "services": [
+      "Gym",
+      "Personal training"
+    ],
+    "tags": [
+      "gym",
+      "fitness",
+      "no contract"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.jlinefitness.com), checked 2026-11-28. Location pin approximate."
+  }
+]
