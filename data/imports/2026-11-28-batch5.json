@@ -1,0 +1,313 @@
+[
+  {
+    "name": "Atlantis Paradise Island",
+    "categoryId": "hotels",
+    "subcategories": [
+      "entertainment",
+      "water-sports"
+    ],
+    "description": "Large resort on Paradise Island with hotels, a casino, a waterpark and an aquarium.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Paradise Island",
+        "lat": 25.087,
+        "lng": -77.322,
+        "address": "One Casino Drive"
+      }
+    ],
+    "website": "https://www.atlantisbahamas.com",
+    "phone": "242-363-3000",
+    "services": [],
+    "tags": [
+      "family-friendly",
+      "casino",
+      "waterpark",
+      "beachfront",
+      "luxury"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.atlantisbahamas.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Baha Mar",
+    "categoryId": "hotels",
+    "subcategories": [
+      "entertainment",
+      "restaurants"
+    ],
+    "description": "Cable Beach resort complex with the Grand Hyatt, SLS and Rosewood hotels, plus restaurants and a casino.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.073,
+        "lng": -77.418
+      }
+    ],
+    "website": "https://bahamar.com",
+    "services": [],
+    "tags": [
+      "beachfront",
+      "casino",
+      "luxury",
+      "family-friendly"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (bahamar.com), checked 2026-11-28. Main phone not listed on the pages checked. Location pin approximate."
+  },
+  {
+    "name": "Blue Lagoon Island (Dolphin Encounters)",
+    "categoryId": "tours",
+    "subcategories": [
+      "beaches"
+    ],
+    "description": "Island day trips from Paradise Island with dolphin and sea lion encounters, beaches and an adults-only area.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Paradise Island",
+        "lat": 25.083,
+        "lng": -77.317,
+        "address": "One Marina Drive"
+      }
+    ],
+    "website": "https://www.dolphinencounters.com",
+    "phone": "242-363-1003",
+    "email": "info@dolphinencounters.com",
+    "services": [
+      "Dolphin encounters",
+      "Beach day"
+    ],
+    "tags": [
+      "dolphins",
+      "family-friendly",
+      "cruise passengers",
+      "day trip"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.dolphinencounters.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Bahamas National Trust",
+    "categoryId": "community",
+    "subcategories": [
+      "parks"
+    ],
+    "description": "Non-profit that runs The Bahamas' national parks. The Nassau office is on East Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.074,
+        "lng": -77.318,
+        "address": "East Bay Street"
+      }
+    ],
+    "website": "https://bnt.bs",
+    "phone": "242-393-1317",
+    "email": "bnt@bnt.bs",
+    "services": [],
+    "tags": [
+      "national parks",
+      "conservation",
+      "nature"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (bnt.bs), checked 2026-11-28. Office open Mon-Fri per the site. Location pin approximate."
+  },
+  {
+    "name": "National Art Gallery of The Bahamas",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "community"
+    ],
+    "description": "National gallery of Bahamian art at West and West Hill Street, downtown Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0755,
+        "lng": -77.3445,
+        "address": "West and West Hill Street"
+      }
+    ],
+    "website": "https://nagb.org.bs",
+    "phone": "242-328-5800",
+    "email": "info@nagb.org.bs",
+    "services": [],
+    "tags": [
+      "art",
+      "culture",
+      "museum",
+      "walkable"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (nagb.org.bs), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Lyford Cay International School",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "IB day school at Lyford Cay in western New Providence.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Lyford Cay",
+        "lat": 25.03,
+        "lng": -77.52,
+        "address": "#1 Lyford Cay Drive"
+      }
+    ],
+    "website": "https://www.lcis.bs",
+    "phone": "242-362-4774",
+    "email": "info@lcis.bs",
+    "services": [],
+    "tags": [
+      "IB",
+      "private school"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.lcis.bs), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "University of The Bahamas",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "The national university, with its main campus on University Drive in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Oakes Field",
+        "lat": 25.062,
+        "lng": -77.359,
+        "address": "University Drive"
+      }
+    ],
+    "website": "https://www.ub.edu.bs",
+    "phone": "242-302-4300",
+    "services": [],
+    "tags": [
+      "university",
+      "college"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.ub.edu.bs), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "ALIV",
+    "categoryId": "utilities",
+    "subcategories": [],
+    "description": "Mobile phone and internet provider with an office on Old Trail Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Old Trail Road",
+        "lat": 25.05,
+        "lng": -77.36,
+        "address": "Old Trail Road"
+      }
+    ],
+    "website": "https://www.bealiv.com",
+    "phone": "242-300-2548",
+    "email": "customercare@bealiv.com",
+    "services": [
+      "Mobile plans",
+      "Home internet",
+      "eSIM"
+    ],
+    "tags": [
+      "phone",
+      "sim card",
+      "internet"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.bealiv.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Exuma Yacht Club & Marina",
+    "categoryId": "marinas",
+    "subcategories": [],
+    "description": "Marina in George Town, Great Exuma, with an independently run restaurant on site.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.511,
+        "lng": -75.774
+      }
+    ],
+    "website": "https://www.exumayachtclub.net",
+    "phone": "242-825-0890",
+    "email": "exumayachtclub7@gmail.com",
+    "services": [],
+    "tags": [
+      "marina",
+      "dockage"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Business's own website (www.exumayachtclub.net), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "French Leave Resort",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Resort on Queen's Highway in Governor's Harbour, Eleuthera, with all-inclusive packages.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.197,
+        "lng": -76.243,
+        "address": "Queen's Highway"
+      }
+    ],
+    "website": "https://frenchleaveresort.com",
+    "services": [],
+    "tags": [
+      "all-inclusive"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Business's own website (frenchleaveresort.com), checked 2026-11-28. Location pin approximate."
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "name": "Bahamas Realty",
+    "categoryId": "real-estate",
+    "subcategories": [],
+    "description": "Long-established Bahamian real estate brokerage with its head office on West Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "West Bay Street",
+        "lat": 25.075,
+        "lng": -77.39,
+        "address": "West Bay Street"
+      }
+    ],
+    "phone": "242-396-0000",
+    "website": "https://www.bahamasrealty.com",
+    "services": [],
+    "tags": [
+      "realtor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (luxuryportfolio.com, leadingre.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Sotheby's International Realty",
+    "categoryId": "real-estate",
+    "subcategories": [],
+    "description": "Luxury real estate brokerage with its head office at Windsor Business Park on Windsor Field Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Windsor Field Road",
+        "lat": 25.045,
+        "lng": -77.455,
+        "address": "Windsor Business Park, Windsor Field Road"
+      }
+    ],
+    "website": "https://www.sirbahamas.com",
+    "services": [],
+    "tags": [
+      "realtor",
+      "luxury"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (sirgrn.immobel.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Nest Seekers International Bahamas",
+    "categoryId": "real-estate",
+    "subcategories": [],
+    "description": "Real estate brokerage office in Windsor Business Park, Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Windsor Field Road",
+        "lat": 25.045,
+        "lng": -77.455,
+        "address": "Windsor Business Park"
+      }
+    ],
+    "phone": "242-677-1000",
+    "website": "https://www.nestseekers.com/Offices/the-bahamas",
+    "services": [],
+    "tags": [
+      "realtor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nestseekers.com office page), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Corcoran CA Christie Bahamas",
+    "categoryId": "real-estate",
+    "subcategories": [],
+    "description": "Real estate brokerage with a Nassau office on West Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "West Bay Street",
+        "lat": 25.075,
+        "lng": -77.395,
+        "address": "West Bay Street"
+      }
+    ],
+    "phone": "242-326-4800",
+    "services": [],
+    "tags": [
+      "realtor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (corcoran.com office page), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Western Hardware & Lumber",
+    "categoryId": "hardware",
+    "subcategories": [
+      "construction"
+    ],
+    "description": "Hardware and lumber supplier in the Airport Industrial Park.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Airport Industrial Park",
+        "lat": 25.04,
+        "lng": -77.44,
+        "address": "34 Airport Industrial Park"
+      }
+    ],
+    "phone": "242-377-0058",
+    "services": [],
+    "tags": [
+      "lumber",
+      "building supplies"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Harbourside Marine",
+    "categoryId": "marinas",
+    "subcategories": [
+      "shopping"
+    ],
+    "description": "Marine supply store on East Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.076,
+        "lng": -77.318,
+        "address": "East Bay Street"
+      }
+    ],
+    "phone": "242-394-8360",
+    "email": "sales@hbsmarine.com",
+    "services": [],
+    "tags": [
+      "marine supplies",
+      "boat parts"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Brown's Boat Basin",
+    "categoryId": "marinas",
+    "subcategories": [
+      "hardware"
+    ],
+    "description": "Boatyard on East Bay Street with a marine hardware store.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.075,
+        "lng": -77.32,
+        "address": "East Bay Street"
+      }
+    ],
+    "phone": "242-393-3331",
+    "email": "brownsboatbasin@gmail.com",
+    "services": [],
+    "tags": [
+      "boatyard",
+      "marine supplies"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Soma Bahamas",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Spa and wellness studio in the Malcolm Building on East Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.074,
+        "lng": -77.327,
+        "address": "Malcolm Building, East Bay Street, Unit #1"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "spa",
+      "massage",
+      "wellness"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "The Spa at Bahamas Plastic Surgery",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Day spa at the Bahamas Plastic Surgery clinic on Montrose Avenue.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Montrose Avenue",
+        "lat": 25.068,
+        "lng": -77.338,
+        "address": "46 Montrose Avenue"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "spa",
+      "facials",
+      "skin care"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Imperial Optical",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "shopping"
+    ],
+    "description": "Optical store at Marathon Mall.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Marathon",
+        "lat": 25.052,
+        "lng": -77.322,
+        "address": "Marathon Mall"
+      }
+    ],
+    "phone": "242-393-5959",
+    "services": [],
+    "tags": [
+      "optometrist",
+      "eyeglasses"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasindex.com directory), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Tropic Plumbing",
+    "categoryId": "plumbers",
+    "subcategories": [],
+    "description": "Nassau plumbing and water-treatment company at Jerome Avenue and Edward Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.335,
+        "address": "Jerome Ave & Edward St"
+      }
+    ],
+    "phone": "242-393-2937",
+    "services": [],
+    "tags": [
+      "plumber",
+      "water treatment"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Chris The Plumber",
+    "categoryId": "plumbers",
+    "subcategories": [],
+    "description": "Plumber based on Perriwinkle Road in Tropical Gardens.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Tropical Gardens",
+        "lat": 25.065,
+        "lng": -77.475,
+        "address": "Perriwinkle Rd, Tropical Gardens"
+      }
+    ],
+    "phone": "242-327-7939",
+    "services": [],
+    "tags": [
+      "plumber"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Coastal Air Conditioning & Refrigeration",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Air conditioning and refrigeration service company in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.345
+      }
+    ],
+    "phone": "242-322-2364",
+    "services": [],
+    "tags": [
+      "ac repair",
+      "air conditioning",
+      "refrigeration"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Ocean Reef Yacht Club & Resort",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas"
+    ],
+    "description": "Marina resort on Bahama Reef Boulevard in Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.49,
+        "lng": -78.66,
+        "address": "49-60 Bahama Reef Blvd"
+      }
+    ],
+    "phone": "242-373-4661",
+    "website": "https://www.oryc.com",
+    "services": [],
+    "tags": [
+      "marina"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (noonsite.com, bahamasnet.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Viva Wyndham Fortuna Beach",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "All-inclusive beach resort at Churchill Drive and Doubloon Road, Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.51,
+        "lng": -78.6,
+        "address": "Churchill Dr & Doubloon Road"
+      }
+    ],
+    "phone": "242-373-4000",
+    "services": [],
+    "tags": [
+      "all-inclusive",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (wyndhamhotels.com local-area page), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Blue Wave Rentals",
+    "categoryId": "boat-rentals",
+    "subcategories": [],
+    "description": "Small-boat rentals in Marsh Harbour, Abaco.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.544,
+        "lng": -77.06
+      }
+    ],
+    "phone": "242-367-4602",
+    "services": [],
+    "tags": [
+      "self-drive boat"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Fodor's, Marlin Magazine), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Abaco Dorado Boat Rentals",
+    "categoryId": "boat-rentals",
+    "subcategories": [],
+    "description": "Boat rentals in Marsh Harbour, Abaco.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.544,
+        "lng": -77.062
+      }
+    ],
+    "phone": "242-367-1035",
+    "services": [],
+    "tags": [
+      "self-drive boat"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Marlin Magazine), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "LiL Shan's Watersports",
+    "categoryId": "water-sports",
+    "subcategories": [],
+    "description": "Water sports rentals on Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.5,
+        "lng": -76.635
+      }
+    ],
+    "phone": "242-422-9343",
+    "services": [],
+    "tags": [
+      "jet ski",
+      "rentals"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (saltwatersportsman.com guide), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Clearwater Dive Shop",
+    "categoryId": "diving",
+    "subcategories": [
+      "fishing"
+    ],
+    "description": "Governor's Harbour dive shop for fishing gear rental and diving accessories (no tank rentals listed).",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.197,
+        "lng": -76.245
+      }
+    ],
+    "phone": "242-332-2146",
+    "services": [],
+    "tags": [
+      "dive shop"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (saltwatersportsman.com guide), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  },
+  {
+    "name": "Tippy's Restaurant",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Beachside restaurant on Banks Road near Governor's Harbour.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.19,
+        "lng": -76.23,
+        "address": "Banks Road"
+      }
+    ],
+    "phone": "242-332-1830",
+    "services": [],
+    "tags": [
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (eleutheradirect.com), checked 2026-11-28. Not yet confirmed with the business; the website did not load for us. Location pin approximate."
+  }
+]
