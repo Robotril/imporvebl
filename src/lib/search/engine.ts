@@ -125,7 +125,7 @@ let cached: { key: unknown; index: Index } | null = null;
 export function buildIndex(listings: Listing[]): Index {
   const docs: Doc[] = listings.map((l) => {
     const fields = docFields(l);
-    for (const t of [l.name, ...(l.services ?? []), l.description]) addVocabulary(t, 1);
+    for (const t of [l.name, ...(l.services ?? []), ...(l.tags ?? []), l.description]) addVocabulary(t, 1);
     const islandIds = new Set<string>([...l.locations.map((x) => x.islandId), ...(l.servesIslands ?? [])]);
     return {
       l,
