@@ -1,0 +1,495 @@
+[
+  {
+    "name": "Staniel Cay Yacht Club",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas",
+      "restaurants"
+    ],
+    "description": "Marina, cottages and restaurant on Staniel Cay in the Exuma Cays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Staniel Cay",
+        "lat": 24.171,
+        "lng": -76.441
+      }
+    ],
+    "phone": "242-355-2024",
+    "email": "info@stanielcay.com",
+    "website": "https://stanielcay.com",
+    "services": [],
+    "tags": [
+      "marina",
+      "swimming pigs",
+      "Thunderball Grotto"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Business's own website (stanielcay.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Staniel Cay Adventures",
+    "categoryId": "tours",
+    "subcategories": [
+      "diving",
+      "boat-rentals"
+    ],
+    "description": "Snorkelling, diving and island-hopping tours from Main Street, Staniel Cay, including Thunderball Grotto.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Staniel Cay",
+        "lat": 24.17,
+        "lng": -76.44,
+        "address": "Main Street"
+      }
+    ],
+    "phone": "242-524-8062",
+    "email": "info@stanielcayadventures.com",
+    "website": "https://stanielcayadventures.com",
+    "services": [],
+    "tags": [
+      "swimming pigs",
+      "snorkeling",
+      "Thunderball Grotto",
+      "nurse sharks"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Business's own website (stanielcayadventures.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Fowl Cay Resort",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "All-inclusive private-island villa resort near Staniel Cay in the Exumas.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Staniel Cay",
+        "lat": 24.19,
+        "lng": -76.455
+      }
+    ],
+    "phone": "242-557-3179",
+    "email": "concierge@fowlcay.com",
+    "website": "https://www.fowlcay.com",
+    "services": [],
+    "tags": [
+      "all-inclusive",
+      "private island",
+      "luxury"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Business's own website (www.fowlcay.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Firefly Sunset Resort",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Waterfront resort on Elbow Cay near Hope Town, Abaco.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Hope Town",
+        "lat": 26.535,
+        "lng": -76.962
+      }
+    ],
+    "email": "info@fireflysunsetresort.com",
+    "website": "https://www.fireflysunsetresort.com",
+    "services": [],
+    "tags": [
+      "waterfront",
+      "sunset"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Business's own website (www.fireflysunsetresort.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Port Lucaya Marketplace",
+    "categoryId": "shopping",
+    "subcategories": [
+      "entertainment",
+      "restaurants"
+    ],
+    "description": "Waterside open-air market on Sea Horse Road with shops, restaurants, bars and a market square for live entertainment.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.508,
+        "lng": -78.643,
+        "address": "Sea Horse Road"
+      }
+    ],
+    "phone": "242-373-8446",
+    "website": "https://www.portlucaya.com",
+    "services": [],
+    "tags": [
+      "straw market",
+      "marina",
+      "nightlife",
+      "cruise passengers"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Business's own website (www.portlucaya.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Avis Freeport Airport",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Avis car rental at Grand Bahama International Airport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.555,
+        "lng": -78.698,
+        "address": "Airport Rd & Queens Hwy"
+      }
+    ],
+    "phone": "242-351-2847",
+    "website": "https://www.avis.com/en/locations/bs/freeport",
+    "services": [],
+    "tags": [
+      "airport"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Business's own website (www.avis.com/en/locations/bs/freeport), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Treasure Cay Beach, Marina & Golf Resort",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas"
+    ],
+    "description": "Resort with marina and golf course at Treasure Cay, Abaco.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Treasure Cay",
+        "lat": 26.672,
+        "lng": -77.288
+      }
+    ],
+    "phone": "242-365-8250",
+    "services": [],
+    "tags": [
+      "golf",
+      "marina",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (scubadiving.com Abacos guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Radisson Grand Lucayan",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Large beach resort on Sea Horse Lane in Lucaya.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.506,
+        "lng": -78.65,
+        "address": "1 Sea Horse Lane"
+      }
+    ],
+    "phone": "242-373-1333",
+    "services": [],
+    "tags": [
+      "beachfront",
+      "family-friendly"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (travel.sygic.com guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Hertz Freeport Airport",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Hertz car rental at Grand Bahama International Airport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.555,
+        "lng": -78.699
+      }
+    ],
+    "phone": "242-352-3297",
+    "services": [],
+    "tags": [
+      "airport"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Brad's Car Rental",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Local car rental company in Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.53,
+        "lng": -78.69
+      }
+    ],
+    "phone": "242-352-7930",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Reef Oasis Dive Club",
+    "categoryId": "diving",
+    "subcategories": [],
+    "description": "PADI 5 Star dive centre on Grand Bahama, off the resort property (no pick-up service).",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.51,
+        "lng": -78.61
+      }
+    ],
+    "phone": "242-350-2923",
+    "services": [],
+    "tags": [
+      "PADI",
+      "scuba"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (padi.com, scubadiving.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Reef Tours",
+    "categoryId": "tours",
+    "subcategories": [
+      "water-sports"
+    ],
+    "description": "Boat and snorkel tour operator in Lucaya.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.507,
+        "lng": -78.643
+      }
+    ],
+    "phone": "242-373-5880",
+    "services": [],
+    "tags": [
+      "snorkeling",
+      "glass bottom boat"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (scubadiving.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Pat & Diane Snorkeling",
+    "categoryId": "tours",
+    "subcategories": [],
+    "description": "Snorkelling trips on Grand Bahama.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.507,
+        "lng": -78.645
+      }
+    ],
+    "phone": "242-373-6706",
+    "services": [],
+    "tags": [
+      "snorkeling"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (scubadiving.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Flying Fish Gastro Bar",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Restaurant on Sea Horse Road in Lucaya.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.507,
+        "lng": -78.646,
+        "address": "Sea Horse Road"
+      }
+    ],
+    "phone": "242-373-4363",
+    "services": [],
+    "tags": [
+      "fine dining"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (grandbahamavacations.com, scubadiving.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Pier One",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Port Lucaya restaurant on Sea Horse Road with a sushi menu and a cooked continental menu.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.508,
+        "lng": -78.642,
+        "address": "Sea Horse Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "sushi",
+      "waterfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bootleg Chocolates",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Chocolate shop at Port Lucaya Marketplace.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.508,
+        "lng": -78.6435,
+        "address": "Port Lucaya Marketplace"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "chocolate",
+      "gifts"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (grandbahamavacations.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Sabor Restaurant & Bar",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Restaurant and bar in Lucaya.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.508,
+        "lng": -78.644
+      }
+    ],
+    "phone": "242-373-5588",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (scubadiving.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Cappuccino's",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "Café in Lucaya.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.508,
+        "lng": -78.645
+      }
+    ],
+    "phone": "242-373-1584",
+    "services": [],
+    "tags": [
+      "coffee"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (scubadiving.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
