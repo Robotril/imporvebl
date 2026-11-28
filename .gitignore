@@ -44,3 +44,6 @@ next-env.d.ts
 .data/
 .taste-skill/
 !.env.example
+
+# Netlify local state
+.netlify
