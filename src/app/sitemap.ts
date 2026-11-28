@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { allListings } from "@/lib/repository";
+import { loadStore } from "@/lib/store";
 import { islands } from "@/lib/data/islands";
 import { guides } from "@/lib/data/guides";
 import { siteUrl } from "@/lib/format";
@@ -7,7 +8,8 @@ import { siteUrl } from "@/lib/format";
 export const dynamic = "force-dynamic";
 
 // Sample listings are excluded: they are demonstration data.
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  await loadStore();
   const base = siteUrl();
   const fixed = ["", "/islands", "/businesses", "/events", "/deals", "/list-your-business", "/about"].map((p) => ({ url: `${base}${p}`, changeFrequency: "weekly" as const, priority: p === "" ? 1 : 0.7 }));
   return [

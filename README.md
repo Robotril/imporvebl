@@ -9,7 +9,9 @@ npm test           # search-engine tests
 npm run build && npm start
 ```
 
-No database or API keys are needed to run it. Data lives in TypeScript files (`src/lib/data/`) plus a small JSON-file store (`.data/`) for submissions, reviews, reports and search logs.
+No database or API keys are needed to run it locally. Listings data lives in TypeScript files (`src/lib/data/`). Submissions, reviews, reports, owners and search logs go to **Supabase** when `SUPABASE_URL` and `SUPABASE_SECRET_KEY` are set (table `public.app_records`, migration in `supabase/migrations/`), otherwise to JSON files in `.data/`.
+
+Live site: https://bahamas-search.netlify.app (Netlify project `bahamas-search`).
 
 ## What's here
 
@@ -57,7 +59,7 @@ The code is structured so each stand-in can be swapped without touching the UI:
 
 | Stand-in today | Replace with | Where |
 | --- | --- | --- |
-| TypeScript data + JSON-file store | PostgreSQL / Supabase (`supabase/schema.sql`) | `src/lib/repository.ts`, `src/lib/store.ts` |
+| Records in one Supabase table (`app_records`, JSON documents) | The normalized tables in `supabase/schema.sql` once the data model settles | `src/lib/repository.ts`, `src/lib/store.ts` |
 | Signed-cookie demo sign-in | Supabase Auth or another OIDC provider | `src/lib/session.ts` (keep `requireRole`) |
 | In-memory index | Typesense or Meilisearch once listings pass ~50k; keep `understand.ts` for query parsing | `src/lib/search/engine.ts` |
 | Concept matching | Optional embeddings (`listings.embedding vector`) for long-tail phrasing | `src/lib/search/understand.ts` |
@@ -66,7 +68,7 @@ The code is structured so each stand-in can be swapped without touching the UI:
 | Manual plan upgrades | Stripe Checkout + webhook setting `listings.tier` | `/dashboard` |
 | Photo upload message | Supabase Storage or S3 with moderation (`listing_photos.status`) | `/dashboard` |
 
-The JSON store needs a writable disk (a VM, container or `next start` on a server). On serverless hosts it falls back to the temp directory, which does not persist: use the database there.
+With Supabase configured, every page, route and server action calls `loadStore()` first and writes are awaited with `flushStore()`, so serverless instances always see the same data. Without it, the JSON store needs a writable disk; on serverless hosts it falls back to the temp directory, which does not persist.
 
 Environment variables are listed in `.env.example`.
 

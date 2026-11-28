@@ -7,6 +7,7 @@ import AudienceToggle from "@/components/AudienceToggle";
 import IslandIndex from "@/components/IslandIndex";
 import { InitialTile, SponsoredLabel, Stars, TrustBadge } from "@/components/ui";
 import { getAudience } from "@/lib/session";
+import { loadStoreWithLogs } from "@/lib/store";
 import { homeData } from "@/lib/home";
 import { homeCategories, categories, categoryById } from "@/lib/data/categories";
 import { featuredIslandIds, islandById, islands } from "@/lib/data/islands";
@@ -48,6 +49,7 @@ const WORD_TILES: [string, string][] = [
 ];
 
 export default async function Home() {
+  await loadStoreWithLogs();
   const audience = await getAudience();
   const d = homeData(audience);
   const hero = photos["hero"];

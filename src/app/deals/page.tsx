@@ -4,12 +4,14 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { SponsoredLabel, TrustBadge } from "@/components/ui";
 import { allListings } from "@/lib/repository";
+import { loadStore } from "@/lib/store";
 import { categoryName, placeLine } from "@/lib/format";
 
 export const metadata: Metadata = { title: "Deals and offers", description: "Current offers from businesses across The Bahamas.", alternates: { canonical: "/deals" } };
 export const dynamic = "force-dynamic";
 
-export default function DealsPage() {
+export default async function DealsPage() {
+  await loadStore();
   const deals = allListings().filter((l) => l.offer && l.tier !== "free");
   return (
     <>

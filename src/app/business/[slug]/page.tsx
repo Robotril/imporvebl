@@ -12,6 +12,7 @@ import { ClaimForm, ReportForm, ReviewForm } from "@/components/forms";
 import { Notice, SponsoredLabel, StarRow, Stars, TrustBadge } from "@/components/ui";
 import { allListings, approvedReviews, displayRating, listingBySlug } from "@/lib/repository";
 import { getSession } from "@/lib/session";
+import { loadStore } from "@/lib/store";
 import { openState, formatTime } from "@/lib/search/hours";
 import { directionsUrl } from "@/lib/search/geo";
 import { runSearch } from "@/lib/search/service";
@@ -22,6 +23,7 @@ import { categoryName, DAY_NAMES, placeLine, priceLabel, searchHref, siteUrl, te
 type P = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
+  await loadStore();
   const l = listingBySlug((await params).slug);
   if (!l) return { title: "Not found" };
   const isl = islandById.get(l.locations[0]?.islandId ?? "");
@@ -39,6 +41,7 @@ export const dynamic = "force-dynamic";
 
 export default async function BusinessPage({ params }: P) {
   const { slug } = await params;
+  await loadStore();
   const l = listingBySlug(slug);
   if (!l) notFound();
   const session = await getSession();

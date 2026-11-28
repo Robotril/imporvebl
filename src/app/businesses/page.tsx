@@ -5,6 +5,9 @@ import SiteFooter from "@/components/SiteFooter";
 import SearchBox from "@/components/SearchBox";
 import { categories } from "@/lib/data/categories";
 import { allListings } from "@/lib/repository";
+import { loadStore } from "@/lib/store";
+
+export const dynamic = "force-dynamic";
 import { searchHref } from "@/lib/format";
 import type { CategoryGroup } from "@/lib/types";
 
@@ -12,7 +15,8 @@ export const metadata: Metadata = { title: "Businesses and services by category"
 
 const GROUPS: [CategoryGroup, string][] = [["food", "Food & drink"], ["stay", "Places to stay"], ["outdoors", "Beaches & nature"], ["activities", "Tours & activities"], ["transport", "Getting around"], ["shopping", "Shopping & supplies"], ["health", "Health"], ["home", "Home & construction"], ["auto", "Cars & mechanics"], ["professional", "Professional services"], ["government", "Government & utilities"], ["education", "Education"], ["community", "Community, jobs & events"]];
 
-export default function BusinessesPage() {
+export default async function BusinessesPage() {
+  await loadStore();
   const count = new Map<string, number>();
   for (const l of allListings()) for (const c of [l.categoryId, ...(l.subcategories ?? [])]) count.set(c, (count.get(c) ?? 0) + 1);
   return (

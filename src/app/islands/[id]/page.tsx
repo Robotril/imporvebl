@@ -12,6 +12,7 @@ import { islandPhoto } from "@/lib/data/photos";
 import { events, guides } from "@/lib/data/guides";
 import { allListings, displayRating } from "@/lib/repository";
 import { openState } from "@/lib/search/hours";
+import { loadStore } from "@/lib/store";
 import { searchHref } from "@/lib/format";
 
 type P = { params: Promise<{ id: string }> };
@@ -37,6 +38,7 @@ export default async function IslandPage({ params }: P) {
   const { id } = await params;
   const i = islandById.get(id);
   if (!i) notFound();
+  await loadStore();
   const photo = islandPhoto(i.id);
   const here = allListings().filter((l) => l.locations.some((x) => x.islandId === i.id) || l.servesIslands?.includes(i.id));
   const islEvents = events.filter((e) => e.islandId === i.id);

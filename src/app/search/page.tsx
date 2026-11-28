@@ -12,6 +12,7 @@ import { Notice } from "@/components/ui";
 import { runSearch } from "@/lib/search/service";
 import type { SortKey } from "@/lib/search/engine";
 import { getAudience } from "@/lib/session";
+import { loadStore } from "@/lib/store";
 import { displayRating } from "@/lib/repository";
 import { islandById, islands } from "@/lib/data/islands";
 import { categoryById } from "@/lib/data/categories";
@@ -32,6 +33,7 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
 export const dynamic = "force-dynamic";
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<SP> }) {
+  await loadStore();
   const sp = await searchParams;
   const q = one(sp.q);
   const audience = await getAudience();

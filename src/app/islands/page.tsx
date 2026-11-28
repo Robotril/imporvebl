@@ -7,6 +7,9 @@ import BahamasMap from "@/components/BahamasMap";
 import { islands } from "@/lib/data/islands";
 import { islandPhoto } from "@/lib/data/photos";
 import { allListings } from "@/lib/repository";
+import { loadStore } from "@/lib/store";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "The islands of The Bahamas",
@@ -14,7 +17,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/islands" },
 };
 
-export default function IslandsPage() {
+export default async function IslandsPage() {
+  await loadStore();
   const counts = new Map<string, number>();
   for (const l of allListings()) for (const loc of l.locations) counts.set(loc.islandId, (counts.get(loc.islandId) ?? 0) + 1);
   return (

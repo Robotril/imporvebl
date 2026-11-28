@@ -4,7 +4,7 @@ import crypto from "node:crypto";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
-import { insert, read, update } from "@/lib/store";
+import { flushStore, insert, loadStore, read, update } from "@/lib/store";
 import { clientKey, rateLimit } from "@/lib/rate-limit";
 import { editSubmission, fieldErrors, listingSubmission, reportSubmission, reviewSubmission, type FieldErrors } from "@/lib/validation";
 import { clearSession, getSession, requireRole, setSession, type Role } from "@/lib/session";
@@ -30,6 +30,8 @@ async function limited(bucket: string, n: number, ms: number) {
 // ── Public forms ──────────────────────────────────────────────────────────
 
 export async function submitListing(_: FormState, fd: FormData): Promise<FormState> {
+  await loadStore();
+  try {
   if (await limited("listing", 5, 3600_000)) return { message: "Too many submissions from this connection. Try again later.", values: values(fd) };
   const parsed = listingSubmission.safeParse({ ...values(fd), mobile: fd.get("mobile") === "on", agree: fd.get("agree") === "on" ? true : undefined });
   if (!parsed.success) return { errors: fieldErrors(parsed.error), values: values(fd), message: "Please fix the highlighted fields." };
@@ -57,9 +59,14 @@ export async function submitListing(_: FormState, fd: FormData): Promise<FormSta
     note: [`Submitted by ${d.relationship}.`, dup ? `Possible duplicate of ${dup.name} (${dup.id}).` : ""].filter(Boolean).join(" "),
   });
   return { ok: true, message: `Thanks. ${d.name} is in our review queue. We check every new listing before it appears in search, usually within two working days, and we'll email ${d.contactEmail}.` };
+  } finally {
+    await flushStore();
+  }
 }
 
 export async function submitReview(_: FormState, fd: FormData): Promise<FormState> {
+  await loadStore();
+  try {
   if (await limited("review", 5, 3600_000)) return { message: "Too many reviews from this connection. Try again later." };
   const session = await getSession();
   if (!session) return { message: "Please sign in to write a review. It helps us keep reviews honest." };
@@ -86,17 +93,27 @@ export async function submitReview(_: FormState, fd: FormData): Promise<FormStat
     createdAt: new Date().toISOString(),
   });
   return { ok: true, message: "Thanks. Your review will appear after a quick moderation check." };
+  } finally {
+    await flushStore();
+  }
 }
 
 export async function submitReport(_: FormState, fd: FormData): Promise<FormState> {
+  await loadStore();
+  try {
   if (await limited("report", 10, 3600_000)) return { message: "Too many reports from this connection. Try again later." };
   const parsed = reportSubmission.safeParse(values(fd));
   if (!parsed.success) return { errors: fieldErrors(parsed.error) };
   insert<Omit<Report, "id"> & { id?: string }>("reports", { ...parsed.data, status: "open", createdAt: new Date().toISOString() });
   return { ok: true, message: "Thank you. We'll check this and correct the listing if needed." };
+  } finally {
+    await flushStore();
+  }
 }
 
 export async function claimListing(_: FormState, fd: FormData): Promise<FormState> {
+  await loadStore();
+  try {
   if (await limited("claim", 5, 3600_000)) return { message: "Too many requests. Try again later." };
   const v = values(fd);
   const errors: FieldErrors = {};
@@ -115,11 +132,16 @@ export async function claimListing(_: FormState, fd: FormData): Promise<FormStat
     note: `Role: ${v.role}. Evidence: ${v.evidence || "none given"}`,
   });
   return { ok: true, message: `Request received. We'll verify your connection to ${l.name} (usually by calling the listed number or checking your business licence) and email you.` };
+  } finally {
+    await flushStore();
+  }
 }
 
 // ── Sign in (demo) ────────────────────────────────────────────────────────
 
 export async function signIn(_: FormState, fd: FormData): Promise<FormState> {
+  await loadStore();
+  try {
   const v = values(fd);
   const email = (v.email ?? "").trim().toLowerCase();
   const role = (["member", "owner", "admin"].includes(v.role) ? v.role : "member") as Role;
@@ -135,11 +157,19 @@ export async function signIn(_: FormState, fd: FormData): Promise<FormState> {
   const listingIds = known?.listingIds ?? (role === "owner" ? ["sample-001"] : []);
   await setSession({ email, name: email.split("@")[0], role, listingIds });
   redirect(v.next && v.next.startsWith("/") ? v.next : role === "admin" ? "/admin" : role === "owner" ? "/dashboard" : "/");
+  } finally {
+    await flushStore();
+  }
 }
 
 export async function signOut() {
+  await loadStore();
+  try {
   await clearSession();
   redirect("/");
+  } finally {
+    await flushStore();
+  }
 }
 
 // ── Owner ────────────────────────────────────────────────────────────────
@@ -164,6 +194,8 @@ function parseHours(text?: string): WeeklyHours | undefined {
 }
 
 export async function submitEdit(_: FormState, fd: FormData): Promise<FormState> {
+  await loadStore();
+  try {
   const s = await requireRole("owner", "/dashboard");
   const parsed = editSubmission.safeParse(values(fd));
   if (!parsed.success) return { errors: fieldErrors(parsed.error), values: values(fd) };
@@ -191,11 +223,16 @@ export async function submitEdit(_: FormState, fd: FormData): Promise<FormState>
     createdAt: new Date().toISOString(),
   });
   return { ok: true, message: "Changes sent for review. They usually go live within one working day." };
+  } finally {
+    await flushStore();
+  }
 }
 
 // ── Admin ────────────────────────────────────────────────────────────────
 
 export async function moderateSubmission(fd: FormData) {
+  await loadStore();
+  try {
   await requireRole("admin", "/admin");
   const id = String(fd.get("id"));
   const decision = String(fd.get("decision"));
@@ -243,22 +280,37 @@ export async function moderateSubmission(fd: FormData) {
   }
   update<Submission>("submissions", id, { status: decision === "approve" ? "approved" : "rejected" });
   revalidatePath("/admin");
+  } finally {
+    await flushStore();
+  }
 }
 
 export async function moderateReview(fd: FormData) {
+  await loadStore();
+  try {
   await requireRole("admin", "/admin");
   const status = fd.get("decision") === "approve" ? "approved" : "rejected";
   update<Review>("reviews", String(fd.get("id")), { status, verifiedVisit: fd.get("verified") === "on" });
   revalidatePath("/admin");
+  } finally {
+    await flushStore();
+  }
 }
 
 export async function resolveReport(fd: FormData) {
+  await loadStore();
+  try {
   await requireRole("admin", "/admin");
   update<Report>("reports", String(fd.get("id")), { status: fd.get("decision") === "resolve" ? "resolved" : "dismissed" });
   revalidatePath("/admin");
+  } finally {
+    await flushStore();
+  }
 }
 
 export async function setListingAdmin(fd: FormData) {
+  await loadStore();
+  try {
   await requireRole("admin", "/admin");
   const id = String(fd.get("id"));
   const patch: Partial<Listing> = {};
@@ -270,6 +322,9 @@ export async function setListingAdmin(fd: FormData) {
   if (existing) update("overrides", id, { patch: { ...existing.patch, ...patch } });
   else insert("overrides", { id, patch });
   revalidatePath("/admin");
+  } finally {
+    await flushStore();
+  }
 }
 
 // One action per button: a submit button's name/value is not reliably passed
@@ -279,20 +334,50 @@ const withDecision = (fn: (fd: FormData) => Promise<void>, decision: string) => 
   await fn(fd);
 };
 export async function approveSubmission(fd: FormData) {
+  await loadStore();
+  try {
   await withDecision(moderateSubmission, "approve")(fd);
+  } finally {
+    await flushStore();
+  }
 }
 export async function rejectSubmission(fd: FormData) {
+  await loadStore();
+  try {
   await withDecision(moderateSubmission, "reject")(fd);
+  } finally {
+    await flushStore();
+  }
 }
 export async function publishReview(fd: FormData) {
+  await loadStore();
+  try {
   await withDecision(moderateReview, "approve")(fd);
+  } finally {
+    await flushStore();
+  }
 }
 export async function removeReview(fd: FormData) {
+  await loadStore();
+  try {
   await withDecision(moderateReview, "reject")(fd);
+  } finally {
+    await flushStore();
+  }
 }
 export async function markReportFixed(fd: FormData) {
+  await loadStore();
+  try {
   await withDecision(resolveReport, "resolve")(fd);
+  } finally {
+    await flushStore();
+  }
 }
 export async function dismissReport(fd: FormData) {
+  await loadStore();
+  try {
   await withDecision(resolveReport, "dismiss")(fd);
+  } finally {
+    await flushStore();
+  }
 }

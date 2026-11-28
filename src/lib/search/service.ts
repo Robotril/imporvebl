@@ -1,6 +1,7 @@
 import "server-only";
 import { allListings } from "../repository";
-import { insert, read, storeVersion } from "../store";
+import { after } from "next/server";
+import { flushStore, insert, read, storeVersion } from "../store";
 import { search, type SearchOptions, type SearchResponse } from "./engine";
 import { suggest, POPULAR } from "./suggest";
 import { normalize } from "./text";
@@ -41,8 +42,10 @@ export function runSearch(q: string, opts: SearchOptions & { log?: boolean } = {
         sponsoredIds: res.sponsored.map((s) => s.listing.id),
         at: new Date().toISOString(),
       });
+      // With Supabase the write is sent in the background; make sure it lands.
+      after(() => flushStore());
     } catch {
-      // Logging must never break search.
+      // Logging must never break search (or runs outside a request, e.g. in tests).
     }
   }
   return res;

@@ -1,11 +1,13 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { runSearch } from "@/lib/search/service";
+import { loadStore } from "@/lib/store";
 import { clientKey, rateLimit } from "@/lib/rate-limit";
 import type { SortKey } from "@/lib/search/engine";
 
 // Public JSON search API: GET /api/search?q=conch+salad&island=exuma
 export async function GET(req: NextRequest) {
   if (!rateLimit(`search:${clientKey(req.headers)}`, 60, 60_000)) return NextResponse.json({ error: "Too many searches. Try again in a minute." }, { status: 429 });
+  await loadStore();
   const p = req.nextUrl.searchParams;
   const num = (k: string) => (p.get(k) ? Number(p.get(k)) : undefined);
   const lat = num("lat");

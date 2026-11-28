@@ -1,7 +1,7 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import { requireRole } from "@/lib/session";
-import { read } from "@/lib/store";
+import { loadStoreWithLogs, read } from "@/lib/store";
 import { allListings, listingById } from "@/lib/repository";
 import { coverageMatrix, searchAnalytics, staleListings } from "@/lib/analytics";
 import { approveSubmission, dismissReport, markReportFixed, publishReview, rejectSubmission, removeReview, setListingAdmin, signOut } from "@/app/actions";
@@ -28,6 +28,7 @@ const when = (iso: string) => new Date(iso).toLocaleString("en-GB", { day: "nume
 export default async function Admin({ searchParams }: { searchParams: Promise<{ tab?: string; q?: string }> }) {
   const s = await requireRole("admin", "/admin");
   const sp = await searchParams;
+  await loadStoreWithLogs();
   const tab = TABS.some(([t]) => t === sp.tab) ? sp.tab! : "search";
   const subs = read<Submission>("submissions");
   const reviews = read<Review & { flagged?: boolean; email?: string; receiptOffered?: boolean }>("reviews");

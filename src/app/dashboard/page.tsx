@@ -6,7 +6,7 @@ import { Notice, SponsoredLabel, TrustBadge } from "@/components/ui";
 import { requireRole } from "@/lib/session";
 import { listingById } from "@/lib/repository";
 import { listingStats } from "@/lib/analytics";
-import { read } from "@/lib/store";
+import { loadStoreWithLogs, read } from "@/lib/store";
 import { signOut } from "@/app/actions";
 import { PLANS } from "@/lib/plans";
 import { categoryName, placeLine } from "@/lib/format";
@@ -43,6 +43,7 @@ function Bars({ data }: { data: { d: string; n: number }[] }) {
 export default async function Dashboard({ searchParams }: { searchParams: Promise<{ id?: string }> }) {
   const s = await requireRole("owner", "/dashboard");
   const sp = await searchParams;
+  await loadStoreWithLogs();
   const ids = s.listingIds;
   const id = sp.id && ids.includes(sp.id) ? sp.id : ids[0];
   const l = id ? listingById(id) : undefined;

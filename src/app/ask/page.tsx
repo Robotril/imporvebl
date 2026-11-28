@@ -6,6 +6,7 @@ import ResultCard from "@/components/ResultCard";
 import { ask } from "@/lib/ask";
 import { getAudience } from "@/lib/session";
 import { displayRating } from "@/lib/repository";
+import { loadStore } from "@/lib/store";
 import { searchHref } from "@/lib/format";
 
 export const metadata: Metadata = { title: "Ask The Bahamas", description: "Describe your trip or what you need in plain words and get listings to explore.", robots: { index: false } };
@@ -20,6 +21,7 @@ const EXAMPLES = [
 
 export default async function AskPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const { q = "" } = await searchParams;
+  await loadStore();
   const audience = await getAudience();
   const answer = q.trim() ? ask(q, audience) : null;
 
