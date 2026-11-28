@@ -1,0 +1,249 @@
+[
+  {
+    "name": "H. Forbes Charter Services",
+    "categoryId": "tours",
+    "subcategories": [
+      "transportation"
+    ],
+    "description": "Island sightseeing tours and charters based in Freeport, with half-day tours from Monday to Saturday.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.532,
+        "lng": -78.693
+      }
+    ],
+    "phone": "242-352-9311",
+    "website": "https://www.forbescharter.com",
+    "services": [],
+    "tags": [
+      "island tour",
+      "sightseeing",
+      "cruise passengers"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Frommers), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Garden of the Groves",
+    "categoryId": "parks",
+    "subcategories": [
+      "entertainment"
+    ],
+    "description": "Botanical garden in Freeport with walking paths, waterfalls and a chapel; guided tours Monday to Saturday.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.54,
+        "lng": -78.62
+      }
+    ],
+    "phone": "242-373-1250",
+    "services": [],
+    "tags": [
+      "garden",
+      "nature",
+      "family-friendly"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (soulofamerica.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Grand Bahama Nature Tours",
+    "categoryId": "tours",
+    "subcategories": [
+      "water-sports"
+    ],
+    "description": "Kayak, cave, snorkel, bike and jeep tours, including trips to Lucayan National Park.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.52,
+        "lng": -78.64
+      }
+    ],
+    "services": [],
+    "tags": [
+      "kayak",
+      "eco tour",
+      "snorkeling",
+      "caves"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Agave Lucaya",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Latin-Caribbean restaurant in Lucaya.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Lucaya",
+        "lat": 26.509,
+        "lng": -78.644
+      }
+    ],
+    "services": [],
+    "tags": [
+      "mexican",
+      "caribbean"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (bahamasnet.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Dolphin Cove Clubhouse",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Clubhouse restaurant in Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.5,
+        "lng": -78.67
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (OpenTable), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Ardastra Gardens, Zoo & Conservation Centre",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "parks"
+    ],
+    "description": "Zoo and gardens in Chippingham, famous for its marching flamingos; open daily 9 am to 5 pm.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Chippingham",
+        "lat": 25.071,
+        "lng": -77.364
+      }
+    ],
+    "phone": "242-323-5806",
+    "services": [],
+    "tags": [
+      "zoo",
+      "flamingos",
+      "family-friendly",
+      "kids"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (AAA, Lonely Planet), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Pirates of Nassau Museum",
+    "categoryId": "entertainment",
+    "subcategories": [],
+    "description": "Interactive pirate museum at King and George Streets, downtown.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0772,
+        "lng": -77.3428,
+        "address": "King & George Streets"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "museum",
+      "pirates",
+      "kids",
+      "walkable"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (soulofamerica.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Rev's Potter's Cay",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "seafood"
+    ],
+    "description": "Seafood stall at Potter's Cay Dock under the Paradise Island bridge.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Potter's Cay",
+        "lat": 25.0785,
+        "lng": -77.33
+      }
+    ],
+    "phone": "242-454-7862",
+    "services": [],
+    "tags": [
+      "conch salad",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (vymaps.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Pepper Pot",
+    "categoryId": "bahamian-food",
+    "subcategories": [],
+    "description": "Local jerk and Bahamian takeout spot about a ten-minute walk from the cruise port.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.075,
+        "lng": -77.338
+      }
+    ],
+    "services": [],
+    "tags": [
+      "jerk",
+      "takeout",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (tripadvisor.com reviews), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
