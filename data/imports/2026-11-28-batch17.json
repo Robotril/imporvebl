@@ -1,0 +1,518 @@
+[
+  {
+    "name": "Hank's Place Restaurant & Bar",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars",
+      "bahamian-food"
+    ],
+    "description": "Restaurant and bar on the north side of Fresh Creek near the bridge, built out over the harbour.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Fresh Creek",
+        "lat": 24.733,
+        "lng": -77.79
+      }
+    ],
+    "phone": "242-368-2447",
+    "services": [],
+    "tags": [
+      "waterfront",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (bahamas.com, Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Lil' Anchor Restaurant",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bahamian-food"
+    ],
+    "description": "Restaurant in Nicholls Town, North Andros.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Nicholls Town",
+        "lat": 25.14,
+        "lng": -78.0
+      }
+    ],
+    "phone": "242-464-3049",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Petite Conch",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bahamian-food"
+    ],
+    "description": "Restaurant on Mangrove Cay, Andros. Reservations essential.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Mangrove Cay",
+        "lat": 24.255,
+        "lng": -77.655
+      }
+    ],
+    "phone": "242-369-0342",
+    "services": [],
+    "tags": [
+      "conch"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Andros Wellness Restaurant",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bahamian-food"
+    ],
+    "description": "Buffet-style breakfast and lunch restaurant a few minutes from San Andros Airport, open daily.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "San Andros",
+        "lat": 25.05,
+        "lng": -78.04
+      }
+    ],
+    "phone": "242-329-4405",
+    "services": [],
+    "tags": [
+      "breakfast",
+      "buffet"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Andros Town International Airport",
+    "categoryId": "airports",
+    "subcategories": [
+      "transportation"
+    ],
+    "description": "Airport at Fresh Creek, Central Andros.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Fresh Creek",
+        "lat": 24.698,
+        "lng": -77.796
+      }
+    ],
+    "phone": "242-329-4000",
+    "services": [],
+    "tags": [
+      "airport",
+      "flights"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (Google listing), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Max's Conch Bar & Grill",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "bars",
+      "restaurants"
+    ],
+    "description": "Popular conch bar and grill on Queen's Highway, Deadman's Cay.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Deadman's Cay",
+        "lat": 23.17,
+        "lng": -75.09,
+        "address": "Queen's Highway"
+      }
+    ],
+    "phone": "242-337-0056",
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (trip.com, Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Kirtland's Deli",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "Deli on Queen's Highway, Long Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Deadman's Cay",
+        "lat": 23.172,
+        "lng": -75.092,
+        "address": "Queen's Highway"
+      }
+    ],
+    "phone": "242-337-1060",
+    "services": [],
+    "tags": [
+      "deli",
+      "sandwiches"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Forest",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Takeout restaurant in south Long Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Deadman's Cay",
+        "lat": 23.168,
+        "lng": -75.088
+      }
+    ],
+    "services": [],
+    "tags": [
+      "takeout"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Seaside Village at Jerry Wells",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Seaside restaurant on Queen's Highway at Jerry Wells, Long Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Jerry Wells",
+        "lat": 23.1,
+        "lng": -75.05,
+        "address": "Queen's Highway"
+      }
+    ],
+    "phone": "242-337-0119",
+    "services": [],
+    "tags": [
+      "waterfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Harbour Breeze Villas",
+    "categoryId": "hotels",
+    "subcategories": [
+      "rentals"
+    ],
+    "description": "Villas in Clarence Town, Long Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Clarence Town",
+        "lat": 23.1,
+        "lng": -74.96
+      }
+    ],
+    "phone": "242-337-3088",
+    "services": [],
+    "tags": [
+      "villas"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (Marlin Magazine), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Long Island Bonefishing Lodge",
+    "categoryId": "fishing",
+    "subcategories": [
+      "hotels"
+    ],
+    "description": "Bonefishing lodge with a bar and lounge at Deadman's Cay.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Deadman's Cay",
+        "lat": 23.175,
+        "lng": -75.095
+      }
+    ],
+    "phone": "242-337-0166",
+    "services": [],
+    "tags": [
+      "bonefishing",
+      "lodge"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (Marlin Magazine, bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Atlantic Hydeaway Bonefish Lodge",
+    "categoryId": "fishing",
+    "subcategories": [
+      "hotels",
+      "restaurants"
+    ],
+    "description": "Bonefish lodge, hotel and restaurant at Buckley's, Long Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Buckley's",
+        "lat": 23.28,
+        "lng": -75.12
+      }
+    ],
+    "phone": "242-472-8080",
+    "services": [],
+    "tags": [
+      "bonefishing",
+      "lodge"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (bahamasb2b.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Cap'n Jack's",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Waterfront restaurant and bar in Hope Town, Elbow Cay, open for lunch and dinner Monday to Saturday.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Hope Town",
+        "lat": 26.539,
+        "lng": -76.959
+      }
+    ],
+    "phone": "242-366-0247",
+    "website": "https://capnjackshopetown.com",
+    "services": [],
+    "tags": [
+      "waterfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (noonsite.com, Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Pete's Pub & Gallery",
+    "categoryId": "bars",
+    "subcategories": [
+      "restaurants",
+      "shopping"
+    ],
+    "description": "Beach bar and bronze-art gallery at Little Harbour, Abaco, reached by boat or a rough road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Little Harbour",
+        "lat": 26.33,
+        "lng": -76.995
+      }
+    ],
+    "services": [],
+    "tags": [
+      "beach bar",
+      "art gallery"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Fodor's, caribjournal.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Wally's",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Fine-dining restaurant in Marsh Harbour.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.544,
+        "lng": -77.059
+      }
+    ],
+    "services": [],
+    "tags": [
+      "fine dining"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Curly Tails Restaurant & Bar",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Waterfront restaurant and bar in Marsh Harbour.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.547,
+        "lng": -77.065
+      }
+    ],
+    "services": [],
+    "tags": [
+      "waterfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "St Andrew's School",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "International IB primary and secondary school on Yamacraw Hill Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Yamacraw",
+        "lat": 25.04,
+        "lng": -77.28,
+        "address": "Yamacraw Hill Road"
+      }
+    ],
+    "phone": "242-324-2621",
+    "services": [],
+    "tags": [
+      "IB",
+      "private school",
+      "international school"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (english-schools.org, Wikipedia), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "St. Augustine's College",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Catholic secondary school for grades 7 to 12, founded in 1945.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.05,
+        "lng": -77.3
+      }
+    ],
+    "services": [],
+    "tags": [
+      "private school",
+      "high school",
+      "catholic"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (Wikipedia), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Aquinas College",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Catholic secondary school in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.33
+      }
+    ],
+    "services": [],
+    "tags": [
+      "private school",
+      "high school",
+      "catholic"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (internationalschoolsearch.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
