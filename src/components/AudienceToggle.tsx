@@ -30,7 +30,7 @@ export default function AudienceToggle({ value, tone = "dark" }: { value: Audien
             role="radio"
             aria-checked={on}
             onClick={() => set(a)}
-            className={`min-h-[40px] px-4 text-[15px] font-medium transition-colors duration-200 ${on ? (dark ? "bg-sand text-ocean" : "bg-ocean text-sand") : dark ? "text-sand hover:bg-ocean-3" : "text-ink hover:bg-sand-3"}`}
+            className={`min-h-[40px] px-4 text-[15px] font-medium transition-colors duration-200 ${on ? (dark ? "bg-bank text-ocean" : "bg-bank text-ocean") : dark ? "text-ink hover:bg-ocean-3" : "text-ink hover:bg-sand-3"}`}
           >
             {label}
           </button>

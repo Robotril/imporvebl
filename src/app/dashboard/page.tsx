@@ -98,7 +98,7 @@ function DashboardBody({ l, pendingCount, ids }: { l: NonNullable<ReturnType<typ
       {ids.length > 1 && (
         <nav aria-label="Your listings" className="mt-6 flex flex-wrap gap-2">
           {ids.map((i) => (
-            <Link key={i} href={`/dashboard?id=${i}`} className={`px-3 py-2 text-[15px] ${i === l.id ? "bg-ocean text-sand" : "bg-sand-2"}`}>
+            <Link key={i} href={`/dashboard?id=${i}`} className={`px-3 py-2 text-[15px] ${i === l.id ? "bg-ocean text-ink" : "bg-sand-2"}`}>
               {listingById(i)?.name ?? i}
             </Link>
           ))}

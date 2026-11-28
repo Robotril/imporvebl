@@ -72,10 +72,11 @@ export default function BahamasMap({ pins = [], focusIsland, activeId, onHover, 
   const y = (lat: number) => ((bounds.maxLat - lat) / (bounds.maxLat - bounds.minLat)) * H;
   const scale = W / ((bounds.maxLng - bounds.minLng) * 60); // px per nautical-mile-ish, for stroke sizing
 
-  const land = tone === "dark" ? "#44c2bd" : "#e1d8c7";
-  const landFocus = tone === "dark" ? "#8fdcd6" : "#44c2bd";
-  const sea = tone === "dark" ? "#123d61" : "#fffdf9";
-  const pinColor = tone === "dark" ? "#f1c04f" : "#0a2c4a";
+  // Night chart: land as lit shallows on a deep sea. "dark" is the deeper variant for cards.
+  const land = tone === "dark" ? "#1f6f78" : "#1b5466";
+  const landFocus = "#1f7a80";
+  const sea = tone === "dark" ? "#020c15" : "#0a1f30";
+  const pinColor = "#ffcb5c";
   const pinR = 16; // viewBox units; the map renders ~300–700px wide
 
   return (
@@ -83,7 +84,7 @@ export default function BahamasMap({ pins = [], focusIsland, activeId, onHover, 
       {islands.map((isl) => {
         const focus = isl.id === focusIsland || isl.id === hoverIsland;
         const shape = isl.shape.map((ring, i) => (
-          <polygon key={i} points={ring.map(([lng, lat]) => `${x(lng).toFixed(1)},${y(lat).toFixed(1)}`).join(" ")} fill={focus ? landFocus : land} stroke={focus ? landFocus : land} strokeWidth={Math.max(2, 3 * scale)} strokeLinejoin="round" style={{ transition: "fill 200ms" }} />
+          <polygon key={i} points={ring.map(([lng, lat]) => `${x(lng).toFixed(1)},${y(lat).toFixed(1)}`).join(" ")} fill={focus ? landFocus : land} stroke={focus ? "#46e0cf" : land} strokeWidth={Math.max(2, 3 * scale)} strokeLinejoin="round" style={{ transition: "fill 200ms" }} />
         ));
         const cx = x(isl.lng);
         const cy = y(isl.lat);
@@ -93,7 +94,7 @@ export default function BahamasMap({ pins = [], focusIsland, activeId, onHover, 
           <g onMouseEnter={() => setHoverIsland(isl.id)} onMouseLeave={() => setHoverIsland(null)} onFocus={() => setHoverIsland(isl.id)} onBlur={() => setHoverIsland(null)}>
             {shape}
             {showLabel && (
-              <text x={cx + 14} y={cy + 5} fontSize={18} fontWeight={500} fill={tone === "dark" ? "#f6f2ea" : "#1d2329"} style={{ pointerEvents: "none" }}>
+              <text x={cx + 14} y={cy + 5} fontSize={18} fontWeight={500} fill="#eef3f1" style={{ pointerEvents: "none" }}>
                 {isl.short}
               </text>
             )}

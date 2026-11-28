@@ -25,7 +25,7 @@ export default async function IslandsPage() {
     <>
       <SiteHeader tone="dark" />
       <main id="main">
-        <section className="bg-ocean pb-20 pt-10 text-sand">
+        <section className="bg-ocean pb-20 pt-10 text-ink">
           <div className="frame grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-4">
               <h1 className="text-[clamp(44px,5.6vw,92px)] leading-[0.95]">Sixteen island groups</h1>

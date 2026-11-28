@@ -22,7 +22,7 @@ export function TrustBadge({ l }: { l: Pick<Listing, "verification"> }) {
       return <span className="text-small font-medium text-muted" title="Submitted by the community and moderated, not yet verified">Community listing</span>;
     case "sample":
       return (
-        <span className="inline-flex items-center bg-[#ece4f6] px-1.5 py-0.5 text-small font-medium text-sample" title="Demonstration data. This is not a real business.">
+        <span className="inline-flex items-center bg-[#2a1f3d] px-1.5 py-0.5 text-small font-medium text-sample" title="Demonstration data. This is not a real business.">
           Sample listing
         </span>
       );
@@ -32,7 +32,7 @@ export function TrustBadge({ l }: { l: Pick<Listing, "verification"> }) {
 export function SponsoredLabel({ tier }: { tier: Listing["tier"] }) {
   if (tier === "free") return null;
   return (
-    <span className="inline-flex items-center bg-gold px-1.5 py-0.5 text-small font-semibold text-ink" title="This business pays for this placement. It does not affect organic ranking.">
+    <span className="inline-flex items-center bg-gold px-1.5 py-0.5 text-small font-semibold text-ocean" title="This business pays for this placement. It does not affect organic ranking.">
       Sponsored
     </span>
   );
@@ -105,7 +105,7 @@ export function InitialTile({ l, className = "" }: { l: Pick<Listing, "name" | "
 }
 
 export function Notice({ children, tone = "info" }: { children: React.ReactNode; tone?: "info" | "warn" | "success" }) {
-  const bg = tone === "warn" ? "bg-gold-2" : tone === "success" ? "bg-bank-2" : "bg-sand-2";
+  const bg = tone === "warn" ? "bg-gold-2" : tone === "success" ? "bg-glow" : "bg-sand-2";
   return <div className={`${bg} px-4 py-3 text-[16px]`}>{children}</div>;
 }
 

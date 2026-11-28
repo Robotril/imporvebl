@@ -29,7 +29,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
     <>
       <SiteHeader tone="dark" />
       <main id="main">
-        <section className="bg-ocean pb-16 pt-10 text-sand">
+        <section className="bg-ocean pb-16 pt-10 text-ink">
           <div className="frame grid gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <h1 className="text-[clamp(48px,6vw,104px)] leading-[0.92]">Ask The Bahamas</h1>

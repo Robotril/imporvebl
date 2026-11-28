@@ -6,6 +6,7 @@ import SearchBox from "@/components/SearchBox";
 import AudienceToggle from "@/components/AudienceToggle";
 import IslandIndex from "@/components/IslandIndex";
 import Tide from "@/components/Tide";
+import SonarChart from "@/components/SonarChart";
 import BahamasMap from "@/components/BahamasMap";
 import Ticker from "@/components/Ticker";
 import CountUp from "@/components/CountUp";
@@ -23,7 +24,6 @@ export const dynamic = "force-dynamic";
 
 const MONTHS = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-const TAB_TONES = ["#44c2bd", "#8fdcd6", "#f1c04f", "#fbe9b8", "#f6f2ea", "#ece5d8", "#8fdcd6", "#44c2bd"];
 
 const GROUPS: { id: CategoryGroup; label: string }[] = [
   { id: "food", label: "Food & drink" },
@@ -46,17 +46,16 @@ const EXPERIENCES = [
 ];
 
 const WORD_TILES: [string, string][] = [
-  ["#0a2c4a", "#f6f2ea"],
-  ["#44c2bd", "#0a2c4a"],
-  ["#ece5d8", "#1d2329"],
-  ["#f1c04f", "#1d2329"],
+  ["#0b2131", "#eef3f1"],
+  ["#46e0cf", "#020c15"],
+  ["#12304a", "#eef3f1"],
+  ["#ffcb5c", "#020c15"],
 ];
 
 export default async function Home() {
   await loadStoreWithLogs();
   const audience = await getAudience();
   const d = homeData(audience);
-  const hero = photos["hero"];
   const visiting = audience === "visitor";
 
   return (
@@ -64,9 +63,9 @@ export default async function Home() {
       <SiteHeader tone="dark" />
       <main id="main">
         {/* ── Hero ───────────────────────────────────────────── */}
-        <section className="relative overflow-hidden bg-ocean text-sand">
+        <section className="contours relative overflow-hidden bg-ocean text-ink">
           <div className="frame relative grid min-h-[calc(100svh-72px-120px)] items-center gap-10 pb-16 pt-10 lg:grid-cols-12 lg:pb-24 lg:pt-14">
-            <div className="relative z-10 lg:col-span-8">
+            <div className="relative z-10 lg:col-span-6">
               <div data-reveal style={{ ["--i" as string]: 0 }}>
                 <AudienceToggle value={audience} />
               </div>
@@ -84,7 +83,7 @@ export default async function Home() {
                   </span>
                 ))}
               </h1>
-              <p data-reveal style={{ ["--i" as string]: 2 }} className="mt-8 max-w-[46ch] text-lead text-sand">
+              <p data-reveal style={{ ["--i" as string]: 2 }} className="mt-8 max-w-[46ch] text-lead text-ink">
                 Discover businesses, restaurants, services, experiences, and places across every island.
               </p>
               <div data-reveal style={{ ["--i" as string]: 3 }} className="mt-10 max-w-[820px]">
@@ -100,21 +99,15 @@ export default async function Home() {
                     <dt className="sr-only">{label}</dt>
                     <dd>
                       <CountUp value={n as number} className="block text-[clamp(30px,3.2vw,48px)] font-semibold leading-none tracking-[-0.04em] text-bank-2" />
-                      <span className="mt-1.5 block text-[15px] text-sand">{label}</span>
+                      <span className="mt-1.5 block text-[15px] text-ink">{label}</span>
                     </dd>
                   </div>
                 ))}
               </dl>
             </div>
-            {/* The motif at full scale: the bank's curved edge, holding the shallows seen from the air. */}
-            <div className="relative -mr-[var(--gutter)] h-[46svh] lg:col-span-4 lg:h-[min(78svh,820px)]" data-reveal style={{ ["--i" as string]: 2 }}>
-              <div className="absolute inset-0 overflow-hidden bg-bank bank">
-                {hero && (
-                  <div className="hero-parallax absolute inset-0">
-                    <Image src={hero.src} alt={hero.alt} fill priority sizes="(min-width:1024px) 42vw, 100vw" className="drift object-cover" style={{ objectPosition: hero.position }} />
-                  </div>
-                )}
-              </div>
+            {/* The night chart: every island group, glowing banks, real places pulsing. */}
+            <div className="relative lg:col-span-6 lg:-mr-[calc(var(--gutter)*1.5)]" data-reveal style={{ ["--i" as string]: 2 }}>
+              <SonarChart counts={d.countByIsland} />
             </div>
           </div>
 
@@ -125,8 +118,7 @@ export default async function Home() {
                 <li key={c.id}>
                   <Link
                     href={searchHref(c.q)}
-                    className="group lift flex h-[92px] flex-col justify-between px-4 py-3 text-ink bank-sm"
-                    style={{ background: TAB_TONES[i] }}
+                    className="key group flex h-[92px] flex-col justify-between px-4 py-3 text-ink"
                   >
                     <span className="text-[17px] font-semibold leading-tight tracking-[-0.02em]">{c.label}</span>
                     <span className="flex items-center justify-between text-small tabular">
@@ -199,7 +191,7 @@ export default async function Home() {
         <Ticker items={d.searches.slice(0, 10)} />
 
         {/* ── 2. Discover the islands ────────────────────────── */}
-        <section className="bg-ocean py-28 text-sand md:py-36" aria-labelledby="islands-h">
+        <section className="bg-ocean py-28 text-ink md:py-36" aria-labelledby="islands-h">
           <div className="frame">
             <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
               <h2 id="islands-h" data-reveal className="text-head">
@@ -397,7 +389,7 @@ export default async function Home() {
         {/* ── 8. Popular searches: a wall of words ─────────────── */}
         <section className="px-2 pb-2" aria-labelledby="searches-h">
           <ul className="grid grid-cols-2 gap-1.5 md:grid-cols-4">
-            <li className="flex aspect-square flex-col justify-end bg-ocean p-5 text-sand md:p-8">
+            <li className="flex aspect-square flex-col justify-end bg-ocean p-5 text-ink md:p-8">
               <h2 id="searches-h" className="text-[clamp(30px,4vw,64px)] leading-[0.95]">
                 Popular searches
               </h2>
@@ -428,13 +420,13 @@ export default async function Home() {
                 <Link href="/list-your-business" className="btn btn-dark">
                   List your business, free
                 </Link>
-                <Link href="/list-your-business#plans" className="btn bg-paper text-ink hover:bg-sand">
+                <Link href="/list-your-business#plans" className="btn bg-ocean text-ink hover:bg-ocean-2">
                   See Featured and Premium
                 </Link>
               </div>
             </div>
             <div className="order-2 h-[120px] bg-ocean md:order-first md:col-span-2 md:h-auto" aria-hidden />
-            <div className="relative order-3 h-[120px] overflow-hidden bg-bank-2 md:col-span-2 md:h-auto" aria-hidden>
+            <div className="relative order-3 h-[120px] overflow-hidden bg-glow md:col-span-2 md:h-auto" aria-hidden>
               {photos["cta"] && <Image src={photos["cta"].src} alt="" fill sizes="20vw" className="object-cover" />}
             </div>
           </div>

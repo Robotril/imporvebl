@@ -8,7 +8,7 @@ import { islands } from "@/lib/data/islands";
 function Msg({ s }: { s: FormState }) {
   if (!s.message) return null;
   return (
-    <p role={s.ok ? "status" : "alert"} className={`px-4 py-3 text-[16px] ${s.ok ? "bg-bank-2" : "bg-gold-2"}`}>
+    <p role={s.ok ? "status" : "alert"} className={`px-4 py-3 text-[16px] ${s.ok ? "bg-glow" : "bg-gold-2"}`}>
       {s.message}
     </p>
   );
@@ -291,7 +291,7 @@ export function SignInForm({ next, need }: { next?: string; need?: string }) {
             ["owner", "Business owner", "Manage a listing"],
             ["admin", "Administrator", "Moderate and analyse"],
           ].map(([v, label, d]) => (
-            <label key={v} className={`cursor-pointer p-3 transition-colors ${role === v ? "bg-ocean text-sand" : "bg-sand-2 hover:bg-sand-3"}`}>
+            <label key={v} className={`cursor-pointer p-3 transition-colors ${role === v ? "bg-ocean text-ink" : "bg-sand-2 hover:bg-sand-3"}`}>
               <input type="radio" name="role" value={v} checked={role === v} onChange={() => setRole(v)} className="sr-only" />
               <span className="block font-medium">{label}</span>
               <span className="block text-small opacity-80">{d}</span>

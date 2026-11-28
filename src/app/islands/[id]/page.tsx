@@ -60,7 +60,7 @@ export default async function IslandPage({ params }: P) {
     <>
       <SiteHeader tone="dark" />
       <main id="main">
-        <section className="bg-ocean pb-16 text-sand">
+        <section className="bg-ocean pb-16 text-ink">
           <div className="frame grid gap-10 pt-6 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-6">
               <nav aria-label="Other islands" className="no-scrollbar -mx-[var(--gutter)] mb-10 flex gap-2 overflow-x-auto px-[var(--gutter)]">
@@ -151,7 +151,7 @@ export default async function IslandPage({ params }: P) {
           );
         })}
 
-        <section id="travel" className="scroll-mt-6 bg-ocean py-20 text-sand" aria-labelledby="travel-h">
+        <section id="travel" className="scroll-mt-6 bg-ocean py-20 text-ink" aria-labelledby="travel-h">
           <div className="frame grid gap-10 lg:grid-cols-12">
             <h2 id="travel-h" className="text-head lg:col-span-4">
               Travel information

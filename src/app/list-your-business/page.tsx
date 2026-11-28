@@ -11,7 +11,7 @@ export default function ListYourBusiness() {
     <>
       <SiteHeader tone="dark" />
       <main id="main">
-        <section className="bg-ocean pb-24 pt-10 text-sand">
+        <section className="bg-ocean pb-24 pt-10 text-ink">
           <div className="frame grid gap-10 lg:grid-cols-12 lg:items-end">
             <h1 className="text-[clamp(48px,6.4vw,110px)] leading-[0.92] lg:col-span-7">Get found on every island</h1>
             <div className="lg:col-span-5">

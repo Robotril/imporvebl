@@ -5,15 +5,15 @@ import { PHOTO_CREDITS } from "@/lib/data/photos";
 // The close: the name built from blocks of sea and bank, then plain links.
 const LETTERS = "BAHAMAS".split("");
 const HEIGHTS = [100, 78, 92, 66, 86, 72, 96];
-const FILLS = ["#44c2bd", "#123d61", "#8fdcd6", "#1c5078", "#44c2bd", "#f1c04f", "#8fdcd6"];
+const FILLS = ["#46e0cf", "#0a2538", "#a6f3ea", "#123a57", "#46e0cf", "#ffcb5c", "#a6f3ea"];
 
 export default function SiteFooter() {
   return (
-    <footer className="bg-ocean pt-2 text-sand">
+    <footer className="bg-ocean pt-2 text-ink">
       <div className="frame pt-0">
         <div className="flex h-[22svh] min-h-[150px] items-end gap-1 md:h-[34svh] md:max-h-[340px]" aria-hidden>
           {LETTERS.map((ch, i) => (
-            <div key={i} className={`flex flex-1 items-end justify-center pb-[2%] ${i === 0 ? "bank-sm" : ""} ${i === LETTERS.length - 1 ? "bank" : ""}`} style={{ height: `${HEIGHTS[i]}%`, background: FILLS[i], color: FILLS[i] === "#123d61" || FILLS[i] === "#1c5078" ? "#f6f2ea" : "#0a2c4a" }}>
+            <div key={i} className={`flex flex-1 items-end justify-center pb-[2%] ${i === 0 ? "bank-sm" : ""} ${i === LETTERS.length - 1 ? "bank" : ""}`} style={{ height: `${HEIGHTS[i]}%`, background: FILLS[i], color: FILLS[i] === "#0a2538" || FILLS[i] === "#123a57" ? "#eef3f1" : "#020c15" }}>
               <span className="text-[clamp(40px,11vw,190px)] font-semibold leading-[0.8] tracking-[-0.06em]">{ch}</span>
             </div>
           ))}
@@ -64,7 +64,7 @@ export default function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-4 pb-10 text-small text-sand/80 md:flex-row md:items-start md:justify-between">
+        <div className="mt-14 flex flex-col gap-4 pb-10 text-small text-ink/80 md:flex-row md:items-start md:justify-between">
           <div className="max-w-4xl">
             <p>© {new Date().getFullYear()} Bahamas Search. Listings marked “Sample listing” are demonstration data, not real businesses.</p>
             {PHOTO_CREDITS.length > 0 && <p className="mt-2">Photographs: {PHOTO_CREDITS.join(" · ")}</p>}

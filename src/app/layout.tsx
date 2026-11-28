@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Reveal from "@/components/Reveal";
+import CommandPalette from "@/components/CommandPalette";
 import { siteUrl } from "@/lib/format";
 
 export const metadata: Metadata = {
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
   icons: { icon: "/icon.svg" },
 };
 
-export const viewport: Viewport = { themeColor: "#0a2c4a", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#020c15", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         {children}
         <Reveal />
+        <CommandPalette />
       </body>
     </html>
   );

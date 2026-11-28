@@ -91,7 +91,7 @@ export default function GoogleMap({
               role="radio"
               aria-checked={maptype === t}
               onClick={() => switchType(t)}
-              className={`min-h-[36px] px-3 text-[14px] font-medium transition-colors duration-150 ${maptype === t ? "bg-ocean text-sand" : "bg-sand-2 text-ink hover:bg-sand-3"}`}
+              className={`min-h-[36px] px-3 text-[14px] font-medium transition-colors duration-150 ${maptype === t ? "bg-ocean text-ink" : "bg-sand-2 text-ink hover:bg-sand-3"}`}
             >
               {t === "satellite" ? "Satellite" : "Map"}
             </button>

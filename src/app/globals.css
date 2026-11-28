@@ -11,22 +11,24 @@
 */
 
 @theme {
-  --color-ocean: #0a2c4a;
-  --color-ocean-2: #123d61;
-  --color-ocean-3: #1c5078;
-  --color-bank: #44c2bd;
-  --color-bank-2: #8fdcd6;
-  --color-bank-ink: #0b6d69;
-  --color-sand: #f6f2ea;
-  --color-sand-2: #ece5d8;
-  --color-sand-3: #e1d8c7;
-  --color-paper: #fffdf9;
-  --color-ink: #1d2329;
-  --color-muted: #545c64;
-  --color-gold: #f1c04f;
-  --color-gold-2: #fbe9b8;
-  --color-coral: #c4472f;
-  --color-sample: #6b4e9b;
+  /* Night chart palette: abyss, shelf and bank, lit by bioluminescent turquoise. */
+  --color-ocean: #020c15; /* deepest: hero, footer, dark text on bright fills */
+  --color-ocean-2: #0a2538;
+  --color-ocean-3: #123a57;
+  --color-bank: #46e0cf; /* the shallow bank glowing: actions, live data */
+  --color-bank-2: #a6f3ea; /* bank light: text accents on dark */
+  --color-bank-ink: #5fe6d6; /* accent text on page */
+  --color-sand: #061420; /* page ground */
+  --color-sand-2: #0b2131; /* raised surface */
+  --color-sand-3: #12304a; /* hover / pressed surface, field borders */
+  --color-paper: #0c2335; /* cards, fields */
+  --color-ink: #eef3f1; /* text: moonlit sand */
+  --color-muted: #94adbb;
+  --color-gold: #ffcb5c; /* paid placements only */
+  --color-gold-2: #2b2412;
+  --color-coral: #ff8a6b;
+  --color-sample: #cbb5f5;
+  --color-glow: #0f3d3c;
 
   --font-sans: "Switzer", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
@@ -61,7 +63,7 @@
 
 :root {
   --gutter: clamp(16px, 3vw, 40px);
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 html {
@@ -95,8 +97,8 @@ p {
 }
 
 ::selection {
-  background: var(--color-bank-2);
-  color: var(--color-ink);
+  background: var(--color-bank);
+  color: var(--color-ocean);
 }
 
 :focus-visible {
@@ -156,11 +158,11 @@ p {
   background: var(--color-bank-2);
 }
 .btn-dark {
-  background: var(--color-ocean);
-  color: var(--color-sand);
+  background: var(--color-ink);
+  color: var(--color-ocean);
 }
 .btn-dark:hover {
-  background: var(--color-ocean-3);
+  background: var(--color-bank-2);
 }
 .btn-quiet {
   background: var(--color-sand-2);
@@ -438,4 +440,113 @@ label.lbl {
     opacity: 1;
     transform: none;
   }
+}
+
+/* ── Night chart v3 ────────────────────────────────────────────────────── */
+
+/* Sonar sweep: a static conic wedge, rotated (compositor-only). */
+@keyframes sweep {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.sonar-sweep {
+  background: conic-gradient(from 0deg, transparent 0deg 300deg, rgb(70 224 207 / 0.02) 320deg, rgb(70 224 207 / 0.16) 359deg, transparent 360deg);
+  animation: sweep 10s linear infinite;
+}
+
+/* Soundings pulse outward from real places. */
+@keyframes ping {
+  from {
+    transform: scale(0.3);
+    opacity: 0.75;
+  }
+  to {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+.ping {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ping 2.4s var(--ease-out) infinite;
+  animation-delay: var(--d, 0s);
+}
+
+/* Islands on the chart light up under the pointer or keyboard focus. */
+.chart-island polygon {
+  fill: #1b5466;
+  stroke: #46e0cf;
+  stroke-opacity: 0.55;
+  transition: fill 180ms var(--ease-out);
+}
+.chart-island:hover polygon,
+.chart-island:focus-visible polygon {
+  fill: #46e0cf;
+}
+.chart-island:focus-visible {
+  outline: none;
+}
+
+/* Instrument keys: the category row. A thin lit edge appears on hover. */
+.key {
+  position: relative;
+  background: var(--color-sand-2);
+  transition: background-color 180ms var(--ease-out), transform 220ms var(--ease-out);
+}
+.key::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: var(--color-bank);
+  transform: scaleX(0.15);
+  transform-origin: left;
+  opacity: 0.6;
+  transition: transform 260ms var(--ease-out), opacity 260ms var(--ease-out);
+}
+.key:hover {
+  background: var(--color-sand-3);
+}
+.key:hover::before,
+.key:focus-visible::before {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+/* Faint depth contours behind dark sections: one static SVG, no animation. */
+.contours {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%2346e0cf' stroke-opacity='0.06'%3E%3Cpath d='M-50 120c120-60 220 40 340-10s210-90 360-20'/%3E%3Cpath d='M-50 200c140-50 230 50 360 0s200-80 340-20'/%3E%3Cpath d='M-50 290c150-40 240 60 370 10s190-70 330-10'/%3E%3Cpath d='M-50 390c130-60 250 40 380-10s180-60 320 0'/%3E%3Cpath d='M-50 480c140-50 240 50 370 0s190-70 330-10'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 600px 600px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sonar-sweep,
+  .ping {
+    animation: none !important;
+  }
+  .ping {
+    opacity: 0;
+  }
+}
+
+/* Command palette opens with a short scale + fade (compositor-only). */
+@keyframes palette-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+dialog.palette[open] {
+  animation: palette-in 180ms var(--ease-out);
+}
+dialog.palette::backdrop {
+  animation: fade-in 180ms var(--ease-out);
+}
+kbd {
+  font-family: inherit;
 }

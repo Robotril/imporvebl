@@ -54,9 +54,9 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
         </div>
         <nav aria-label="Admin sections" className="no-scrollbar mt-6 flex gap-1 overflow-x-auto">
           {TABS.map(([t, label]) => (
-            <Link key={t} href={`/admin?tab=${t}`} aria-current={t === tab ? "page" : undefined} className={`flex-none px-4 py-2.5 text-[15px] font-medium ${t === tab ? "bg-ocean text-sand" : "bg-sand-2 hover:bg-sand-3"}`}>
+            <Link key={t} href={`/admin?tab=${t}`} aria-current={t === tab ? "page" : undefined} className={`flex-none px-4 py-2.5 text-[15px] font-medium ${t === tab ? "bg-ocean text-ink" : "bg-sand-2 hover:bg-sand-3"}`}>
               {label}
-              {counts[t] ? <span className="ml-2 bg-gold px-1.5 text-ink tabular">{counts[t]}</span> : null}
+              {counts[t] ? <span className="ml-2 bg-gold px-1.5 text-ocean tabular">{counts[t]}</span> : null}
             </Link>
           ))}
         </nav>

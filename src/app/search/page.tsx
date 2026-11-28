@@ -202,7 +202,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
                     </Link>
                   )}
                   {res.understanding.attributes.map((a) => (
-                    <span key={a.key} className="bg-bank-2 px-2.5 py-1">{a.label}</span>
+                    <span key={a.key} className="bg-glow px-2.5 py-1">{a.label}</span>
                   ))}
                 </div>
               )}

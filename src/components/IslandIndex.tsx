@@ -26,7 +26,7 @@ export default function IslandIndex({ rows }: { rows: IslandRow[] }) {
               href={`/islands/${r.id}`}
               onMouseEnter={() => setActive(i)}
               onFocus={() => setActive(i)}
-              className={`group flex items-baseline justify-between gap-6 py-2 transition-colors duration-200 lg:py-1.5 ${i === active ? "text-sand" : "text-sand lg:text-bank-2"}`}
+              className={`group flex items-baseline justify-between gap-6 py-2 transition-colors duration-200 lg:py-1.5 ${i === active ? "text-ink" : "text-ink lg:text-bank-2"}`}
             >
               <span className="flex items-baseline gap-4">
                 <span className={`bank-bullet translate-y-[-0.1em] text-bank transition-opacity duration-200 ${i === active ? "opacity-100" : "opacity-0"}`} aria-hidden />
@@ -51,7 +51,7 @@ export default function IslandIndex({ rows }: { rows: IslandRow[] }) {
               ) : null,
             )}
           </div>
-          <p className="mt-5 text-lead text-sand">{a.character}</p>
+          <p className="mt-5 text-lead text-ink">{a.character}</p>
           <Link href={`/islands/${a.id}`} className="link mt-3 inline-block text-[17px] font-medium text-bank-2">
             Explore {a.name}
           </Link>
