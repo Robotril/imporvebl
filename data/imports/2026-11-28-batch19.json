@@ -1,0 +1,779 @@
+[
+  {
+    "name": "Last Chance Convenience Store",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Convenience store on King Street, Port Nelson, Rum Cay.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "rum-cay",
+        "settlement": "Port Nelson",
+        "lat": 23.652,
+        "lng": -74.84,
+        "address": "King Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "convenience store",
+      "supplies"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "rum-cay"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Maxine's",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Small store in Duncan Town that takes orders for supplies delivered by the mailboat. Check that it is still operating.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "ragged-island",
+        "settlement": "Duncan Town",
+        "lat": 22.19,
+        "lng": -75.72
+      }
+    ],
+    "services": [],
+    "tags": [
+      "supplies",
+      "mailboat orders"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "ragged-island"
+    ],
+    "source": "Third-party listing (older cruising guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Paradise Villas",
+    "categoryId": "guest-houses",
+    "subcategories": [
+      "restaurants"
+    ],
+    "description": "Simple air-conditioned rooms and a restaurant serving the day's catch, a short walk from the pier in Abraham's Bay.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "mayaguana",
+        "settlement": "Abraham's Bay",
+        "lat": 22.362,
+        "lng": -73.0
+      }
+    ],
+    "phone": "242-339-3065",
+    "services": [],
+    "tags": [
+      "seafood"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "mayaguana"
+    ],
+    "source": "Third-party listing (Wikivoyage, Sygic guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Baycaner Beach Resort",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Beach resort at Pirate's Well, Mayaguana.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "mayaguana",
+        "settlement": "Pirate's Well",
+        "lat": 22.43,
+        "lng": -73.08
+      }
+    ],
+    "phone": "242-339-3726",
+    "services": [],
+    "tags": [
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "mayaguana"
+    ],
+    "source": "Third-party listing (Sygic guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Wildflowers Events & Occasions",
+    "categoryId": "events",
+    "subcategories": [],
+    "description": "Event décor company and full-service wedding planner on Farrington Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Farrington Road",
+        "lat": 25.06,
+        "lng": -77.37,
+        "address": "Farrington Road"
+      }
+    ],
+    "phone": "242-325-1676",
+    "services": [],
+    "tags": [
+      "wedding planner",
+      "event decor",
+      "florist"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nassauparadiseisland.com, weddingwire.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Love of Events",
+    "categoryId": "events",
+    "subcategories": [],
+    "description": "Luxury wedding and events planner in Carmichael West.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Carmichael Road",
+        "lat": 25.02,
+        "lng": -77.41
+      }
+    ],
+    "phone": "242-801-4853",
+    "services": [],
+    "tags": [
+      "wedding planner",
+      "events"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Wedding Planner",
+    "categoryId": "events",
+    "subcategories": [],
+    "description": "Destination wedding planner with over 20 years of experience.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.35
+      }
+    ],
+    "services": [],
+    "tags": [
+      "wedding planner",
+      "destination wedding"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (weddingwire.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Nassau Florist",
+    "categoryId": "shopping",
+    "subcategories": [
+      "events"
+    ],
+    "description": "Long-established flower shop in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.065,
+        "lng": -77.34
+      }
+    ],
+    "services": [],
+    "tags": [
+      "florist",
+      "flowers"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (weddingwire.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Styled Beautiful Events",
+    "categoryId": "events",
+    "subcategories": [],
+    "description": "Wedding floral design service based in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.061,
+        "lng": -77.345
+      }
+    ],
+    "services": [],
+    "tags": [
+      "florist",
+      "wedding flowers"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (weddingwire.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Wedding Productions",
+    "categoryId": "events",
+    "subcategories": [
+      "professional"
+    ],
+    "description": "Wedding photography and film company based in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.062,
+        "lng": -77.346
+      }
+    ],
+    "services": [],
+    "tags": [
+      "photographer",
+      "videographer",
+      "wedding"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (weddingwire.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Lav Lighting, Audio & Visual Rental",
+    "categoryId": "events",
+    "subcategories": [],
+    "description": "Lighting, audio and visual equipment rental.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.36
+      }
+    ],
+    "phone": "242-325-6593",
+    "services": [],
+    "tags": [
+      "AV rental",
+      "sound system",
+      "lighting"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nassauparadiseisland.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Quencom Audio Visual Rental",
+    "categoryId": "events",
+    "subcategories": [],
+    "description": "Audio-visual equipment rental.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.058,
+        "lng": -77.355
+      }
+    ],
+    "phone": "242-361-3147",
+    "services": [],
+    "tags": [
+      "AV rental",
+      "sound system"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nassauparadiseisland.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Movi Group",
+    "categoryId": "events",
+    "subcategories": [],
+    "description": "Audio-visual production and rental company.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.057,
+        "lng": -77.35
+      }
+    ],
+    "phone": "242-394-8950",
+    "services": [],
+    "tags": [
+      "AV rental",
+      "production"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nassauparadiseisland.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Music Conservatory",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Music school on Windsor Avenue with instrumental and orchestral training for all ages, early-childhood music and theory classes.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.34,
+        "address": "Windsor Avenue"
+      }
+    ],
+    "phone": "242-393-4671",
+    "services": [],
+    "tags": [
+      "music lessons",
+      "piano",
+      "violin",
+      "kids"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasb2b.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Emanji School of Arts",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Performing arts school for dance, music, drama, gymnastics and circus arts, off Gladstone Road and Fire Trail Road West.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Gladstone Road",
+        "lat": 25.025,
+        "lng": -77.4
+      }
+    ],
+    "services": [],
+    "tags": [
+      "dance classes",
+      "drama",
+      "kids"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Dance Bahamas School",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Dance school on Nassau Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.068,
+        "lng": -77.351,
+        "address": "Nassau Street"
+      }
+    ],
+    "phone": "242-328-7588",
+    "services": [],
+    "tags": [
+      "dance classes",
+      "ballet"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Karar Dance Academy",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Dance academy on Hutchenson Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.33,
+        "address": "Hutchenson Street"
+      }
+    ],
+    "phone": "242-445-2495",
+    "services": [],
+    "tags": [
+      "dance classes"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Humane Society",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Animal shelter and adoption centre in Chippingham since 1947.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Chippingham",
+        "lat": 25.0705,
+        "lng": -77.366,
+        "address": "Dunmore Avenue, Chippingham"
+      }
+    ],
+    "phone": "242-323-5138",
+    "email": "b_humane@hotmail.com",
+    "website": "https://www.bahamashumane.org",
+    "services": [],
+    "tags": [
+      "animal shelter",
+      "pet adoption",
+      "pets",
+      "potcake"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamashumane.org, Wikipedia), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Alburys Computer & Satellite Repairs",
+    "categoryId": "professional",
+    "subcategories": [
+      "home-services"
+    ],
+    "description": "Computer and satellite repair in Kennedy Subdivision.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Kennedy Subdivision",
+        "lat": 25.05,
+        "lng": -77.36
+      }
+    ],
+    "phone": "242-356-5520",
+    "services": [],
+    "tags": [
+      "computer repair",
+      "satellite"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Information Access Systems (BIAS)",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "IT company at Pineapple Business Park, Airport Industrial Park.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Airport Industrial Park",
+        "lat": 25.04,
+        "lng": -77.44,
+        "address": "2 Pineapple Business Park"
+      }
+    ],
+    "phone": "242-356-7080",
+    "services": [],
+    "tags": [
+      "computer repair",
+      "IT services"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Faxciti",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Computer services at Sunset Park.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Sunset Park",
+        "lat": 25.06,
+        "lng": -77.45,
+        "address": "26 Sunset Park"
+      }
+    ],
+    "phone": "242-362-0361",
+    "services": [],
+    "tags": [
+      "computer repair",
+      "IT services"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Tech Team International",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Computer services on Collins Avenue.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Collins Avenue",
+        "lat": 25.065,
+        "lng": -77.336,
+        "address": "Collins Avenue"
+      }
+    ],
+    "phone": "242-328-8324",
+    "services": [],
+    "tags": [
+      "computer repair",
+      "IT services"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Nassau Techies Group",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Computer and tech support in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.055,
+        "lng": -77.35
+      }
+    ],
+    "phone": "242-362-4279",
+    "services": [],
+    "tags": [
+      "computer repair",
+      "phone repair",
+      "tech support"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "General Printing Supplies",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Printing supplies store on Soldier Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Soldier Road",
+        "lat": 25.035,
+        "lng": -77.332,
+        "address": "Soldier Road"
+      }
+    ],
+    "phone": "242-341-9012",
+    "services": [],
+    "tags": [
+      "printing",
+      "ink",
+      "office supplies"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Business Solutions",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Xerox dealer and office equipment company at 90 Collins Avenue.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Collins Avenue",
+        "lat": 25.066,
+        "lng": -77.335,
+        "address": "90 Collins Avenue"
+      }
+    ],
+    "phone": "242-605-6000",
+    "services": [],
+    "tags": [
+      "printers",
+      "copiers",
+      "office equipment"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (xerox.com dealer locator), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Arawak Agency",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Computer sales and service at Church and Shirley Streets.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.075,
+        "lng": -77.338,
+        "address": "448 Church & Shirley Sts"
+      }
+    ],
+    "phone": "242-356-5592",
+    "services": [],
+    "tags": [
+      "computers",
+      "computer repair"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Computer Cater",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Computer services at Queen's Highway and Moonglow Drive, Bailey Town.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Bailey Town",
+        "lat": 25.737,
+        "lng": -79.29
+      }
+    ],
+    "phone": "242-347-2360",
+    "services": [],
+    "tags": [
+      "computer repair"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Computer Kingdom",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Computer repair and maintenance on Queen's Highway, Grand Bahama.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.53,
+        "lng": -78.7
+      }
+    ],
+    "phone": "242-352-2667",
+    "services": [],
+    "tags": [
+      "computer repair"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Microtech Sales & Services",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Authorised Ricoh dealer at Oak Street and West Settlers Way, Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.53,
+        "lng": -78.69,
+        "address": "#2 Oak St & West Settlers Way"
+      }
+    ],
+    "phone": "242-352-6313",
+    "services": [],
+    "tags": [
+      "printers",
+      "copiers",
+      "office equipment"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
