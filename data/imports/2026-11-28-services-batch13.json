@@ -1,0 +1,649 @@
+[
+  {
+    "name": "Superwash",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Coin laundromat at Nassau Street and Boyd Road, open around the clock, with drop-off service.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.068,
+        "lng": -77.35,
+        "address": "Nassau St & Boyd Rd"
+      }
+    ],
+    "phone": "242-323-4018",
+    "services": [],
+    "tags": [
+      "laundry",
+      "laundromat",
+      "24 hours"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (Frommers), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "New Oriental Dry Cleaner",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Dry cleaner in the Superwash building at Nassau Street and Boyd Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.0681,
+        "lng": -77.3501,
+        "address": "Nassau St & Boyd Rd"
+      }
+    ],
+    "phone": "242-323-7249",
+    "services": [],
+    "tags": [
+      "dry cleaning"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (Frommers), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Super Stop Wash",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Laundromat at Cowpen Road and Faith Avenue.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Faith Avenue",
+        "lat": 25.01,
+        "lng": -77.37,
+        "address": "Cowpen Rd & Faith Ave"
+      }
+    ],
+    "phone": "242-361-8060",
+    "services": [],
+    "tags": [
+      "laundry",
+      "laundromat"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Country Talk Laundromat",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Laundromat on Farrington Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Farrington Road",
+        "lat": 25.06,
+        "lng": -77.37,
+        "address": "Farrington Road"
+      }
+    ],
+    "phone": "242-356-0044",
+    "services": [],
+    "tags": [
+      "laundry",
+      "laundromat"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Faith Avenue Wash",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Laundry on Faith Avenue.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Faith Avenue",
+        "lat": 25.02,
+        "lng": -77.37,
+        "address": "Faith Avenue"
+      }
+    ],
+    "phone": "242-361-2402",
+    "services": [],
+    "tags": [
+      "laundry",
+      "laundromat"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Stop N Wash",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Laundromat on Polaris Drive, Caravel Beach, Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.5,
+        "lng": -78.72,
+        "address": "Polaris Dr, Caravel Beach"
+      }
+    ],
+    "phone": "242-351-9274",
+    "services": [],
+    "tags": [
+      "laundry",
+      "laundromat"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Sunshine Laundromat",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Laundromat at Settlers Way and Sargent Major Road, Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.53,
+        "lng": -78.68,
+        "address": "Settlers Way & Sargent Major Rd"
+      }
+    ],
+    "phone": "242-374-9495",
+    "services": [],
+    "tags": [
+      "laundry",
+      "laundromat"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Kross Town Laundromat",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Laundromat in Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.53,
+        "lng": -78.7
+      }
+    ],
+    "phone": "242-352-5626",
+    "services": [],
+    "tags": [
+      "laundry",
+      "laundromat"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Gwen's Alterations",
+    "categoryId": "home-services",
+    "subcategories": [
+      "shopping"
+    ],
+    "description": "Clothing alterations at Shirley Street Plaza.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.073,
+        "lng": -77.33,
+        "address": "#9 Shirley St Plaza"
+      }
+    ],
+    "phone": "242-393-6227",
+    "services": [],
+    "tags": [
+      "tailor",
+      "alterations"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Hong Kong Tailoring",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Tailor on Rosetta Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Palmdale",
+        "lat": 25.066,
+        "lng": -77.338,
+        "address": "Rosetta Street"
+      }
+    ],
+    "phone": "242-356-7618",
+    "services": [],
+    "tags": [
+      "tailor",
+      "suits"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Ronald's Tailoring",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Tailoring shop on Acklins Street, with other branches in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.061,
+        "lng": -77.333,
+        "address": "Acklins Street"
+      }
+    ],
+    "phone": "242-326-4533",
+    "services": [],
+    "tags": [
+      "tailor",
+      "uniforms"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Kingdom Kids Early Learning & Daycare Centre",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Daycare and early learning centre on Cordeaux Avenue near Washington Street, open weekdays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.061,
+        "lng": -77.334,
+        "address": "Cordeaux Avenue near Washington Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "daycare",
+      "preschool"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Careful Hands Daycare & Preschool",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Daycare and preschool at Warwick Street and Shirlea Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirlea",
+        "lat": 25.065,
+        "lng": -77.32,
+        "address": "#12 Warwick Street & Shirlea Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "daycare",
+      "preschool"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Gateway Learning Centre",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Learning centre on Bernard Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Fox Hill",
+        "lat": 25.05,
+        "lng": -77.3,
+        "address": "150 Bernard Rd"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "daycare",
+      "tutoring"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Kidz Playhouse Centre Nursery & Preschool",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Nursery and preschool on Harmony Street off Carmichael Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Carmichael Road",
+        "lat": 25.02,
+        "lng": -77.39,
+        "address": "Harmony Street, off Carmichael Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "daycare",
+      "preschool",
+      "nursery"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "1-on-1 Pre-School",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Preschool on 4th Terrace, Centreville.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Centreville",
+        "lat": 25.068,
+        "lng": -77.33,
+        "address": "4th Terrace, Centreville"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "preschool",
+      "daycare"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "A Mother's Heart Nursery & Preschool",
+    "categoryId": "schools",
+    "subcategories": [],
+    "description": "Nursery and preschool on Bellot Road West in the Carmichael area.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Carmichael Road",
+        "lat": 25.02,
+        "lng": -77.4,
+        "address": "Bellot Road West"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "daycare",
+      "nursery",
+      "preschool"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Rentokil Tropical Exterminators",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Pest control for homes and businesses, based on 5th Terrace, Centreville, with technicians in Nassau and several Family Islands.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Centreville",
+        "lat": 25.0682,
+        "lng": -77.331,
+        "address": "5th Terrace, Centreville"
+      }
+    ],
+    "phone": "242-322-2157",
+    "website": "https://www.rentokil.com/bs",
+    "services": [],
+    "tags": [
+      "pest control",
+      "termites",
+      "exterminator"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.rentokil.com/bs), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Pest Exterminating & Sanitation Services",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Pest control company on Arundel Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.064,
+        "lng": -77.34,
+        "address": "Arundel Street"
+      }
+    ],
+    "phone": "242-323-2670",
+    "services": [],
+    "tags": [
+      "pest control",
+      "exterminator"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "3J's Pest Control Service & Supplies",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Pest control service with free estimates (phone or WhatsApp).",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.05,
+        "lng": -77.35
+      }
+    ],
+    "phone": "242-825-0808",
+    "services": [],
+    "tags": [
+      "pest control",
+      "termites"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bugs-Or-Us Pest Control & Maintenance",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Pest control and maintenance service on Faith Avenue North.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Faith Avenue",
+        "lat": 25.03,
+        "lng": -77.37,
+        "address": "Faith Avenue North"
+      }
+    ],
+    "phone": "242-341-7933",
+    "services": [],
+    "tags": [
+      "pest control"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "CareyScape",
+    "categoryId": "home-services",
+    "subcategories": [],
+    "description": "Landscaping, property maintenance and tree service based in Westridge.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Westridge",
+        "lat": 25.06,
+        "lng": -77.46
+      }
+    ],
+    "phone": "242-601-2736",
+    "services": [],
+    "tags": [
+      "landscaping",
+      "tree service",
+      "yard work"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (superpages.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Rubis Fuel Dock, Bay Street Marina",
+    "categoryId": "marinas",
+    "subcategories": [],
+    "description": "Rubis marine fuel station on D Dock at Bay Street Marina, East Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.077,
+        "lng": -77.33,
+        "address": "Bay Street Marina, East Bay Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "fuel",
+      "gas station",
+      "boat fuel"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasmarinas.com, superyachtservicesguide.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Ministry of Education, Department of Education",
+    "categoryId": "government",
+    "subcategories": [
+      "schools"
+    ],
+    "description": "Government department responsible for schools and preschools, on University Drive.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Oakes Field",
+        "lat": 25.063,
+        "lng": -77.358,
+        "address": "University Drive"
+      }
+    ],
+    "phone": "242-502-2700",
+    "services": [],
+    "tags": [
+      "school registration",
+      "education"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
