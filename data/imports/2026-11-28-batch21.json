@@ -1,0 +1,386 @@
+[
+  {
+    "name": "Cooper's Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Cooper's Town, North Abaco, open weekdays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Cooper's Town",
+        "lat": 26.87,
+        "lng": -77.51
+      }
+    ],
+    "phone": "242-365-0300",
+    "email": "dphe_CoopersTown@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Ministry of Health Family Islands clinics list), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Old Bight Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Old Bight, Cat Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "Old Bight",
+        "lat": 24.22,
+        "lng": -75.38
+      }
+    ],
+    "phone": "242-342-4049",
+    "email": "dphe_OldBight@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Third-party listing (immigration.gov.bs health page, opm.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Rum Cay Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Port Nelson, Rum Cay.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "rum-cay",
+        "settlement": "Port Nelson",
+        "lat": 23.651,
+        "lng": -74.842
+      }
+    ],
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "rum-cay"
+    ],
+    "source": "Third-party listing (opm.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Pinders Supermarket",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Harbour-front supermarket in Spanish Wells that will deliver.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Spanish Wells",
+        "lat": 25.542,
+        "lng": -76.75
+      }
+    ],
+    "phone": "242-333-4048",
+    "services": [],
+    "tags": [
+      "supermarket",
+      "delivery"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Sawyers Food Stores",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Grocery store in Rock Sound, Eleuthera.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Rock Sound",
+        "lat": 24.865,
+        "lng": -76.161
+      }
+    ],
+    "phone": "242-334-2123",
+    "services": [],
+    "tags": [
+      "supermarket"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Burrows Grocery",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Well-stocked, reasonably priced grocery in Governor's Harbour.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.196,
+        "lng": -76.246
+      }
+    ],
+    "services": [],
+    "tags": [
+      "supermarket"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (theboatgalley.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Market Place Store",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Rock Sound store with a good selection of fresh produce.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Rock Sound",
+        "lat": 24.867,
+        "lng": -76.159
+      }
+    ],
+    "services": [],
+    "tags": [
+      "supermarket",
+      "produce"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Frommers), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Tropic Building Supplies",
+    "categoryId": "hardware",
+    "subcategories": [
+      "construction"
+    ],
+    "description": "Building supplies store at the Merport Building, Freeport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.53,
+        "lng": -78.695,
+        "address": "Merport Building"
+      }
+    ],
+    "phone": "242-352-3558",
+    "services": [],
+    "tags": [
+      "building supplies",
+      "lumber"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Ace Hardware Freeport",
+    "categoryId": "hardware",
+    "subcategories": [],
+    "description": "Ace Hardware store in Freeport, open since 2018.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.532,
+        "lng": -78.692
+      }
+    ],
+    "website": "https://www.acehardware.com/store-details/16973",
+    "services": [],
+    "tags": [
+      "hardware store",
+      "paint",
+      "tools"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Business's own website (www.acehardware.com/store-details/16973), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Nassau Yacht Club",
+    "categoryId": "community",
+    "subcategories": [
+      "marinas"
+    ],
+    "description": "Sailing and yacht club on East Bay Street with over 350 members.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.074,
+        "lng": -77.318,
+        "address": "East Bay Street"
+      }
+    ],
+    "phone": "242-393-5132",
+    "website": "https://www.nassauyachtclub.org",
+    "services": [],
+    "tags": [
+      "sailing",
+      "yacht club",
+      "membership"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.nassauyachtclub.org), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Blue Waves Swim Club",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Competitive swim club in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.05,
+        "lng": -77.35
+      }
+    ],
+    "phone": "242-436-7877",
+    "services": [],
+    "tags": [
+      "swimming",
+      "swim lessons",
+      "kids"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasaquatics.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Lightning Aquatics",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Swim club in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.051,
+        "lng": -77.351
+      }
+    ],
+    "phone": "242-436-2913",
+    "services": [],
+    "tags": [
+      "swimming",
+      "swim lessons",
+      "kids"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasaquatics.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Ocean Club, A Four Seasons Resort",
+    "categoryId": "hotels",
+    "subcategories": [
+      "entertainment"
+    ],
+    "description": "Luxury resort on Paradise Island with the Ocean Club Golf Course, tennis and padel courts.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Paradise Island",
+        "lat": 25.09,
+        "lng": -77.3
+      }
+    ],
+    "phone": "242-363-2501",
+    "website": "https://www.fourseasons.com/oceanclub",
+    "services": [],
+    "tags": [
+      "golf",
+      "tennis",
+      "padel",
+      "luxury",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.fourseasons.com/oceanclub), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Archery",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Archery club with memberships for individuals and schools, practising at St Paul's Field, Lyford Cay.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Lyford Cay",
+        "lat": 25.025,
+        "lng": -77.52
+      }
+    ],
+    "services": [],
+    "tags": [
+      "archery",
+      "sports",
+      "kids"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (localgymsandfitness.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
