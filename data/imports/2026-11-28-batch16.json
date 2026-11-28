@@ -1,0 +1,719 @@
+[
+  {
+    "name": "Passport Office",
+    "categoryId": "government",
+    "subcategories": [],
+    "description": "Government passport office in the Basden Building on Thompson Boulevard.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Oakes Field",
+        "lat": 25.063,
+        "lng": -77.355,
+        "address": "Basden Building, Thompson Boulevard"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "passport",
+      "passport renewal",
+      "travel documents"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (mofa.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Ministry of Foreign Affairs",
+    "categoryId": "government",
+    "subcategories": [],
+    "description": "Ministry responsible for passports and foreign affairs, at Goodman's Bay Corporate Centre on West Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Goodman's Bay",
+        "lat": 25.075,
+        "lng": -77.375,
+        "address": "Goodman's Bay Corporate Centre, West Bay Street"
+      }
+    ],
+    "phone": "242-356-5956",
+    "email": "mofabahamas@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "passport",
+      "consular"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (mofa.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Department of Immigration",
+    "categoryId": "government",
+    "subcategories": [],
+    "description": "Government immigration department at Hawkins Hill.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Hawkins Hill",
+        "lat": 25.07,
+        "lng": -77.335,
+        "address": "Hawkins Hill"
+      }
+    ],
+    "phone": "242-322-7530",
+    "services": [],
+    "tags": [
+      "work permit",
+      "residency",
+      "visa",
+      "immigration"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.gov.bs government directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "General Post Office",
+    "categoryId": "government",
+    "subcategories": [],
+    "description": "Main post office at the Town Centre Mall, open weekdays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Town Centre Mall",
+        "lat": 25.055,
+        "lng": -77.345,
+        "address": "Town Centre Mall"
+      }
+    ],
+    "phone": "242-322-3344",
+    "email": "bahamaspostoffice@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "post office",
+      "mail",
+      "parcels"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.gov.bs government directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Customs Department",
+    "categoryId": "government",
+    "subcategories": [],
+    "description": "Government customs department.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.355
+      }
+    ],
+    "phone": "242-604-3124",
+    "email": "customs@bahamas.gov.bs",
+    "website": "https://www.bahamascustoms.gov.bs",
+    "services": [],
+    "tags": [
+      "customs",
+      "import duty",
+      "shipping"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamascustoms.gov.bs, bahamas.gov.bs government directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Christ Church Cathedral",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Anglican cathedral on George Street between Bay and Duke Streets, the mother church of the Anglican diocese.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0765,
+        "lng": -77.3425,
+        "address": "George Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "church",
+      "anglican",
+      "historic",
+      "walkable"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com, nassauparadiseisland.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Chat 'N' Chill",
+    "categoryId": "bars",
+    "subcategories": [
+      "restaurants"
+    ],
+    "description": "Beach bar and grill on Stocking Island across the harbour from George Town.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Stocking Island",
+        "lat": 23.53,
+        "lng": -75.765
+      }
+    ],
+    "phone": "242-336-2800",
+    "services": [],
+    "tags": [
+      "beach bar",
+      "stingrays"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Exuma travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Shirley's Seafood Restaurant",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "seafood",
+      "fish-fry"
+    ],
+    "description": "Seafood restaurant at the Fish Fry on Queen's Highway, north of George Town.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.525,
+        "lng": -75.785,
+        "address": "Fish Fry, Queen's Highway"
+      }
+    ],
+    "phone": "242-336-3737",
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Exuma travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Sandpiper Cafe",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "Café in central George Town (formerly Driftwood Cafe).",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.511,
+        "lng": -75.775
+      }
+    ],
+    "services": [],
+    "tags": [
+      "breakfast",
+      "coffee"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Augusta Bay",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars",
+      "guest-houses"
+    ],
+    "description": "Waterfront inn with a restaurant and bar near George Town.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.52,
+        "lng": -75.79
+      }
+    ],
+    "phone": "242-336-2251",
+    "services": [],
+    "tags": [
+      "waterfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Fodor's, minube.net), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Big D's Conch Spot",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Conch stand and bar on Great Exuma. Hours vary, so call ahead.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Steventon",
+        "lat": 23.65,
+        "lng": -75.91
+      }
+    ],
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Exuma travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Tropic Breeze",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Beach bar and restaurant on Great Exuma.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Little Exuma",
+        "lat": 23.47,
+        "lng": -75.67
+      }
+    ],
+    "services": [],
+    "tags": [
+      "beach bar"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Exuma travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Santanna's Bar & Grill",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "seafood",
+      "bars"
+    ],
+    "description": "Beachside bar and grill on Little Exuma, known for lobster and conch.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Little Exuma",
+        "lat": 23.45,
+        "lng": -75.64
+      }
+    ],
+    "services": [],
+    "tags": [
+      "conch",
+      "lobster",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Choppy's Bar & Grill",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Bar and grill at the Exuma Yacht Club & Marina on Queen's Highway, run independently from the marina.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.5112,
+        "lng": -75.7742,
+        "address": "Queen's Highway, Exuma Yacht Club & Marina"
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Salt Resto Bar",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Restaurant and bar at Rokers Point.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Rokers Point",
+        "lat": 23.63,
+        "lng": -75.88
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (OpenTable), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Queen Conch",
+    "categoryId": "bahamian-food",
+    "subcategories": [],
+    "description": "Conch salad stand on Bay Street, Dunmore Town, Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.503,
+        "lng": -76.637,
+        "address": "Bay Street"
+      }
+    ],
+    "phone": "242-333-3811",
+    "services": [],
+    "tags": [
+      "conch salad",
+      "local-food",
+      "waterfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Arthur's Bakery & Cafe",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "Bakery and café at Crown and Dunmore Street, Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.5,
+        "lng": -76.635,
+        "address": "Crown & Dunmore Street"
+      }
+    ],
+    "phone": "242-333-2285",
+    "services": [],
+    "tags": [
+      "bakery",
+      "breakfast"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Eleuthera magazine 2018-19), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Dunmore Deli",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "Deli in Dunmore Town, Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.501,
+        "lng": -76.636
+      }
+    ],
+    "services": [],
+    "tags": [
+      "deli",
+      "sandwiches"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Malcolm 51",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Upscale restaurant on Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.498,
+        "lng": -76.63
+      }
+    ],
+    "services": [],
+    "tags": [
+      "fine dining"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Boathouse Restaurant",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Restaurant on Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.502,
+        "lng": -76.638
+      }
+    ],
+    "services": [],
+    "tags": [
+      "waterfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Pink Mermaid",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Italian-Bahamian seaside bistro in Dunmore Town.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.501,
+        "lng": -76.638
+      }
+    ],
+    "services": [],
+    "tags": [
+      "italian",
+      "waterfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (enprimeurclub.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Sammy's Place",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "restaurants",
+      "bars"
+    ],
+    "description": "Local restaurant and bar in Rock Sound with good-value Bahamian food.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Rock Sound",
+        "lat": 24.866,
+        "lng": -76.16
+      }
+    ],
+    "phone": "242-334-2121",
+    "services": [],
+    "tags": [
+      "local-food",
+      "budget"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Wikivoyage), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Wild Orchids",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Restaurant in Rock Sound, Eleuthera.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Rock Sound",
+        "lat": 24.868,
+        "lng": -76.158
+      }
+    ],
+    "phone": "242-334-2000",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (eleuthera-map.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Frigate's Bar & Grill",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Bar and grill on Colebrookdale Lane, just south of Queen's Highway, Governor's Harbour.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.195,
+        "lng": -76.244,
+        "address": "Colebrookdale Lane"
+      }
+    ],
+    "phone": "242-470-7670",
+    "services": [],
+    "tags": [
+      "waterfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (eleuthera-map.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Buccaneer Club",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Governor's Harbour restaurant serving breakfast, lunch and dinner every day.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.198,
+        "lng": -76.247
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Wikivoyage), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "1648 An Island Restaurant",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Restaurant on Queen's Highway in Governor's Harbour.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.2,
+        "lng": -76.24,
+        "address": "Queen's Highway"
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (OpenTable), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Cove Eleuthera",
+    "categoryId": "hotels",
+    "subcategories": [
+      "restaurants"
+    ],
+    "description": "Resort near Gregory Town with Freedom Restaurant & Sushi Bar and Gregory Town Grill.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Gregory Town",
+        "lat": 25.39,
+        "lng": -76.56
+      }
+    ],
+    "services": [],
+    "tags": [
+      "beachfront",
+      "sushi"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (northstarmeetingsgroup.com, Eleuthera magazine), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
