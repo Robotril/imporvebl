@@ -1,0 +1,636 @@
+[
+  {
+    "name": "Bahamas Medical Laboratory Services",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Medical laboratory with its main facility at the Southern Community General Clinic on Soldier Road, plus collection centres in Centreville.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Soldier Road",
+        "lat": 25.035,
+        "lng": -77.33,
+        "address": "Southern Community General Clinic, Soldier Road"
+      }
+    ],
+    "phone": "242-328-6360",
+    "services": [],
+    "tags": [
+      "lab",
+      "blood test"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nhibahamas.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bonaventure Medical Laboratory",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Medical laboratory at Sandyport, open weekdays and Saturday mornings.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Sandyport",
+        "lat": 25.067,
+        "lng": -77.475
+      }
+    ],
+    "phone": "242-327-2230",
+    "services": [],
+    "tags": [
+      "lab",
+      "blood test"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nhibahamas.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Anne's Town Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic, open weekdays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.075,
+        "lng": -77.32
+      }
+    ],
+    "phone": "242-393-0300",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.gov.bs healthcare facilities list), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Blue Hill Road Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic on Blue Hill Road, open weekdays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Blue Hill Road",
+        "lat": 25.06,
+        "lng": -77.348,
+        "address": "Blue Hill Road"
+      }
+    ],
+    "phone": "242-323-5553",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.gov.bs healthcare facilities list), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Executive Grooming Barber Salon",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Barber salon on Shirley Street offering haircuts and shaves.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.073,
+        "lng": -77.33,
+        "address": "Shirley Street #03"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "barber",
+      "haircut"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Luvlee Nails",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Nail salon at Shirley Street and Kemp Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.072,
+        "lng": -77.322,
+        "address": "Shirley St & Kemp Rd"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "nail salon",
+      "manicure"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Wax Moi Pretty Beauty Spa",
+    "categoryId": "professional",
+    "subcategories": [
+      "community"
+    ],
+    "description": "Beauty spa on Shirley Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.0725,
+        "lng": -77.326,
+        "address": "Shirley Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "spa",
+      "waxing",
+      "beauty"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Cedars of Lebanon Unisex Salon",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Unisex hair salon on Shirley Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.073,
+        "lng": -77.328,
+        "address": "Shirley Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "salon",
+      "haircut"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Pure Glow Beauty Lodge",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Beauty and hair salon on Shirley Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.0728,
+        "lng": -77.327,
+        "address": "Shirley Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "salon",
+      "beauty"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Natural Crown's",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Hair salon on Shirley Street specialising in natural hair.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.0732,
+        "lng": -77.329,
+        "address": "Shirley Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "salon",
+      "natural hair",
+      "braids"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Head Office Barber Shop",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Barber shop on West Bay Street at Eton Avenue, Cable Beach.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.075,
+        "lng": -77.405,
+        "address": "West Bay Street & Eton Avenue"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "barber",
+      "haircut"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Klassy Nail Salon",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Nail salon at Second Street and Poinciana Avenue.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.34,
+        "address": "Second Street & Poinciana Avenue"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "nail salon",
+      "manicure"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Alpha Male Barbershop",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Barbershop at Deveaux and Market Street, opposite Fleming Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.071,
+        "lng": -77.343,
+        "address": "#169 Deveaux & Market Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "barber",
+      "haircut"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Amber Spa",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Day spa on Harbour Drive.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.07,
+        "lng": -77.33,
+        "address": "Harbour Drive"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "spa",
+      "massage"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Orchid Spa Exclusive Beauty Salon",
+    "categoryId": "professional",
+    "subcategories": [
+      "community"
+    ],
+    "description": "Beauty salon and spa on Prince Charles Drive.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Prince Charles Drive",
+        "lat": 25.045,
+        "lng": -77.3,
+        "address": "Prince Charles Drive"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "salon",
+      "spa",
+      "beauty"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Braidology",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Hair braiding studio on Thompson Boulevard.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Thompson Boulevard",
+        "lat": 25.06,
+        "lng": -77.36,
+        "address": "Thompson Boulevard"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "braids",
+      "salon"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Black Food and Culture Shop",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Bookshop specialising in Black history and culture, plus African clothing and gifts.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.05,
+        "lng": -77.35,
+        "address": "343 Exquisite Square, Suite #2"
+      }
+    ],
+    "phone": "242-603-2665",
+    "services": [],
+    "tags": [
+      "bookstore",
+      "books",
+      "gifts"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (aalbc.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahama Art & Handicraft",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Downtown craft shop and gallery for locally made souvenirs (closed Sundays and Mondays).",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.076,
+        "lng": -77.342
+      }
+    ],
+    "services": [],
+    "tags": [
+      "souvenirs",
+      "local crafts",
+      "art",
+      "gifts"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nassauparadiseisland.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Summer Palace",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Chinese restaurant with a noodle bar at the Centre of Commerce, Bay Street and Navy Lyon Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0765,
+        "lng": -77.335,
+        "address": "No. 1 Bay St & Navy Lyon Rd"
+      }
+    ],
+    "phone": "242-698-0118",
+    "services": [],
+    "tags": [
+      "chinese",
+      "noodles"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasnet.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Euro Tandoor",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Indian restaurant serving lunch Monday to Saturday.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.07,
+        "lng": -77.34
+      }
+    ],
+    "services": [],
+    "tags": [
+      "indian"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Taj Mahal",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Northern Indian restaurant in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.072,
+        "lng": -77.345
+      }
+    ],
+    "services": [],
+    "tags": [
+      "indian"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (Frommers), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Sushi Rokkan",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Japanese and sushi restaurant in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.074,
+        "lng": -77.4
+      }
+    ],
+    "services": [],
+    "tags": [
+      "sushi",
+      "japanese"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (OpenTable), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Soy Sushi Bar",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Sushi bar at Sandals Royal Bahamian, Cable Beach.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.077,
+        "lng": -77.43
+      }
+    ],
+    "services": [],
+    "tags": [
+      "sushi",
+      "japanese"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nassauparadiseisland.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Kanoo",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Chinese-Bahamian fusion restaurant in Cable Beach.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.074,
+        "lng": -77.41
+      }
+    ],
+    "services": [],
+    "tags": [
+      "chinese",
+      "fusion"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nassauparadiseisland.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
