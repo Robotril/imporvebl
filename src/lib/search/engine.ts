@@ -447,6 +447,19 @@ export function search(listings: Listing[], indexKey: unknown, rawQuery: string,
   primary = applyFilters(primary, opts, attrs, notices);
   sortItems(primary, opts.sort, attrs);
 
+  // A query that spells out a whole business name finds that business first,
+  // even when a word in the name is also a place ("Oh Andros" is in Nassau,
+  // "Staniel Cay Yacht Club" names a settlement).
+  if (!opts.island && !opts.category) {
+    const q = new Set(u.allTerms);
+    const named = index.docs.filter((d) => d.fields.name.length >= 2 && q.size <= d.fields.name.length + 1 && d.fields.name.every((t) => q.has(t)));
+    for (const d of named.reverse()) {
+      const i = primary.findIndex((s) => s.listing.id === d.l.id);
+      const item: Scored = i >= 0 ? primary.splice(i, 1)[0] : { listing: d.l, score: 100, open: openState(d.l, opts.now), why: ["Name matches"], catMatch: 0, textMatch: 0 };
+      primary.unshift(item);
+    }
+  }
+
   // Decide the layer we are answering from.
   let layer: SearchLayer = "none";
   if (primary.length) {
