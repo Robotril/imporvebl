@@ -64,51 +64,70 @@ export default async function Home() {
       <main id="main">
         {/* ── Hero ───────────────────────────────────────────── */}
         <section className="contours relative overflow-hidden bg-ocean text-ink">
-          <div className="frame relative grid min-h-[calc(100svh-72px-120px)] items-center gap-10 pb-16 pt-10 lg:grid-cols-12 lg:pb-24 lg:pt-14">
-            <div className="relative z-10 lg:col-span-6">
-              <div data-reveal style={{ ["--i" as string]: 0 }}>
-                <AudienceToggle value={audience} />
-              </div>
-              <h1 data-reveal style={{ ["--i" as string]: 1 }} className="mt-8 text-[clamp(2.75rem,1rem+5.2vw,5.4rem)] leading-[0.95] tracking-[-0.045em] lg:text-[clamp(3rem,4.3vw,5.4rem)]">
-                {["Everything", "in", "The\u00a0Bahamas."].map((w, i) => (
-                  <span key={w} className="word-rise" style={{ ["--w" as string]: i }}>
-                    {w}&nbsp;
-                  </span>
-                ))}
-                <br className="hidden lg:block" />
-                {["Find", "it", "here."].map((w, i) => (
-                  <span key={w} className="word-rise" style={{ ["--w" as string]: i + 3 }}>
-                    {w}
-                    {i < 2 ? "\u00a0" : ""}
-                  </span>
-                ))}
-              </h1>
-              <p data-reveal style={{ ["--i" as string]: 2 }} className="mt-8 max-w-[46ch] text-lead text-ink">
-                Discover businesses, restaurants, services, experiences, and places across every island.
-              </p>
-              <div data-reveal style={{ ["--i" as string]: 3 }} className="mt-10 max-w-[820px]">
-                <SearchBox examples={d.searches.slice(0, 8)} />
-              </div>
-              <dl data-reveal style={{ ["--i" as string]: 4 }} className="mt-10 grid max-w-[820px] grid-cols-3 gap-4">
-                {[
-                  [d.total, "places & businesses"],
-                  [16, "island groups"],
-                  [d.categoriesCount, "kinds of business"],
-                ].map(([n, label]) => (
-                  <div key={label as string}>
-                    <dt className="sr-only">{label}</dt>
-                    <dd>
-                      <CountUp value={n as number} className="block text-[clamp(30px,3.2vw,48px)] font-semibold leading-none tracking-[-0.04em] text-bank-2" />
-                      <span className="mt-1.5 block text-[15px] text-ink">{label}</span>
-                    </dd>
-                  </div>
-                ))}
-              </dl>
+          {/* The night chart sits behind the search like a radar screen; the search is the event. */}
+          <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 flex justify-center opacity-35 md:top-[-4%] md:opacity-55">
+            <div className="w-[min(1250px,150vw)] shrink-0">
+              <SonarChart counts={d.countByIsland} decorative />
             </div>
-            {/* The night chart: every island group, glowing banks, real places pulsing. */}
-            <div className="relative lg:col-span-6 lg:-mr-[calc(var(--gutter)*1.5)]" data-reveal style={{ ["--i" as string]: 2 }}>
-              <SonarChart counts={d.countByIsland} />
+          </div>
+          <div aria-hidden className="hero-scrim pointer-events-none absolute inset-0" />
+
+          <div className="frame relative z-10 flex min-h-[calc(100svh-72px-140px)] flex-col items-center justify-center pb-14 pt-12 text-center">
+            <div data-reveal style={{ ["--i" as string]: 0 }}>
+              <AudienceToggle value={audience} />
             </div>
+            <h1 data-reveal style={{ ["--i" as string]: 1 }} className="mt-7 text-[clamp(2.3rem,1rem+3.6vw,4.2rem)] leading-[0.98] tracking-[-0.045em]">
+              {["Everything", "in", "The\u00a0Bahamas."].map((w, i) => (
+                <span key={w} className="word-rise" style={{ ["--w" as string]: i }}>
+                  {w}&nbsp;
+                </span>
+              ))}
+              <br />
+              {["Find", "it", "here."].map((w, i) => (
+                <span key={w} className="word-rise" style={{ ["--w" as string]: i + 3 }}>
+                  {w}
+                  {i < 2 ? "\u00a0" : ""}
+                </span>
+              ))}
+            </h1>
+            <p data-reveal style={{ ["--i" as string]: 2 }} className="mt-5 max-w-[52ch] text-[clamp(17px,1.4vw,20px)] text-ink/85">
+              Discover businesses, restaurants, services, experiences, and places across every island.
+            </p>
+
+            <div data-reveal style={{ ["--i" as string]: 3 }} className="search-console mt-9 w-full max-w-[900px] text-left">
+              <SearchBox size="xl" examples={d.searches.slice(0, 8)} />
+            </div>
+
+            <ul data-reveal style={{ ["--i" as string]: 4 }} className="mt-5 flex max-w-[900px] flex-wrap justify-center gap-2" aria-label="Popular searches">
+              {d.searches.slice(0, 6).map((q) => (
+                <li key={q}>
+                  <Link href={searchHref(q)} className="inline-flex min-h-[38px] items-center bg-ocean-2/80 px-3.5 text-[15px] text-ink transition-colors duration-150 hover:bg-bank hover:text-ocean">
+                    {q}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+
+            <dl data-reveal style={{ ["--i" as string]: 5 }} className="mt-9 flex flex-wrap items-baseline justify-center gap-x-8 gap-y-2 text-[15px] text-muted">
+              {[
+                [d.total, "places & businesses"],
+                [16, "island groups"],
+                [d.categoriesCount, "kinds of business"],
+              ].map(([n, label]) => (
+                <div key={label as string} className="flex items-baseline gap-2">
+                  <dt className="sr-only">{label}</dt>
+                  <dd className="flex items-baseline gap-2">
+                    <CountUp value={n as number} className="text-[24px] font-semibold tracking-[-0.03em] text-bank-2" />
+                    <span>{label}</span>
+                  </dd>
+                </div>
+              ))}
+              <div>
+                <Link href="/islands" className="link text-ink">
+                  Explore the chart
+                </Link>
+              </div>
+            </dl>
           </div>
 
           {/* Category tabs: eight front doors, folder-style */}

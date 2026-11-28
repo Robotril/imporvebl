@@ -98,3 +98,30 @@ describe("understanding & autocomplete", () => {
   });
   it("suggests islands", () => expect(suggest(L, "exu").some((x) => x.label === "Exuma")).toBe(true));
 });
+
+describe("coverage: almost every query returns something", () => {
+  it.each([
+    ["resteraunt", "restaurant"],
+    ["electrishun", "electrician"],
+  ])("sound-alike %s corrects to %s", (q, c) => expect(run(q).corrected).toBe(c));
+  it("a place alone lists that island", () => {
+    const r = run("andros");
+    expect(r.total).toBeGreaterThan(3);
+    // listings on Andros, plus services that cover every island (police, post office)
+    expect(r.results.every((x) => x.listing.locations.some((l) => l.islandId === "andros") || x.listing.servesIslands?.some((i) => i === "andros" || i === "*"))).toBe(true);
+  });
+  it("a mood alone finds tagged places", () => expect(run("honeymoon").results[0].why).toContain("Romantic"));
+  it("gibberish falls back to popular places, labelled as such", () => {
+    const r = run("asdfgh qwerty");
+    expect(r.results).toHaveLength(0);
+    expect(r.related[0].title).toMatch(/Popular/);
+  });
+  it("80 everyday queries all return listings", async () => {
+    const { QUERIES } = await import("./coverage");
+    const empty = QUERIES.filter((q: string) => {
+      const r = run(q);
+      return r.total + r.related.reduce((s, g) => s + g.items.length, 0) === 0;
+    });
+    expect(empty).toEqual([]);
+  });
+});

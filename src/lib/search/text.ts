@@ -75,6 +75,8 @@ export function editDistance(a: string, b: string, max = 3): number {
 export function phoneticKey(w: string): string {
   return w
     .replace(/ph/g, "f")
+    .replace(/sh/g, "s")
+    .replace(/ti(?=[aeiou])/g, "s")
     .replace(/ck/g, "k")
     .replace(/c(?=[eiy])/g, "s")
     .replace(/c/g, "k")

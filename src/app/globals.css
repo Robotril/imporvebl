@@ -550,3 +550,48 @@ dialog.palette::backdrop {
 kbd {
   font-family: inherit;
 }
+
+/* Hero: a dark pool behind the search console so it reads over the chart. */
+.hero-scrim {
+  background: radial-gradient(ellipse 60% 55% at 50% 52%, rgb(2 12 21 / 0.92) 0%, rgb(2 12 21 / 0.7) 45%, rgb(2 12 21 / 0) 80%);
+}
+/* The search console: a lit edge that brightens while you type. */
+.search-console > form > div:first-child > div:first-child {
+  box-shadow: 0 0 0 1px rgb(70 224 207 / 0.25), 0 24px 70px -20px rgb(70 224 207 / 0.35);
+  transition: box-shadow 220ms var(--ease-out);
+}
+.search-console > form:focus-within > div:first-child > div:first-child {
+  box-shadow: 0 0 0 2px rgb(70 224 207 / 0.9), 0 28px 90px -18px rgb(70 224 207 / 0.55);
+}
+
+/* Explore chart: animals bob gently on the swell; the focused island lights up. */
+@keyframes bob {
+  from {
+    transform: translate3d(0, 2px, 0);
+  }
+  to {
+    transform: translate3d(0, -3px, 0);
+  }
+}
+.bob {
+  animation: bob 2.6s ease-in-out infinite alternate;
+  animation-delay: var(--d, 0s);
+}
+.creature circle {
+  transition: stroke-opacity 180ms var(--ease-out);
+}
+.creature:hover circle,
+.creature:focus-visible circle {
+  stroke-opacity: 0.9;
+}
+.creature:focus-visible {
+  outline: none;
+}
+.chart-island.is-on polygon {
+  fill: #46e0cf;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bob {
+    animation: none !important;
+  }
+}

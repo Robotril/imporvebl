@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
-import BahamasMap from "@/components/BahamasMap";
+import ExploreChart from "@/components/ExploreChart";
 import { islands } from "@/lib/data/islands";
 import { islandPhoto } from "@/lib/data/photos";
 import { allListings } from "@/lib/repository";
@@ -25,16 +25,13 @@ export default async function IslandsPage() {
     <>
       <SiteHeader tone="dark" />
       <main id="main">
-        <section className="bg-ocean pb-20 pt-10 text-ink">
-          <div className="frame grid gap-10 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-4">
-              <h1 className="text-[clamp(44px,5.6vw,92px)] leading-[0.95]">Sixteen island groups</h1>
-              <p className="mt-6 max-w-md text-lead">More than 700 islands and cays across 100,000 square miles of sea. Choose one on the map to see what's there.</p>
+        <section className="contours bg-ocean pb-20 pt-8 text-ink">
+          <div className="frame">
+            <div className="mb-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+              <h1 className="text-[clamp(40px,5vw,84px)] leading-[0.95]">The chart of The Bahamas</h1>
+              <p className="max-w-md text-[18px] text-ink/85">Sixteen island groups, 700 islands and cays, the seas between them and who lives there. Point at anything.</p>
             </div>
-            <div className="lg:col-span-8">
-              <BahamasMap linkIslands tone="dark" label="Interactive map of The Bahamas. Select an island group to explore it." />
-              <p className="mt-2 text-small text-bank-2">Schematic map: island shapes are simplified.</p>
-            </div>
+            <ExploreChart counts={Object.fromEntries(counts)} />
           </div>
         </section>
         <section className="frame py-24" aria-labelledby="all-h">

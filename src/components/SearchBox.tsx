@@ -26,7 +26,7 @@ export default function SearchBox({
 }: {
   defaultQuery?: string;
   defaultIsland?: string;
-  size?: "lg" | "md";
+  size?: "xl" | "lg" | "md";
   tone?: "dark" | "light";
   autoFocus?: boolean;
   placeholder?: string;
@@ -112,7 +112,7 @@ export default function SearchBox({
   }
 
   const dark = tone === "dark";
-  const h = size === "lg" ? "h-16 md:h-[72px]" : "h-14";
+  const h = size === "xl" ? "h-[68px] md:h-[84px]" : size === "lg" ? "h-16 md:h-[72px]" : "h-14";
 
   return (
     <form
@@ -171,7 +171,7 @@ export default function SearchBox({
                 setOpen(false);
               }
             }}
-            className="h-full min-w-0 flex-1 bg-transparent px-3 text-[17px] text-ink placeholder:text-muted focus:outline-none md:text-lg"
+            className={`h-full min-w-0 flex-1 bg-transparent px-3 text-ink placeholder:text-muted focus:outline-none ${size === "xl" ? "text-[18px] md:text-[22px]" : "text-[17px] md:text-lg"}`}
           />
           <label htmlFor={`${listId}-island`} className="sr-only">
             Island
@@ -204,7 +204,7 @@ export default function SearchBox({
               </option>
             ))}
           </select>
-          <button type="submit" className={`btn btn-primary ${size === "lg" ? "sm:h-auto sm:min-h-0 sm:px-8 md:text-lg" : "sm:px-6"} sm:rounded-none`} disabled={pending}>
+          <button type="submit" className={`btn btn-primary ${size === "xl" ? "sm:h-auto sm:min-h-0 sm:px-10 md:text-xl" : size === "lg" ? "sm:h-auto sm:min-h-0 sm:px-8 md:text-lg" : "sm:px-6"} sm:rounded-none`} disabled={pending}>
             {pending ? "Searching…" : "Search"}
           </button>
         </div>

@@ -30,7 +30,7 @@ export const ATTRIBUTE_PHRASES: Record<AttributeKey, string[]> = {
   free: ["free", "no cost", "free of charge"],
   luxury: ["luxury", "upscale", "fancy", "high end", "fine dining", "five star", "5 star", "exclusive"],
   local: ["local", "bahamian", "authentic", "native", "like a local", "locals"],
-  romantic: ["romantic", "date night", "honeymoon", "couple", "couples", "anniversary"],
+  romantic: ["romantic", "date night", "honeymoon", "honeymooners", "couple", "couples", "anniversary", "proposal"],
   quiet: ["quiet", "secluded", "peaceful", "hidden", "hidden gem", "hidden gems", "uncrowded", "off the beaten path", "deserted", "private"],
   waterfront: ["waterfront", "on the water", "ocean view", "sea view", "harbour view", "views", "view"],
   walkable: ["walking distance", "walkable", "on foot", "cruise port", "cruise ship", "from the ship", "near the port"],
@@ -134,8 +134,12 @@ export function correctWord(w: string): string | null {
   const max = maxEditsFor(w);
   let best: { w: string; d: number; f: number } | null = null;
   const consider = (cand: string, bonus = 0) => {
-    const d = editDistance(w, cand, max) - bonus;
-    if (d > max) return;
+    // Sound-alike candidates may be further away ("resteraunt" → "restaurant",
+    // "electrishun" → "electrician"): sounding the same is strong evidence.
+    const allowed = bonus ? max + 2 : max;
+    const raw = editDistance(w, cand, allowed);
+    if (raw > allowed) return;
+    const d = raw - bonus;
     const f = vocab.get(cand) ?? 0;
     if (!best || d < best.d || (d === best.d && f > best.f)) best = { w: cand, d, f };
   };

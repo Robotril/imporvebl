@@ -18,7 +18,7 @@ const pts = (ring: [number, number][]) => ring.map(([lng, lat]) => `${x(lng).toF
 
 const SOUNDINGS = ["pl-fish-fry", "pl-pink-sands", "pl-pig-beach", "pl-deans", "pl-lucayan-np", "pl-elbow-reef", "pl-inagua-np", "pl-bimini-road", "pl-hermitage", "pl-andros-reef", "pl-glass-window", "pl-dixon-hill"];
 
-export default function SonarChart({ counts }: { counts: Map<string, number> }) {
+export default function SonarChart({ counts, decorative = false }: { counts: Map<string, number>; decorative?: boolean }) {
   const soundings = places.filter((p) => SOUNDINGS.includes(p.id));
   const latLines = [21, 22, 23, 24, 25, 26, 27];
   const lngLines = [-79, -78, -77, -76, -75, -74, -73];
@@ -28,7 +28,7 @@ export default function SonarChart({ counts }: { counts: Map<string, number> }) 
       <div aria-hidden className="pointer-events-none absolute left-1/2 top-1/2 aspect-square w-[118%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full">
         <div className="sonar-sweep absolute inset-0 rounded-full" />
       </div>
-      <svg viewBox={`0 0 ${W} ${H}`} className="relative block h-auto w-full" role="img" aria-label="Chart of the Bahamas archipelago. Select an island to explore it.">
+      <svg viewBox={`0 0 ${W} ${H}`} className="relative block h-auto w-full" role={decorative ? undefined : "img"} aria-hidden={decorative || undefined} aria-label={decorative ? undefined : "Chart of the Bahamas archipelago. Select an island to explore it."}>
         {/* chart grid */}
         <g stroke="#46e0cf" strokeOpacity="0.09" strokeWidth="1">
           {latLines.map((l) => (
@@ -38,7 +38,7 @@ export default function SonarChart({ counts }: { counts: Map<string, number> }) 
             <line key={l} y1="0" y2={H} x1={x(l)} x2={x(l)} />
           ))}
         </g>
-        <g fill="#94adbb" fillOpacity="0.55" fontSize="13" className="tabular">
+        <g fill="#94adbb" fillOpacity="0.55" fontSize="13" className="tabular" display={decorative ? "none" : undefined}>
           {latLines.map((l) => (
             <text key={l} x="8" y={y(l) - 6}>
               {l}°N
@@ -58,13 +58,15 @@ export default function SonarChart({ counts }: { counts: Map<string, number> }) 
           {islands.flatMap((i) => i.shape.map((r, n) => <polygon key={`h3${i.id}${n}`} points={pts(r)} strokeWidth="8" strokeOpacity="0.16" />))}
         </g>
         {islands.map((i) => (
-          <Link key={i.id} href={`/islands/${i.id}`} aria-label={`${i.name}: ${counts.get(i.id) ?? 0} listings`} className="chart-island">
+          <Link key={i.id} href={`/islands/${i.id}`} aria-label={`${i.name}: ${counts.get(i.id) ?? 0} listings`} className="chart-island" tabIndex={decorative ? -1 : undefined}>
             {i.shape.map((r, n) => (
               <polygon key={n} points={pts(r)} strokeWidth="2" strokeLinejoin="round" />
             ))}
-            <text x={x(i.lng) + 16} y={y(i.lat) + 4} fontSize="15" fontWeight="500" fill="#eef3f1" fillOpacity="0.8">
-              {i.short}
-            </text>
+            {!decorative && (
+              <text x={x(i.lng) + 16} y={y(i.lat) + 4} fontSize="15" fontWeight="500" fill="#eef3f1" fillOpacity="0.8">
+                {i.short}
+              </text>
+            )}
           </Link>
         ))}
 
@@ -72,7 +74,7 @@ export default function SonarChart({ counts }: { counts: Map<string, number> }) 
         {soundings.map((p, n) => {
           const loc = p.locations[0];
           return (
-            <Link key={p.id} href={`/business/${p.slug}`} aria-label={p.name}>
+            <Link key={p.id} href={`/business/${p.slug}`} aria-label={p.name} tabIndex={decorative ? -1 : undefined}>
               <g transform={`translate(${x(loc.lng).toFixed(1)},${y(loc.lat).toFixed(1)})`}>
                 <title>{p.name}</title>
                 <circle r="16" fill="#ffcb5c" className="ping" style={{ ["--d" as string]: `${(n * 0.37) % 2.4}s` }} />

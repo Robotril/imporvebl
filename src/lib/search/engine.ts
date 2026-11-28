@@ -14,7 +14,7 @@ import type { Audience, EventItem, Guide, Listing } from "../types";
 import { categories, categoryById } from "../data/categories";
 import { islandById, islands } from "../data/islands";
 import { events as allEvents, guides as allGuides } from "../data/guides";
-import { normalize, stem, tokens } from "./text";
+import { jaccard, normalize, stem, tokens, trigrams } from "./text";
 import { addVocabulary, ATTRIBUTE_LABELS, type AttributeKey, understand, type Understanding } from "./understand";
 import { isLateNight, openState, type OpenState } from "./hours";
 import { haversineKm } from "./geo";
@@ -405,6 +405,26 @@ export function search(listings: Listing[], indexKey: unknown, rawQuery: string,
     if (s) scored.push(s);
   }
 
+  // Browse mode: the query named only a place and/or a quality ("andros",
+  // "honeymoon", "cheap things nassau") or only stopwords ("bahamas").
+  // Every listing qualifies; place, attributes and quality do the ranking.
+  const browse = catWeights.size === 0 && u.freeTerms.length === 0 && query.length > 0;
+  if (browse) {
+    const every = new Map(categories.map((c) => [c.id, 0.5]));
+    scored.length = 0;
+    for (const d of index.docs) {
+      const s = scoreDoc(index, d, u, terms, opts, every);
+      if (s) {
+        s.why = s.why.filter((w) => w !== categoryById.get(s.listing.categoryId)?.name);
+        scored.push(s);
+      }
+    }
+    if (attrs.size) {
+      const matched = scored.filter((s) => s.why.length > 0);
+      if (matched.length) scored.splice(0, scored.length, ...matched);
+    }
+  }
+
   const docById = new Map(index.docs.map((d) => [d.l.id, d]));
   const inPlace = (s: Scored, id: string) => inIsland(docById.get(s.listing.id)!, id);
   const hasQuery = query.length > 0 || catWeights.size > 0;
@@ -485,6 +505,52 @@ export function search(listings: Listing[], indexKey: unknown, rawQuery: string,
       if (items.length) related.push({ title: `Related to ${topCat.plural.toLowerCase()}`, reason: "Close matches from related categories.", q: topCat.related[0], items: items.slice(0, 6).map(strip) });
     }
     if (primary.length === 0 && related.length) layer = "related";
+  }
+
+  // ── Layer 4c: closest partial matches (prefixes, shared fragments) ──
+  if (primary.length === 0 && related.length === 0 && hasQuery) {
+    const words = u.allTerms.filter((t) => t.length >= 3);
+    if (words.length) {
+      const grams = words.map((w) => trigrams(w));
+      const loose: Scored[] = [];
+      for (const d of index.docs) {
+        if (islandId && !inIsland(d, islandId)) continue;
+        const bag = new Set([...d.fields.name, ...d.fields.category, ...d.fields.services, ...d.fields.tags, ...d.fields.description]);
+        let score = 0;
+        words.forEach((w, wi) => {
+          let best = 0;
+          for (const t of bag) {
+            if (t === w) best = Math.max(best, 1);
+            else if (t.startsWith(w) || (w.startsWith(t) && t.length >= 4)) best = Math.max(best, 0.8);
+            else if (w.length >= 4 && t.length >= 4 && Math.abs(t.length - w.length) <= 3) {
+              const j = jaccard(grams[wi], trigrams(t));
+              if (j >= 0.42) best = Math.max(best, j);
+            }
+          }
+          score += best;
+        });
+        if (score >= 0.6) {
+          const s = scoreDoc(index, d, u, [], opts, new Map([[d.l.categoryId, 0.01]]));
+          if (s) loose.push({ ...s, score: score * 10 + s.score * 0.1, why: [] });
+        }
+      }
+      loose.sort((x, y) => y.score - x.score);
+      if (loose.length) {
+        related.push({ title: "Closest matches", reason: `Nothing matched “${query}” exactly. These share part of what you typed.`, q: query, island: islandId, items: loose.slice(0, 8).map(strip) });
+        layer = "related";
+      }
+    }
+  }
+
+  // ── Layer 4d: never empty: well-reviewed places where you're looking ──
+  if (primary.length === 0 && related.length === 0 && hasQuery) {
+    const pool = index.docs.filter((d) => !islandId || inIsland(d, islandId)).map((d) => scoreDoc(index, d, u, [], opts, new Map([[d.l.categoryId, 1]]))).filter((x): x is Scored => Boolean(x));
+    sortItems(pool, "rating", attrs);
+    const variety = pool.filter((x, i, arr) => arr.findIndex((y) => y.listing.categoryId === x.listing.categoryId) === i).slice(0, 6);
+    if (variety.length) {
+      related.push({ title: islandName ? `Popular on ${islandName}` : "Popular across The Bahamas", reason: "We couldn't match your words to anything listed, so here are well-reviewed places to start from. Try fewer or different words.", q: "", island: islandId, items: variety.map(strip) });
+      layer = "related";
+    }
   }
 
   // ── Layer 5: guides, events and public information ──
