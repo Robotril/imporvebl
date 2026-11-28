@@ -1,0 +1,537 @@
+[
+  {
+    "name": "Chemist Shoppe",
+    "categoryId": "pharmacies",
+    "subcategories": [],
+    "description": "Pharmacy at the D & S Shopping Centre on Don Mackay Boulevard, Marsh Harbour.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.537,
+        "lng": -77.063,
+        "address": "D & S Shopping Centre, Don Mackay Blvd"
+      }
+    ],
+    "phone": "242-367-3106",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Marsh Harbour Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Medical clinic on Don Mackay Boulevard toward the airport, with x-ray and a pharmacy.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.53,
+        "lng": -77.065,
+        "address": "Don Mackay Boulevard"
+      }
+    ],
+    "phone": "242-367-2867",
+    "services": [],
+    "tags": [
+      "doctor",
+      "x-ray"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Marsh Harbour Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Marsh Harbour, open weekdays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.541,
+        "lng": -77.062
+      }
+    ],
+    "phone": "242-367-2510",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (bahamas.gov.bs healthcare facilities list), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Maxwell's Supermarket & Home Store",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Full-service supermarket on Stratton Drive with produce, a deli and a butcher.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.542,
+        "lng": -77.058,
+        "address": "Stratton Drive"
+      }
+    ],
+    "phone": "242-367-7283",
+    "services": [],
+    "tags": [
+      "supermarket",
+      "deli"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (bahamas.com, noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Family Market",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Grocery near the stoplight in Marsh Harbour with a deli, bakery and fresh produce.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.541,
+        "lng": -77.061
+      }
+    ],
+    "phone": "242-367-3714",
+    "services": [],
+    "tags": [
+      "supermarket",
+      "bakery"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Exuma Markets",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Grocery on Queen's Highway in George Town with a dinghy dock, popular with boaters.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.51,
+        "lng": -75.774,
+        "address": "Queen's Highway"
+      }
+    ],
+    "phone": "242-336-2033",
+    "services": [],
+    "tags": [
+      "supermarket",
+      "dinghy dock"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (noonsite.com, Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Smitty's Convenience",
+    "categoryId": "pharmacies",
+    "subcategories": [
+      "grocery"
+    ],
+    "description": "Pharmacy, small grocery and liquor store on Queen's Highway near George Town.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.525,
+        "lng": -75.79,
+        "address": "Queen's Highway"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "liquor",
+      "convenience store"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (local travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Airport Car Rental (Exuma)",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Car rental serving Exuma International Airport.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Moss Town",
+        "lat": 23.562,
+        "lng": -75.878
+      }
+    ],
+    "phone": "242-345-0090",
+    "services": [],
+    "tags": [
+      "airport"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (local travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Thompson's Car Rental",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Car rental in George Town, Exuma.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.512,
+        "lng": -75.775
+      }
+    ],
+    "phone": "242-336-2442",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (local travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Exuma Transport",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Car rental on Main Street, George Town.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.511,
+        "lng": -75.776,
+        "address": "Main Street"
+      }
+    ],
+    "phone": "242-336-2101",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Frommers), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "George Town Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Medical clinic in George Town, Exuma.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.513,
+        "lng": -75.777
+      }
+    ],
+    "services": [],
+    "tags": [
+      "doctor",
+      "public clinic"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (local travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Major's Rentals",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Golf cart rentals on Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.5,
+        "lng": -76.635
+      }
+    ],
+    "phone": "242-470-5064",
+    "services": [],
+    "tags": [
+      "golf cart"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Johnson's Rentals",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Golf cart rentals on Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.501,
+        "lng": -76.634
+      }
+    ],
+    "phone": "242-333-2376",
+    "services": [],
+    "tags": [
+      "golf cart"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (theknot.com island directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Conch & Coconut",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Harbour Island golf cart rentals and concierge services (WhatsApp).",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.502,
+        "lng": -76.633
+      }
+    ],
+    "phone": "242-805-2626",
+    "services": [],
+    "tags": [
+      "golf cart",
+      "concierge"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (zola.com island guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Ross' Rentals",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Golf cart rentals on Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.499,
+        "lng": -76.636
+      }
+    ],
+    "phone": "242-333-2122",
+    "services": [],
+    "tags": [
+      "golf cart"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (theknot.com island directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Dunmore's Rentals",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Golf cart rentals on Harbour Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.498,
+        "lng": -76.635
+      }
+    ],
+    "phone": "242-333-2373",
+    "services": [],
+    "tags": [
+      "golf cart"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (theknot.com island directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Gardiner's Automobile Rentals",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Car rental in Governor's Harbour, Eleuthera.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.197,
+        "lng": -76.246
+      }
+    ],
+    "phone": "242-332-2665",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Big Daddy's Rental Cars",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Car rental in Governor's Harbour, Eleuthera.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.198,
+        "lng": -76.245
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Dingle Motor Service",
+    "categoryId": "car-rentals",
+    "subcategories": [
+      "auto-repair"
+    ],
+    "description": "Car rental and motor service in Rock Sound, Eleuthera.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Rock Sound",
+        "lat": 24.866,
+        "lng": -76.16
+      }
+    ],
+    "phone": "242-334-2031",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Freeport Health Centre",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Public health centre at St. Mary's Junction, Freeport, open weekdays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.53,
+        "lng": -78.7,
+        "address": "St. Mary's Junction"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "public clinic"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (nhibahamas.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Grand Bahama Port Authority",
+    "categoryId": "government",
+    "subcategories": [],
+    "description": "Authority that administers the Freeport area, with offices at Pioneers Way and East Mall Drive.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Freeport",
+        "lat": 26.532,
+        "lng": -78.697,
+        "address": "Pioneers Way & East Mall Drive"
+      }
+    ],
+    "phone": "242-350-9000",
+    "website": "https://gbpa.com",
+    "services": [],
+    "tags": [
+      "licences",
+      "building permits"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (gbpa.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
