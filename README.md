@@ -64,7 +64,7 @@ The code is structured so each stand-in can be swapped without touching the UI:
 | In-memory index | Typesense or Meilisearch once listings pass ~50k; keep `understand.ts` for query parsing | `src/lib/search/engine.ts` |
 | Concept matching | Optional embeddings (`listings.embedding vector`) for long-tail phrasing | `src/lib/search/understand.ts` |
 | In-memory rate limiter | Redis / Upstash for multiple instances | `src/lib/rate-limit.ts` |
-| Schematic SVG map | MapLibre with a tile key | `src/components/BahamasMap.tsx` (same props) |
+| Schematic SVG map | Google **Maps Embed API** (free, unlimited) on business and island pages when `NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY` is set; Google Maps links (no key) everywhere | `src/components/GoogleMap.tsx`, `src/lib/maps.ts` |
 | Manual plan upgrades | Stripe Checkout + webhook setting `listings.tier` | `/dashboard` |
 | Photo upload message | Supabase Storage or S3 with moderation (`listing_photos.status`) | `/dashboard` |
 

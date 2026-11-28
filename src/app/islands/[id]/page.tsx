@@ -7,6 +7,8 @@ import SiteFooter from "@/components/SiteFooter";
 import SearchBox from "@/components/SearchBox";
 import ResultCard from "@/components/ResultCard";
 import BahamasMap from "@/components/BahamasMap";
+import GoogleMap from "@/components/GoogleMap";
+import { mapsSearchUrl } from "@/lib/maps";
 import { islandById, islands } from "@/lib/data/islands";
 import { islandPhoto } from "@/lib/data/photos";
 import { events, guides } from "@/lib/data/guides";
@@ -24,6 +26,15 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 }
 
 export const dynamic = "force-dynamic";
+
+/** Zoom that fits an island's outline in a ~650px-wide frame (Web Mercator: 256px × 2^z per 360°). */
+function islandZoom(shape: [number, number][][]): number {
+  const pts = shape.flat();
+  const lngs = pts.map((p) => p[0]);
+  const lats = pts.map((p) => p[1]);
+  const span = Math.max(Math.max(...lngs) - Math.min(...lngs), (Math.max(...lats) - Math.min(...lats)) * 1.33, 0.02);
+  return Math.max(7, Math.min(13, Math.floor(Math.log2(914 / (span * 1.3)))));
+}
 
 const SECTIONS: { id: string; title: string; cats: string[]; q: string }[] = [
   { id: "eat", title: "Restaurants", cats: ["restaurants", "bahamian-food", "seafood", "fish-fry", "cafes", "food-trucks", "bars"], q: "restaurants" },
@@ -90,11 +101,16 @@ export default async function IslandPage({ params }: P) {
             <p className="mt-4 text-small text-muted">{here.length} listings on {i.name}. Missing something? <Link href="/list-your-business" className="link">Add it</Link>.</p>
           </div>
           <div className="lg:col-span-6">
-            <BahamasMap
-              focusIsland={i.id}
-              pins={here.filter((l) => l.locations[0]?.islandId === i.id).map((l) => ({ id: l.id, lat: l.locations[0].lat, lng: l.locations[0].lng, label: l.name, href: `/business/${l.slug}` }))}
-              label={`Map of ${i.name} with ${here.length} listings`}
-            />
+            <GoogleMap title={`Satellite map of ${i.name}`} embed={{ mode: "view", lat: i.lat, lng: i.lng, zoom: islandZoom(i.shape), maptype: "satellite" }} aspect="aspect-[4/3]">
+              <BahamasMap
+                focusIsland={i.id}
+                pins={here.filter((l) => l.locations[0]?.islandId === i.id).map((l) => ({ id: l.id, lat: l.locations[0].lat, lng: l.locations[0].lng, label: l.name, href: `/business/${l.slug}` }))}
+                label={`Map of ${i.name} with ${here.length} listings`}
+              />
+            </GoogleMap>
+            <a className="link mt-3 inline-block text-[15px] font-medium" href={mapsSearchUrl({ lat: i.lat, lng: i.lng, name: `${i.name}, The Bahamas` })} target="_blank" rel="noopener noreferrer">
+              Open {i.short} in Google Maps
+            </a>
           </div>
         </section>
 

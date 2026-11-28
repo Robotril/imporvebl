@@ -297,3 +297,145 @@ label.lbl {
 .no-scrollbar {
   scrollbar-width: none;
 }
+
+/* ── Motion layer v2 ──────────────────────────────────────────────────────
+   Every move below is transform/opacity only, runs in CSS (off the main
+   thread where the browser allows) and is switched off by the
+   prefers-reduced-motion block above (durations collapse to ~0). */
+
+/* The tide line: the bank edge as a slow, endless swell under the hero. */
+@keyframes tide {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.tide {
+  width: 200%;
+  animation: tide 22s linear infinite;
+}
+.tide-slow {
+  width: 200%;
+  animation: tide 36s linear infinite reverse;
+}
+
+/* Ticker of what people search for. Pauses on hover/focus so it can be read. */
+@keyframes ticker {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.ticker {
+  animation: ticker 48s linear infinite;
+}
+.ticker-wrap:hover .ticker,
+.ticker-wrap:focus-within .ticker {
+  animation-play-state: paused;
+}
+
+/* Map pins drop in, staggered by --i. */
+@keyframes pin-drop {
+  from {
+    transform: translate3d(0, -14px, 0) scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.pin-drop {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: pin-drop 520ms var(--ease-out) both;
+  animation-delay: calc(min(var(--i, 0), 20) * 40ms);
+}
+
+/* Hero photograph drifts a little as the page scrolls (scroll-driven, no JS). */
+@supports (animation-timeline: scroll()) {
+  @keyframes hero-parallax {
+    to {
+      transform: translate3d(0, 14%, 0) scale(1.08);
+    }
+  }
+  .hero-parallax {
+    animation: hero-parallax linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 100vh;
+  }
+}
+
+/* Headline words rise in once on load. */
+@keyframes word-rise {
+  from {
+    transform: translate3d(0, 0.45em, 0);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.word-rise {
+  display: inline-block;
+  animation: word-rise 700ms var(--ease-out) both;
+  animation-delay: calc(var(--w, 0) * 55ms + 80ms);
+}
+
+/* A soft live dot for "open now" and "live" markers. */
+@keyframes live-ping {
+  from {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  to {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+.live-dot {
+  position: relative;
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: currentColor;
+}
+.live-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: currentColor;
+  animation: live-ping 1.8s var(--ease-out) infinite;
+}
+
+/* Cards and tiles: a small lift and image zoom on hover (pointer devices only). */
+@media (hover: hover) {
+  .card-hover {
+    transition: transform 260ms var(--ease-out);
+  }
+  .card-hover:hover {
+    transform: translate3d(0, -4px, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tide,
+  .tide-slow,
+  .ticker,
+  .hero-parallax,
+  .live-dot::after {
+    animation: none !important;
+  }
+  .word-rise {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+}

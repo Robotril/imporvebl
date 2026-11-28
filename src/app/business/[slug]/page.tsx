@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import BahamasMap from "@/components/BahamasMap";
+import GoogleMap from "@/components/GoogleMap";
+import { LPIA, mapsDirectionsUrl, mapsSearchUrl } from "@/lib/maps";
 import ResultCard, { OpenBadge } from "@/components/ResultCard";
 import TrackLink from "@/components/TrackLink";
 import ViewBeacon from "@/components/ViewBeacon";
@@ -14,7 +16,6 @@ import { allListings, approvedReviews, displayRating, listingBySlug } from "@/li
 import { getSession } from "@/lib/session";
 import { loadStore } from "@/lib/store";
 import { openState, formatTime } from "@/lib/search/hours";
-import { directionsUrl } from "@/lib/search/geo";
 import { runSearch } from "@/lib/search/service";
 import { categoryById } from "@/lib/data/categories";
 import { islandById } from "@/lib/data/islands";
@@ -146,7 +147,7 @@ export default async function BusinessPage({ params }: P) {
                 </TrackLink>
               )}
               {loc && (
-                <TrackLink listingId={l.id} kind="directions" href={directionsUrl(loc.lat, loc.lng)} external className="btn btn-quiet">
+                <TrackLink listingId={l.id} kind="directions" href={mapsDirectionsUrl({ lat: loc.lat, lng: loc.lng })} external className="btn btn-quiet">
                   Directions
                 </TrackLink>
               )}
@@ -199,8 +200,33 @@ export default async function BusinessPage({ params }: P) {
                     {loc.settlement}, {isl?.name}
                   </p>
                   {l.mobile && <p className="mt-1 text-[15px] text-muted">Travels to customers{l.servesIslands?.length ? ` across ${l.servesIslands.map((i) => islandById.get(i)?.short ?? "all islands").join(", ")}` : ""}.</p>}
-                  <div className="mt-4">
-                    <BahamasMap pins={[{ id: l.id, lat: loc.lat, lng: loc.lng, label: l.name }]} focusIsland={loc.islandId} label={`Map showing ${l.name} on ${isl?.name}`} />
+                  <GoogleMap
+                    className="mt-4"
+                    title={`Google map of ${l.name}`}
+                    embed={
+                      // Real public places are searched by name so Google can show its own
+                      // place card; other listings are shown by coordinates only.
+                      l.verification === "public"
+                        ? { mode: "place", q: `${l.name}, ${loc.settlement}, The Bahamas`, zoom: 15 }
+                        : { mode: "view", lat: loc.lat, lng: loc.lng, zoom: 16 }
+                    }
+                  >
+                    <div className="flex h-full items-center">
+                      <BahamasMap pins={[{ id: l.id, lat: loc.lat, lng: loc.lng, label: l.name }]} focusIsland={loc.islandId} label={`Map showing ${l.name} on ${isl?.name}`} />
+                    </div>
+                  </GoogleMap>
+                  <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[15px] font-medium">
+                    <a className="link" href={mapsSearchUrl({ lat: loc.lat, lng: loc.lng, name: l.verification === "public" ? l.name : undefined })} target="_blank" rel="noopener noreferrer">
+                      Open in Google Maps
+                    </a>
+                    <a className="link" href={mapsDirectionsUrl({ lat: loc.lat, lng: loc.lng })} target="_blank" rel="noopener noreferrer">
+                      Directions from where I am
+                    </a>
+                    {loc.islandId === "nassau-paradise-island" && (
+                      <a className="link" href={mapsDirectionsUrl({ lat: loc.lat, lng: loc.lng, origin: LPIA })} target="_blank" rel="noopener noreferrer">
+                        Directions from the airport (LPIA)
+                      </a>
+                    )}
                   </div>
                 </>
               )}

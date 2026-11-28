@@ -75,6 +75,7 @@ export default function BahamasMap({ pins = [], focusIsland, activeId, onHover, 
   const land = tone === "dark" ? "#44c2bd" : "#e1d8c7";
   const landFocus = tone === "dark" ? "#8fdcd6" : "#44c2bd";
   const sea = tone === "dark" ? "#123d61" : "#fffdf9";
+  const pinColor = tone === "dark" ? "#f1c04f" : "#0a2c4a";
   const pinR = 16; // viewBox units; the map renders ~300–700px wide
 
   return (
@@ -106,7 +107,7 @@ export default function BahamasMap({ pins = [], focusIsland, activeId, onHover, 
           <g key={isl.id}>{g}</g>
         );
       })}
-      {pins.map((p) => {
+      {pins.map((p, pi) => {
         const active = p.id === activeId;
         const node = (
           <g
@@ -117,8 +118,10 @@ export default function BahamasMap({ pins = [], focusIsland, activeId, onHover, 
             style={{ cursor: p.href ? "pointer" : "default" }}
           >
             <title>{p.label}</title>
-            <path d={`M0 0 L0 ${-pinR * 2.2} A ${pinR * 1.2} ${pinR * 1.2} 0 0 1 ${pinR * 1.2} ${-pinR}`} fill={p.sponsored ? "#f1c04f" : active ? "#c4472f" : "#0a2c4a"} transform={active ? "scale(1.35)" : undefined} style={{ transition: "transform 160ms" }} />
-            <circle r={pinR * 0.32} fill={p.sponsored ? "#f1c04f" : active ? "#c4472f" : "#0a2c4a"} />
+            <g className="pin-drop" style={{ ["--i" as string]: pi }}>
+            <path d={`M0 0 L0 ${-pinR * 2.2} A ${pinR * 1.2} ${pinR * 1.2} 0 0 1 ${pinR * 1.2} ${-pinR}`} fill={p.sponsored ? "#f1c04f" : active ? "#c4472f" : pinColor} transform={active ? "scale(1.35)" : undefined} style={{ transition: "transform 160ms" }} />
+            <circle r={pinR * 0.32} fill={p.sponsored ? "#f1c04f" : active ? "#c4472f" : pinColor} />
+            </g>
           </g>
         );
         return p.href ? (

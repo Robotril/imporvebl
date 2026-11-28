@@ -12,7 +12,8 @@ export function OpenBadge({ open }: { open: OpenState }) {
   if (!open.known) return null;
   if (open.open)
     return (
-      <span className="text-small font-medium text-bank-ink">
+      <span className="inline-flex items-center gap-2 text-small font-medium text-bank-ink">
+        <span className="live-dot" aria-hidden />
         Open now{open.closesAt ? ` · until ${formatTime(open.closesAt)}` : ""}
       </span>
     );

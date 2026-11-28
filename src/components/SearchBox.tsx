@@ -22,6 +22,7 @@ export default function SearchBox({
   tone = "dark",
   autoFocus,
   placeholder = "Search anything in The Bahamas",
+  examples,
 }: {
   defaultQuery?: string;
   defaultIsland?: string;
@@ -29,6 +30,8 @@ export default function SearchBox({
   tone?: "dark" | "light";
   autoFocus?: boolean;
   placeholder?: string;
+  /** Example searches that cycle in the empty field. */
+  examples?: string[];
 }) {
   const router = useRouter();
   const [q, setQ] = useState(defaultQuery);
@@ -41,6 +44,20 @@ export default function SearchBox({
   const inputRef = useRef<HTMLInputElement>(null);
   const boxRef = useRef<HTMLFormElement>(null);
   const reqId = useRef(0);
+  const [hint, setHint] = useState(placeholder);
+  const [focused, setFocused] = useState(false);
+
+  // Cycle example searches in the empty, unfocused field (one tiny update every 2.8 s).
+  useEffect(() => {
+    if (!examples?.length || q || focused) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let i = 0;
+    const id = setInterval(() => {
+      setHint(`Try “${examples[i % examples.length]}”`);
+      i++;
+    }, 2800);
+    return () => clearInterval(id);
+  }, [examples, q, focused]);
 
   useEffect(() => setQ(defaultQuery), [defaultQuery]);
   useEffect(() => setIsland(defaultIsland), [defaultIsland]);
@@ -130,12 +147,16 @@ export default function SearchBox({
             aria-activedescendant={active >= 0 ? `${listId}-opt-${active}` : undefined}
             aria-autocomplete="list"
             value={q}
-            placeholder={placeholder}
+            placeholder={focused || !examples ? placeholder : hint}
             onChange={(e) => {
               setQ(e.target.value);
               setOpen(true);
             }}
-            onFocus={() => setOpen(true)}
+            onFocus={() => {
+              setOpen(true);
+              setFocused(true);
+            }}
+            onBlur={() => setFocused(false)}
             onKeyDown={(e) => {
               if (e.key === "ArrowDown") {
                 e.preventDefault();

@@ -5,6 +5,10 @@ import SiteFooter from "@/components/SiteFooter";
 import SearchBox from "@/components/SearchBox";
 import AudienceToggle from "@/components/AudienceToggle";
 import IslandIndex from "@/components/IslandIndex";
+import Tide from "@/components/Tide";
+import BahamasMap from "@/components/BahamasMap";
+import Ticker from "@/components/Ticker";
+import CountUp from "@/components/CountUp";
 import { InitialTile, SponsoredLabel, Stars, TrustBadge } from "@/components/ui";
 import { getAudience } from "@/lib/session";
 import { loadStoreWithLogs } from "@/lib/store";
@@ -67,28 +71,49 @@ export default async function Home() {
                 <AudienceToggle value={audience} />
               </div>
               <h1 data-reveal style={{ ["--i" as string]: 1 }} className="mt-8 text-[clamp(2.75rem,1rem+5.2vw,5.4rem)] leading-[0.95] tracking-[-0.045em] lg:text-[clamp(3rem,4.3vw,5.4rem)]">
-                Everything in The&nbsp;Bahamas. <br className="hidden lg:block" />
-                Find it here.
+                {["Everything", "in", "The\u00a0Bahamas."].map((w, i) => (
+                  <span key={w} className="word-rise" style={{ ["--w" as string]: i }}>
+                    {w}&nbsp;
+                  </span>
+                ))}
+                <br className="hidden lg:block" />
+                {["Find", "it", "here."].map((w, i) => (
+                  <span key={w} className="word-rise" style={{ ["--w" as string]: i + 3 }}>
+                    {w}
+                    {i < 2 ? "\u00a0" : ""}
+                  </span>
+                ))}
               </h1>
               <p data-reveal style={{ ["--i" as string]: 2 }} className="mt-8 max-w-[46ch] text-lead text-sand">
                 Discover businesses, restaurants, services, experiences, and places across every island.
               </p>
               <div data-reveal style={{ ["--i" as string]: 3 }} className="mt-10 max-w-[820px]">
-                <SearchBox />
+                <SearchBox examples={d.searches.slice(0, 8)} />
               </div>
-              <div data-reveal style={{ ["--i" as string]: 4 }} className="mt-6 flex max-w-[820px] flex-wrap gap-x-5 gap-y-2 text-[16px]">
-                <span className="text-bank-2">Try</span>
-                {d.searches.slice(0, 4).map((q) => (
-                  <Link key={q} href={searchHref(q)} className="link text-sand hover:text-bank-2">
-                    {q}
-                  </Link>
+              <dl data-reveal style={{ ["--i" as string]: 4 }} className="mt-10 grid max-w-[820px] grid-cols-3 gap-4">
+                {[
+                  [d.total, "places & businesses"],
+                  [16, "island groups"],
+                  [d.categoriesCount, "kinds of business"],
+                ].map(([n, label]) => (
+                  <div key={label as string}>
+                    <dt className="sr-only">{label}</dt>
+                    <dd>
+                      <CountUp value={n as number} className="block text-[clamp(30px,3.2vw,48px)] font-semibold leading-none tracking-[-0.04em] text-bank-2" />
+                      <span className="mt-1.5 block text-[15px] text-sand">{label}</span>
+                    </dd>
+                  </div>
                 ))}
-              </div>
+              </dl>
             </div>
             {/* The motif at full scale: the bank's curved edge, holding the shallows seen from the air. */}
             <div className="relative -mr-[var(--gutter)] h-[46svh] lg:col-span-4 lg:h-[min(78svh,820px)]" data-reveal style={{ ["--i" as string]: 2 }}>
               <div className="absolute inset-0 overflow-hidden bg-bank bank">
-                {hero && <Image src={hero.src} alt={hero.alt} fill priority sizes="(min-width:1024px) 42vw, 100vw" className="drift object-cover" style={{ objectPosition: hero.position }} />}
+                {hero && (
+                  <div className="hero-parallax absolute inset-0">
+                    <Image src={hero.src} alt={hero.alt} fill priority sizes="(min-width:1024px) 42vw, 100vw" className="drift object-cover" style={{ objectPosition: hero.position }} />
+                  </div>
+                )}
               </div>
             </div>
           </div>
@@ -100,16 +125,20 @@ export default async function Home() {
                 <li key={c.id}>
                   <Link
                     href={searchHref(c.q)}
-                    className="lift flex h-[92px] flex-col justify-between px-4 py-3 text-ink bank-sm"
+                    className="group lift flex h-[92px] flex-col justify-between px-4 py-3 text-ink bank-sm"
                     style={{ background: TAB_TONES[i] }}
                   >
                     <span className="text-[17px] font-semibold leading-tight tracking-[-0.02em]">{c.label}</span>
-                    <span className="text-small tabular">{d.countByCategory.get(c.id) ?? 0} listed</span>
+                    <span className="flex items-center justify-between text-small tabular">
+                      {d.countByCategory.get(c.id) ?? 0} listed
+                      <span aria-hidden className="transition-transform duration-200 group-hover:translate-x-1">→</span>
+                    </span>
                   </Link>
                 </li>
               ))}
             </ul>
           </nav>
+          <Tide />
         </section>
 
         {/* ── 1. Popular right now ───────────────────────────── */}
@@ -138,9 +167,16 @@ export default async function Home() {
                 const r = d.rating(l);
                 return (
                   <li key={l.id} data-reveal style={{ ["--i" as string]: i }}>
-                    <Link href={`/business/${l.slug}`} className="group block">
+                    <Link href={`/business/${l.slug}`} className="card-hover group block">
                       <div className="relative aspect-[4/3] overflow-hidden bank-sm">
-                        {l.photo ? <Image src={l.photo} alt="" fill sizes="(min-width:1024px) 30vw, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-105" /> : <InitialTile l={l} className="h-full w-full text-[44px] transition-transform duration-500 group-hover:scale-[1.03]" />}
+                        {l.photo ? (
+                          <Image src={l.photo} alt="" fill sizes="(min-width:1024px) 30vw, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                        ) : (
+                          // No photo of this business: show where it is instead, on a dark map of its island.
+                          <div className="flex h-full items-center bg-ocean-2 transition-transform duration-500 group-hover:scale-[1.03]">
+                            <BahamasMap tone="dark" focusIsland={l.locations[0]?.islandId} pins={l.locations.slice(0, 1).map((x) => ({ id: l.id, lat: x.lat, lng: x.lng, label: l.name }))} label={`Location of ${l.name}`} />
+                          </div>
+                        )}
                       </div>
                       <div className="mt-4 flex items-center gap-3">
                         <TrustBadge l={l} />
@@ -159,6 +195,8 @@ export default async function Home() {
             </ul>
           </div>
         </section>
+
+        <Ticker items={d.searches.slice(0, 10)} />
 
         {/* ── 2. Discover the islands ────────────────────────── */}
         <section className="bg-ocean py-28 text-sand md:py-36" aria-labelledby="islands-h">
