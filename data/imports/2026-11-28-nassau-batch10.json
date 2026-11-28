@@ -1,0 +1,448 @@
+[
+  {
+    "name": "Meter Cabs",
+    "categoryId": "transportation",
+    "subcategories": [],
+    "description": "Taxi company in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.345
+      }
+    ],
+    "phone": "242-323-5111",
+    "services": [],
+    "tags": [
+      "taxi",
+      "airport transfer"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (AARP travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Taxi Cab Union",
+    "categoryId": "transportation",
+    "subcategories": [],
+    "description": "Taxi drivers' union dispatch line for Nassau taxis.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.346
+      }
+    ],
+    "phone": "242-323-4555",
+    "services": [],
+    "tags": [
+      "taxi"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (AARP travel guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "King's Taxi and Tours",
+    "categoryId": "transportation",
+    "subcategories": [
+      "tours"
+    ],
+    "description": "Taxi and island tour operator based in Faith Gardens.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Faith Gardens",
+        "lat": 25.03,
+        "lng": -77.36
+      }
+    ],
+    "phone": "242-428-9912",
+    "services": [],
+    "tags": [
+      "taxi",
+      "island tour"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Big Mama's Tours & Taxi",
+    "categoryId": "transportation",
+    "subcategories": [
+      "tours"
+    ],
+    "description": "Taxi and tour service in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.344
+      }
+    ],
+    "phone": "242-395-5219",
+    "services": [],
+    "tags": [
+      "taxi",
+      "island tour"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bowcar Scooter Rental",
+    "categoryId": "car-rentals",
+    "subcategories": [
+      "transportation"
+    ],
+    "description": "Scooter rentals at Festival Place by the cruise dock, with insurance and helmets included.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.079,
+        "lng": -77.342,
+        "address": "Festival Place"
+      }
+    ],
+    "phone": "242-328-7300",
+    "services": [],
+    "tags": [
+      "scooter",
+      "cruise passengers"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (Frommers), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Virgo Car & Scooter Rental",
+    "categoryId": "car-rentals",
+    "subcategories": [],
+    "description": "Car and scooter rental on the East West Highway.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East West Highway",
+        "lat": 25.04,
+        "lng": -77.33,
+        "address": "East West Highway"
+      }
+    ],
+    "phone": "242-394-2122",
+    "services": [],
+    "tags": [
+      "scooter"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Ferries",
+    "categoryId": "ferries",
+    "subcategories": [
+      "transportation"
+    ],
+    "description": "Fast ferry service from Nassau to Eleuthera, Harbour Island, Andros, the Abacos and other Family Islands.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.071,
+        "lng": -77.335
+      }
+    ],
+    "phone": "242-421-0071",
+    "website": "https://www.bahamasferries.com",
+    "services": [],
+    "tags": [
+      "ferry",
+      "family islands"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (discoverbahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "PwC Bahamas",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Accounting, audit, tax and advisory firm at Bayside Executive Park, West Bay Street and Blake Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "West Bay Street",
+        "lat": 25.077,
+        "lng": -77.39,
+        "address": "Bayside Executive Park, West Bay Street & Blake Road"
+      }
+    ],
+    "phone": "242-302-5300",
+    "website": "https://www.pwc.com/bs/en",
+    "services": [],
+    "tags": [
+      "accountant",
+      "audit",
+      "tax"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.pwc.com/bs/en), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "KPMG Bahamas",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Audit, tax and advisory firm at Marina Hall in Sandyport Olde Towne.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Sandyport",
+        "lat": 25.068,
+        "lng": -77.476,
+        "address": "Marina Hall, Seasky Lane, Sandyport Olde Towne"
+      }
+    ],
+    "phone": "242-393-2007",
+    "website": "https://kpmg.com/bs/en/about/offices.html",
+    "services": [],
+    "tags": [
+      "accountant",
+      "audit",
+      "tax"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (kpmg.com/bs/en/about/offices.html), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Family Guardian Insurance",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Bahamian life and health insurance company with offices on Shirley Street and at East Bay and Church Streets.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Shirley Street",
+        "lat": 25.075,
+        "lng": -77.338,
+        "address": "Corporate Centre, 1 Shirley Street"
+      }
+    ],
+    "phone": "242-396-4000",
+    "website": "https://famguardbahamas.com/offices/",
+    "services": [],
+    "tags": [
+      "insurance",
+      "life insurance",
+      "health insurance"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (famguardbahamas.com/offices), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "BOND at Baha Mar",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Nightclub inside Baha Mar resort on Cable Beach.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.073,
+        "lng": -77.418
+      }
+    ],
+    "website": "https://bahamar.com/bond",
+    "services": [],
+    "tags": [
+      "nightclub",
+      "nightlife"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (bahamar.com/bond), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Xscape Lounge & Nightclub",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Lounge and nightclub on Bay Street, open late.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0765,
+        "lng": -77.338,
+        "address": "Bay Street"
+      }
+    ],
+    "phone": "242-432-5400",
+    "services": [],
+    "tags": [
+      "nightclub",
+      "nightlife",
+      "late night"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nightflow.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Club Waterloo",
+    "categoryId": "bars",
+    "subcategories": [
+      "entertainment"
+    ],
+    "description": "East Bay Street venue with a sports bar, patio bar and discotheque.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.071,
+        "lng": -77.31,
+        "address": "East Bay Street"
+      }
+    ],
+    "phone": "242-393-5752",
+    "services": [],
+    "tags": [
+      "sports bar",
+      "nightlife"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nightflow.com, hoteles.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Dragon's Lounge",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Dance club and lounge at Atlantis, Paradise Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Paradise Island",
+        "lat": 25.087,
+        "lng": -77.322,
+        "address": "One Casino Drive"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "nightclub",
+      "nightlife"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (hoteles.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Aura Nightclub",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Nightclub on Paradise Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Paradise Island",
+        "lat": 25.087,
+        "lng": -77.323
+      }
+    ],
+    "services": [],
+    "tags": [
+      "nightclub",
+      "nightlife"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (nightflow.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Sugar Rush Lounge",
+    "categoryId": "bars",
+    "subcategories": [],
+    "description": "Cocktail lounge in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.07,
+        "lng": -77.34
+      }
+    ],
+    "phone": "242-603-2792",
+    "services": [],
+    "tags": [
+      "cocktails",
+      "nightlife"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (AAA), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
