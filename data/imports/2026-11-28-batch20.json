@@ -1,0 +1,607 @@
+[
+  {
+    "name": "Bethel Brothers Morticians",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Funeral directors on Nassau Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.0695,
+        "lng": -77.3505,
+        "address": "34A Nassau Street"
+      }
+    ],
+    "phone": "242-322-4433",
+    "services": [],
+    "tags": [
+      "funeral home",
+      "funeral"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (UK government list of funeral directors in the Bahamas), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Butler's Funeral Homes & Crematorium",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Funeral home and crematorium at Ernest and York Streets.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.068,
+        "lng": -77.335,
+        "address": "Ernest & York Streets"
+      }
+    ],
+    "phone": "242-393-2822",
+    "services": [],
+    "tags": [
+      "funeral home",
+      "funeral",
+      "cremation"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (UK government list of funeral directors in the Bahamas), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Kemp's Funeral Home",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Funeral home on Palmdale Avenue.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Palmdale",
+        "lat": 25.066,
+        "lng": -77.337,
+        "address": "22 Palmdale Avenue"
+      }
+    ],
+    "phone": "242-393-2022",
+    "services": [],
+    "tags": [
+      "funeral home",
+      "funeral"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (UK government list of funeral directors in the Bahamas), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Cedar Crest Funeral Home",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Funeral home at 1st Street and Robinson Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Robinson Road",
+        "lat": 25.053,
+        "lng": -77.33,
+        "address": "1st Street & Robinson Road"
+      }
+    ],
+    "phone": "242-328-1944",
+    "services": [],
+    "tags": [
+      "funeral home",
+      "funeral"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (legacy.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Ferguson's Funeral Directors",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Funeral directors in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.34
+      }
+    ],
+    "phone": "242-356-2187",
+    "services": [],
+    "tags": [
+      "funeral home",
+      "funeral"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Riverside Funeral Chapel",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Funeral chapel in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.061,
+        "lng": -77.341
+      }
+    ],
+    "phone": "242-356-3721",
+    "services": [],
+    "tags": [
+      "funeral home",
+      "funeral"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Demeritte's Funeral Home",
+    "categoryId": "professional",
+    "subcategories": [],
+    "description": "Funeral home in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.062,
+        "lng": -77.342
+      }
+    ],
+    "phone": "242-323-5782",
+    "services": [],
+    "tags": [
+      "funeral home",
+      "funeral"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (findyello.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Palmdale Vision Centre",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "shopping"
+    ],
+    "description": "Optometry and eyewear at Mizpah's Place, East Avenue South, Centreville.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Centreville",
+        "lat": 25.067,
+        "lng": -77.331,
+        "address": "35 Mizpah's Place, East Ave South"
+      }
+    ],
+    "phone": "242-394-3585",
+    "services": [],
+    "tags": [
+      "optometrist",
+      "eye exam",
+      "glasses"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasindex.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "KTH Physiotherapy Services",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Physiotherapy clinic in the East Bay Shopping Centre.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.073,
+        "lng": -77.318,
+        "address": "East Bay Shopping Centre, Suite C1"
+      }
+    ],
+    "phone": "242-394-5161",
+    "services": [],
+    "tags": [
+      "physiotherapy",
+      "physical therapy",
+      "rehab"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "ReGAIN Physiotherapy Services",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Physiotherapy service in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.055,
+        "lng": -77.35
+      }
+    ],
+    "phone": "242-828-0233",
+    "services": [],
+    "tags": [
+      "physiotherapy",
+      "physical therapy"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasindex.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Genesis Physiotherapy",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Physiotherapy clinic on Mackey Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Mackey Street",
+        "lat": 25.065,
+        "lng": -77.33,
+        "address": "#41 Mackey Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "physiotherapy",
+      "physical therapy",
+      "massage"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (fresha.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "A Better Back Chiropractic Center",
+    "categoryId": "healthcare",
+    "subcategories": [],
+    "description": "Chiropractic clinic in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.058,
+        "lng": -77.345
+      }
+    ],
+    "services": [],
+    "tags": [
+      "chiropractor",
+      "back pain"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasindex.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Adolescent Health Centre",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government health centre for teenagers on School Lane, including counselling.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.07,
+        "lng": -77.34,
+        "address": "School Lane"
+      }
+    ],
+    "phone": "242-328-3248",
+    "services": [],
+    "tags": [
+      "counselling",
+      "teen health",
+      "public clinic"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.gov.bs), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "John Watling's Distillery",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "bars",
+      "shopping"
+    ],
+    "description": "Rum distillery at the historic Buena Vista Estate on Delancy Street, with free tours and the Red Turtle Tavern.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.074,
+        "lng": -77.347,
+        "address": "17 Delancy Street"
+      }
+    ],
+    "phone": "242-322-2811",
+    "website": "https://www.johnwatlings.com",
+    "services": [],
+    "tags": [
+      "rum",
+      "distillery tour",
+      "historic",
+      "free"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com, bermuda-attractions.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "700 Wines & Spirits",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Wine and spirits shop at Woodes Rogers Wharf.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.079,
+        "lng": -77.34,
+        "address": "Woodes Rogers Wharf"
+      }
+    ],
+    "phone": "242-325-3742",
+    "services": [],
+    "tags": [
+      "liquor store",
+      "wine"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasnet.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "BACARDI Store",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Bacardi rum shop at Bay and East Streets.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0765,
+        "lng": -77.337,
+        "address": "Bay & East Streets"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "rum",
+      "liquor store",
+      "gifts"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (sflcn.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bristol Wines & Spirits",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Wine and spirits store on Gladstone Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Gladstone Road",
+        "lat": 25.025,
+        "lng": -77.4,
+        "address": "Gladstone Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "liquor store",
+      "wine"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (directory listing), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahama Barrels",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "The first winery in The Bahamas, set in a former convent and chapel.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.07,
+        "lng": -77.34
+      }
+    ],
+    "services": [],
+    "tags": [
+      "winery",
+      "wine tasting"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (afar.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Compass Marine",
+    "categoryId": "marinas",
+    "subcategories": [
+      "auto-repair"
+    ],
+    "description": "Authorised MTU, Cummins, Volvo Penta, John Deere and Yanmar dealer with round-the-clock marine engine repair.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau Harbour",
+        "lat": 25.077,
+        "lng": -77.32
+      }
+    ],
+    "phone": "242-601-3319",
+    "services": [],
+    "tags": [
+      "boat repair",
+      "marine mechanic",
+      "diesel engines"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Lightbourne Marine",
+    "categoryId": "marinas",
+    "subcategories": [
+      "auto-repair"
+    ],
+    "description": "Perkins and Mercury engine agent on East Bay Street with a haul-out for boats up to 25 ft.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.0755,
+        "lng": -77.319,
+        "address": "East Bay Street"
+      }
+    ],
+    "phone": "242-393-5285",
+    "services": [],
+    "tags": [
+      "boat repair",
+      "outboard",
+      "Mercury"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Nassau Auto & Marine Engine",
+    "categoryId": "auto-repair",
+    "subcategories": [
+      "marinas"
+    ],
+    "description": "Auto and marine engine repair shop specialising in boats.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.06,
+        "lng": -77.335
+      }
+    ],
+    "services": [],
+    "tags": [
+      "boat repair",
+      "marine mechanic"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (localgymsandfitness.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Marlin Marine",
+    "categoryId": "marinas",
+    "subcategories": [],
+    "description": "Mercury outboard dealer in Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.075,
+        "lng": -77.325
+      }
+    ],
+    "services": [],
+    "tags": [
+      "outboard",
+      "Mercury",
+      "boat parts"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
