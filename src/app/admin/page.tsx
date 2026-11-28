@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
+import ImportForm from "@/components/ImportForm";
 import { requireRole } from "@/lib/session";
 import { loadStoreWithLogs, read } from "@/lib/store";
 import { allListings, listingById } from "@/lib/repository";
@@ -20,6 +21,7 @@ const TABS = [
   ["reports", "Reports"],
   ["listings", "Listings"],
   ["taxonomy", "Categories & islands"],
+  ["import", "Import"],
 ] as const;
 
 const pct = (x: number) => `${(x * 100).toFixed(1)}%`;
@@ -67,6 +69,11 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
           {tab === "reports" && <Reports reports={reports} />}
           {tab === "listings" && <Listings q={sp.q} />}
           {tab === "taxonomy" && <Taxonomy />}
+          {tab === "import" && (
+            <Panel title="Import researched listings" note="Each listing goes into the Submissions queue for review. Use facts from the business's own website or official sources only, and record the source on each item.">
+              <ImportForm />
+            </Panel>
+          )}
         </div>
       </main>
     </>

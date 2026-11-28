@@ -206,8 +206,8 @@ export default async function BusinessPage({ params }: P) {
                     embed={
                       // Real public places are searched by name so Google can show its own
                       // place card; other listings are shown by coordinates only.
-                      l.verification === "public"
-                        ? { mode: "place", q: `${l.name}, ${loc.settlement}, The Bahamas`, zoom: 15 }
+                      l.verification !== "sample"
+                        ? { mode: "place", q: `${l.name}, ${loc.address ? `${loc.address}, ` : ""}${loc.settlement}, The Bahamas`, zoom: 15 }
                         : { mode: "view", lat: loc.lat, lng: loc.lng, zoom: 16 }
                     }
                   >
@@ -216,7 +216,7 @@ export default async function BusinessPage({ params }: P) {
                     </div>
                   </GoogleMap>
                   <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[15px] font-medium">
-                    <a className="link" href={mapsSearchUrl({ lat: loc.lat, lng: loc.lng, name: l.verification === "public" ? l.name : undefined })} target="_blank" rel="noopener noreferrer">
+                    <a className="link" href={mapsSearchUrl({ lat: loc.lat, lng: loc.lng, name: l.verification !== "sample" ? l.name : undefined })} target="_blank" rel="noopener noreferrer">
                       Open in Google Maps
                     </a>
                     <a className="link" href={mapsDirectionsUrl({ lat: loc.lat, lng: loc.lng })} target="_blank" rel="noopener noreferrer">

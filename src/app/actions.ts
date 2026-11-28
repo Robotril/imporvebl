@@ -253,15 +253,21 @@ export async function moderateSubmission(fd: FormData) {
         categoryId: p.categoryId!,
         description: p.description!,
         services: p.services,
+        tags: p.tags,
+        amenities: p.amenities,
         locations: p.locations ?? [],
+        servesIslands: p.servesIslands,
         mobile: p.mobile,
         phone: p.phone,
         email: p.email,
         website: p.website,
+        hours: p.hours,
+        hoursVerified: false, // hours copied from a website are shown, but don't drive "open now" until confirmed
+        priceLevel: p.priceLevel,
         verification: fd.get("verified") === "on" ? "verified" : "community",
         tier: "free",
         updatedAt: new Date().toISOString().slice(0, 10),
-        source: `Submitted by ${p.contactName}`,
+        source: p.source ?? `Submitted by ${p.contactName}`,
       };
       insert("listings", listing);
     } else if (sub.type === "edit" && sub.listingId) {
@@ -377,6 +383,59 @@ export async function dismissReport(fd: FormData) {
   await loadStore();
   try {
   await withDecision(resolveReport, "dismiss")(fd);
+  } finally {
+    await flushStore();
+  }
+}
+
+
+// ── Admin bulk import (research batches → approval queue) ─────────────────
+export interface ImportState {
+  ok?: boolean;
+  message?: string;
+}
+
+/** Each item lands in the Submissions queue as a "new" listing; nothing is published until approved. */
+export async function importListings(_: ImportState, fd: FormData): Promise<ImportState> {
+  await loadStore();
+  try {
+    await requireRole("admin", "/admin");
+    let items: unknown;
+    try {
+      items = JSON.parse(String(fd.get("json") ?? ""));
+    } catch {
+      return { message: "That isn't valid JSON. Paste an array of listings." };
+    }
+    if (!Array.isArray(items) || !items.length) return { message: "Paste a JSON array with at least one listing." };
+    const existing = new Set(allListings().map((l) => `${slugify(l.name)}|${l.locations[0]?.islandId}`));
+    const pending = new Set(read<Submission>("submissions").filter((x) => x.status === "pending").map((x) => `${slugify(x.payload.name ?? "")}|${x.payload.islandId}`));
+    let added = 0;
+    const skipped: string[] = [];
+    for (const raw of items as Record<string, unknown>[]) {
+      const name = String(raw.name ?? "").trim();
+      const categoryId = String(raw.categoryId ?? "");
+      const loc = (raw.locations as Listing["locations"] | undefined)?.[0];
+      const islandId = loc?.islandId ?? "";
+      if (!name || !categoryId || !islandId || !raw.description || !loc) {
+        skipped.push(name || "(no name): missing name, category, description or location");
+        continue;
+      }
+      const key = `${slugify(name)}|${islandId}`;
+      if (existing.has(key) || pending.has(key)) {
+        skipped.push(`${name}: already listed or waiting for review`);
+        continue;
+      }
+      pending.add(key);
+      insert<Omit<Submission, "id"> & { id?: string }>("submissions", {
+        type: "new",
+        payload: { ...(raw as Partial<Listing>), islandId, settlement: loc.settlement, contactName: "Bahamas Search research", contactEmail: "research@bahamas-search.invalid" },
+        status: "pending",
+        createdAt: new Date().toISOString(),
+        note: `Research import. Source: ${String(raw.source ?? "not given")}`,
+      });
+      added++;
+    }
+    return { ok: true, message: `${added} listing${added === 1 ? "" : "s"} added to the queue.${skipped.length ? ` Skipped: ${skipped.join("; ")}.` : ""}` };
   } finally {
     await flushStore();
   }

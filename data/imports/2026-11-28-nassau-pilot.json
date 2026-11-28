@@ -1,0 +1,573 @@
+[
+ {
+  "name": "Sapodilla Estate",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "bars"
+  ],
+  "description": "Evening restaurant and bar on West Bay Street, open for dinner Tuesday to Saturday.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "West Bay Street",
+    "lat": 25.0755,
+    "lng": -77.392,
+    "address": "657 West Bay St."
+   }
+  ],
+  "phone": "242-327-2161",
+  "email": "reservations@sapodillabahamas.com",
+  "website": "https://www.sapodillabahamas.com",
+  "hours": {
+   "2": {
+    "open": "18:00",
+    "close": "23:00"
+   },
+   "3": {
+    "open": "18:00",
+    "close": "23:00"
+   },
+   "4": {
+    "open": "18:00",
+    "close": "23:00"
+   },
+   "5": {
+    "open": "18:00",
+    "close": "23:00"
+   },
+   "6": {
+    "open": "18:00",
+    "close": "23:00"
+   }
+  },
+  "services": [
+   "Dinner",
+   "Reservations"
+  ],
+  "tags": [
+   "romantic"
+  ],
+  "source": "Business's own website (sapodillabahamas.com), checked 2026-11-28. Location pin approximate."
+ },
+ {
+  "name": "Café Matisse",
+  "categoryId": "restaurants",
+  "description": "Italian restaurant in a restored 100-year-old building behind Parliament Square. Lunch and dinner Tuesday to Saturday; closed Sunday and Monday.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Downtown Nassau",
+    "lat": 25.0767,
+    "lng": -77.3423,
+    "address": "Behind Parliament Square"
+   }
+  ],
+  "phone": "242-356-7012",
+  "email": "reservation@cafematisse.rest",
+  "website": "https://cafematisse.rest",
+  "services": [
+   "Lunch Tue–Sat 12–3pm",
+   "Dinner Tue–Sat 6–10pm",
+   "Italian"
+  ],
+  "tags": [
+   "walkable",
+   "romantic",
+   "historic"
+  ],
+  "source": "Business's own website (cafematisse.rest), checked 2026-11-28. Location pin approximate.",
+  "subcategories": []
+ },
+ {
+  "name": "Social House",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "seafood"
+  ],
+  "description": "Japanese-inspired restaurant at 1 Skyline Drive serving lunch Monday to Saturday and dinner every evening except Sunday.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Cable Beach",
+    "lat": 25.0705,
+    "lng": -77.399,
+    "address": "1 Skyline Drive"
+   }
+  ],
+  "phone": "242-603-7646",
+  "website": "https://www.socialhousebahamas.com",
+  "services": [
+   "Lunch Mon–Sat 11:30am–3:30pm",
+   "Dinner Mon–Thu 5:30–10pm, Fri–Sat to 10:30pm",
+   "Japanese-inspired"
+  ],
+  "source": "Business's own website (socialhousebahamas.com), checked 2026-11-28. Location pin approximate.",
+  "tags": []
+ },
+ {
+  "name": "ABC Restaurant & Bar",
+  "categoryId": "bahamian-food",
+  "subcategories": [
+   "restaurants",
+   "bars"
+  ],
+  "description": "Local restaurant and bar off Bias Street with daily Bahamian specials, dine-in, takeout and delivery.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Downtown Nassau",
+    "lat": 25.0688,
+    "lng": -77.3365,
+    "address": "66 Hospital Lane off Bias St"
+   }
+  ],
+  "phone": "242-437-4221",
+  "website": "https://abcrestaurantandbar.com",
+  "services": [
+   "Daily specials",
+   "Takeout",
+   "Delivery"
+  ],
+  "tags": [
+   "local-food",
+   "budget"
+  ],
+  "source": "Business's own website (abcrestaurantandbar.com), checked 2026-11-28. Location pin approximate. The site lists two different sets of opening hours, so none are shown."
+ },
+ {
+  "name": "Oasis Bar & Bistro",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "bars"
+  ],
+  "description": "Bar and bistro on Delancy Street for dinner and drinks.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Downtown Nassau",
+    "lat": 25.0735,
+    "lng": -77.352,
+    "address": "Delancy St."
+   }
+  ],
+  "website": "https://dineatoasis.com",
+  "services": [
+   "Dinner",
+   "Cocktails"
+  ],
+  "source": "Business's own website (dineatoasis.com), checked 2026-11-28. Location pin approximate.",
+  "tags": []
+ },
+ {
+  "name": "Fraser's Plumbing Solutions",
+  "categoryId": "plumbers",
+  "description": "Plumbing company based in New Providence offering drain clearing, leak detection, water heaters and 24/7 emergency call-outs, including the Family Islands.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.05,
+    "lng": -77.35
+   }
+  ],
+  "mobile": true,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "phone": "242-605-4435",
+  "email": "info@frasersplumbing242.com",
+  "website": "https://frasersplumbing242.com",
+  "services": [
+   "Drain clearing",
+   "Leak detection",
+   "Water heaters",
+   "24/7 emergency",
+   "WhatsApp 242-449-9393"
+  ],
+  "tags": [
+   "emergency"
+  ],
+  "source": "Business's own website (frasersplumbing242.com), checked 2026-11-28. Location pin approximate.",
+  "subcategories": []
+ },
+ {
+  "name": "Walk-In Clinic",
+  "categoryId": "healthcare",
+  "subcategories": [
+   "pharmacies"
+  ],
+  "description": "No-appointment family clinics with pharmacists, lab and diagnostics. Collins Avenue and Carmichael Road are open seven days a week.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Collins Avenue",
+    "lat": 25.0685,
+    "lng": -77.3385,
+    "address": "35 Collins Ave",
+    "label": "Collins Avenue"
+   },
+   {
+    "id": "2",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Carmichael Road",
+    "lat": 25.019,
+    "lng": -77.362,
+    "address": "East of Faith Ave., Carmichael Road",
+    "label": "Carmichael Road"
+   },
+   {
+    "id": "3",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Mall at Marathon",
+    "lat": 25.0555,
+    "lng": -77.3075,
+    "address": "Mall at Marathon",
+    "label": "Mall at Marathon"
+   }
+  ],
+  "phone": "242-328-0783",
+  "website": "https://walkinclinicbahamas.com",
+  "hours": {
+   "0": {
+    "open": "07:00",
+    "close": "15:00"
+   },
+   "1": {
+    "open": "07:00",
+    "close": "20:00"
+   },
+   "2": {
+    "open": "07:00",
+    "close": "20:00"
+   },
+   "3": {
+    "open": "07:00",
+    "close": "20:00"
+   },
+   "4": {
+    "open": "07:00",
+    "close": "20:00"
+   },
+   "5": {
+    "open": "07:00",
+    "close": "20:00"
+   },
+   "6": {
+    "open": "07:00",
+    "close": "20:00"
+   }
+  },
+  "services": [
+   "Walk-in, no appointment",
+   "Pharmacy",
+   "Lab tests",
+   "Digital mammography",
+   "Carmichael Rd: 242-557-3199",
+   "Marathon: 242-393-0042"
+  ],
+  "tags": [
+   "walk-in",
+   "visitors-welcome"
+  ],
+  "source": "Business's own website (walkinclinicbahamas.com), checked 2026-11-28. Location pin approximate. Hours shown are for Collins Ave."
+ },
+ {
+  "name": "Doctors Hospital",
+  "categoryId": "healthcare",
+  "description": "Private hospital group with urgent and primary care, pharmacy, laboratory, specialists and ambulance service.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Collins Avenue",
+    "lat": 25.069,
+    "lng": -77.337
+   }
+  ],
+  "phone": "242-302-4747",
+  "website": "https://doctorshosp.com",
+  "services": [
+   "Emergency and ambulance: 242-302-4747",
+   "Urgent care",
+   "Primary care",
+   "Pharmacy",
+   "Laboratory"
+  ],
+  "tags": [
+   "emergency",
+   "hospital"
+  ],
+  "source": "Business's own website (doctorshosp.com), checked 2026-11-28. Location pin approximate. Main hospital location from the site's locations page.",
+  "subcategories": []
+ },
+ {
+  "name": "Avis Car Rental Bahamas",
+  "altNames": [
+   "Avis"
+  ],
+  "categoryId": "car-rentals",
+  "description": "Car rental at Lynden Pindling International Airport and in downtown Nassau, plus Grand Bahama.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Windsor Field (LPIA)",
+    "lat": 25.0395,
+    "lng": -77.4655,
+    "address": "Lynden Pindling International Airport",
+    "label": "Nassau LPIA"
+   },
+   {
+    "id": "2",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Downtown Nassau",
+    "lat": 25.0763,
+    "lng": -77.3455,
+    "address": "4 Cumberland St.",
+    "label": "Nassau Downtown"
+   }
+  ],
+  "phone": "242-377-7121",
+  "website": "https://www.avisbahamas.com",
+  "hours": {
+   "0": {
+    "open": "07:30",
+    "close": "20:15"
+   },
+   "1": {
+    "open": "07:30",
+    "close": "20:15"
+   },
+   "2": {
+    "open": "07:30",
+    "close": "20:15"
+   },
+   "3": {
+    "open": "07:30",
+    "close": "20:15"
+   },
+   "4": {
+    "open": "07:30",
+    "close": "20:15"
+   },
+   "5": {
+    "open": "07:30",
+    "close": "20:15"
+   },
+   "6": {
+    "open": "07:30",
+    "close": "20:15"
+   }
+  },
+  "services": [
+   "Airport rentals",
+   "Downtown office: 242-326-6380"
+  ],
+  "tags": [
+   "airport"
+  ],
+  "source": "Business's own website (avisbahamas.com), checked 2026-11-28. Location pin approximate. Hours shown are for the airport desk.",
+  "subcategories": []
+ },
+ {
+  "name": "Hertz Bahamas",
+  "altNames": [
+   "Hertz"
+  ],
+  "categoryId": "car-rentals",
+  "description": "Car rental with Nassau locations on Coral Harbour Road, downtown hotels and the cruise port, plus Grand Bahama.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Coral Harbour Road",
+    "lat": 25.0,
+    "lng": -77.455,
+    "address": "Coral Harbour Road",
+    "label": "Coral Harbour Road"
+   },
+   {
+    "id": "2",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau Cruise Port",
+    "lat": 25.0785,
+    "lng": -77.341,
+    "address": "Nassau Cruise Port",
+    "label": "Cruise Port"
+   }
+  ],
+  "phone": "242-377-8684",
+  "email": "nasinfo@hertzbahamas.com",
+  "website": "https://hertzbahamas.com",
+  "services": [
+   "Cruise port desk: 242-828-1846",
+   "Downtown hotel desks"
+  ],
+  "tags": [
+   "near-cruise-port"
+  ],
+  "source": "Business's own website (hertzbahamas.com), checked 2026-11-28. Location pin approximate.",
+  "subcategories": []
+ },
+ {
+  "name": "BNB Car Rentals",
+  "categoryId": "car-rentals",
+  "description": "Family-owned Nassau car and Jeep rental since 1991, delivering to the airport, cruise port, resorts and vacation rentals.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.05,
+    "lng": -77.36
+   }
+  ],
+  "mobile": true,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "phone": "242-826-5210",
+  "website": "https://bnbcarrentals.com",
+  "services": [
+   "Delivery to airport, cruise port and hotels",
+   "SUVs and vans",
+   "Jeep Wrangler",
+   "WhatsApp support"
+  ],
+  "tags": [
+   "airport-delivery"
+  ],
+  "source": "Business's own website (bnbcarrentals.com), checked 2026-11-28. Location pin approximate.",
+  "subcategories": []
+ },
+ {
+  "name": "Lucayan Car Rental",
+  "categoryId": "car-rentals",
+  "description": "Locally owned car rental on Montrose Avenue in Nassau, with airport pick-up arranged through partner taxis.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Montrose Avenue",
+    "lat": 25.07,
+    "lng": -77.331,
+    "address": "Montrose Ave"
+   }
+  ],
+  "website": "https://rentlcr.com",
+  "services": [
+   "Airport pick-up arrangement",
+   "Vehicle delivery"
+  ],
+  "source": "Business's own website (rentlcr.com), checked 2026-11-28. Location pin approximate.",
+  "subcategories": [],
+  "tags": []
+ },
+ {
+  "name": "Stuart Cove's Dive Bahamas",
+  "altNames": [
+   "Stuart Cove's"
+  ],
+  "categoryId": "diving",
+  "subcategories": [
+   "tours",
+   "water-sports"
+  ],
+  "description": "Full-service dive centre on Coral Harbour Road with reef, wreck and shark dives, snorkel trips, SNUBA and PADI courses.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Coral Harbour",
+    "lat": 24.985,
+    "lng": -77.468,
+    "address": "Coral Harbour Road"
+   }
+  ],
+  "phone": "242-362-4171",
+  "website": "https://stuartcove.com",
+  "hours": {
+   "0": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "1": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "2": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "3": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "4": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "5": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "6": {
+    "open": "08:00",
+    "close": "18:00"
+   }
+  },
+  "services": [
+   "Scuba diving",
+   "Shark dives",
+   "Snorkel trips",
+   "SNUBA",
+   "PADI courses",
+   "Private charters"
+  ],
+  "tags": [
+   "adventure",
+   "family-friendly"
+  ],
+  "source": "Business's own website (stuartcove.com), checked 2026-11-28. Location pin approximate. Card payments only, per the site."
+ },
+ {
+  "name": "Made In Water Bahamas",
+  "altNames": [
+   "Made In Water by Pia"
+  ],
+  "categoryId": "diving",
+  "subcategories": [
+   "tours"
+  ],
+  "description": "Small private dive operator in Nassau offering shark, wreck and wall dives, freediving and underwater photo sessions.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.05,
+    "lng": -77.4
+   }
+  ],
+  "mobile": true,
+  "website": "https://madeinwaterexcursions.com",
+  "services": [
+   "Private dives",
+   "Shark diving",
+   "Freediving",
+   "Underwater photography"
+  ],
+  "tags": [
+   "adventure",
+   "romantic"
+  ],
+  "source": "Business's own website (madeinwaterexcursions.com), checked 2026-11-28. Location pin approximate."
+ }
+]
