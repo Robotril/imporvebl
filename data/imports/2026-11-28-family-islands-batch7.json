@@ -1,0 +1,546 @@
+[
+  {
+    "name": "Hawk's Nest Resort & Marina",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas"
+    ],
+    "description": "Small resort and marina at the southern tip of Cat Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "Hawk's Nest",
+        "lat": 24.15,
+        "lng": -75.52
+      }
+    ],
+    "phone": "242-342-7050",
+    "website": "https://hawks-nest.com",
+    "services": [],
+    "tags": [
+      "marina",
+      "fishing",
+      "remote"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Business's own website (hawks-nest.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Fernandez Bay Village",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Beachfront cottage resort on Fernandez Bay near New Bright, Cat Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "New Bright",
+        "lat": 24.33,
+        "lng": -75.47
+      }
+    ],
+    "phone": "954-518-4500",
+    "email": "reservations@fernandezbayvillage.com",
+    "website": "https://www.fernandezbayvillage.com",
+    "services": [],
+    "tags": [
+      "beachfront",
+      "cottages"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Business's own website (www.fernandezbayvillage.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Small Hope Bay Lodge",
+    "categoryId": "hotels",
+    "subcategories": [
+      "diving"
+    ],
+    "description": "All-inclusive dive and nature lodge on Andros, with diving on the Andros Barrier Reef.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Fresh Creek",
+        "lat": 24.8,
+        "lng": -77.82
+      }
+    ],
+    "email": "info@smallhope.com",
+    "website": "https://www.smallhope.com",
+    "services": [],
+    "tags": [
+      "all-inclusive",
+      "diving",
+      "eco"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Business's own website (www.smallhope.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Andros Island Bonefish Club",
+    "categoryId": "fishing",
+    "subcategories": [
+      "hotels"
+    ],
+    "description": "Fly-fishing lodge offering guided bonefishing trips on Andros.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Cargill Creek",
+        "lat": 24.5,
+        "lng": -77.72
+      }
+    ],
+    "phone": "242-357-2212",
+    "email": "info@androsbonefishing.com",
+    "website": "https://www.androsbonefishing.com",
+    "services": [],
+    "tags": [
+      "bonefishing",
+      "fly fishing",
+      "lodge"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Business's own website (www.androsbonefishing.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Kamalame Cay",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "All-inclusive private-island resort off the east coast of North Andros.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Staniard Creek",
+        "lat": 24.86,
+        "lng": -77.88
+      }
+    ],
+    "email": "info@kamalame.com",
+    "website": "https://www.kamalame.com",
+    "services": [],
+    "tags": [
+      "all-inclusive",
+      "luxury",
+      "private island"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Business's own website (www.kamalame.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Tiamo Resorts",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Eco-villa resort at Driggs Hill, South Andros.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Driggs Hill",
+        "lat": 24.18,
+        "lng": -77.58
+      }
+    ],
+    "phone": "786-374-2442",
+    "email": "reservations@tiamoresorts.com",
+    "website": "https://www.tiamoresorts.com",
+    "services": [],
+    "tags": [
+      "eco",
+      "luxury",
+      "villas"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Business's own website (www.tiamoresorts.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Swain's Cay Lodge",
+    "categoryId": "hotels",
+    "subcategories": [
+      "fishing"
+    ],
+    "description": "Beach lodge on Mangrove Cay, Andros, known for bonefishing.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Mangrove Cay",
+        "lat": 24.25,
+        "lng": -77.65
+      }
+    ],
+    "phone": "242-369-0296",
+    "email": "fish@swainscaylodge.com",
+    "website": "https://www.swainscaylodge.com",
+    "services": [],
+    "tags": [
+      "bonefishing",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Business's own website (www.swainscaylodge.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Stella Maris Resort Club & Marina",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas"
+    ],
+    "description": "Resort and marina at Stella Maris in northern Long Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Stella Maris",
+        "lat": 23.57,
+        "lng": -75.27
+      }
+    ],
+    "phone": "242-338-2050",
+    "website": "https://www.stellamarisresort.com",
+    "services": [],
+    "tags": [
+      "marina",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Business's own website (www.stellamarisresort.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Cape Santa Maria Beach Resort",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Beach resort at Seymour's on the northern tip of Long Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Seymour's",
+        "lat": 23.67,
+        "lng": -75.33
+      }
+    ],
+    "phone": "242-338-5273",
+    "email": "resort@capesantamaria.com",
+    "website": "https://www.capesantamaria.com",
+    "services": [],
+    "tags": [
+      "beachfront",
+      "villas"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Business's own website (www.capesantamaria.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Grand Isle Resort",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Villa resort at Emerald Bay, Great Exuma, with the 23° North Beach Club.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Emerald Bay",
+        "lat": 23.63,
+        "lng": -75.93
+      }
+    ],
+    "phone": "242-358-5000",
+    "email": "reservations@grandisleresort.com",
+    "website": "https://www.grandisleresort.com",
+    "services": [],
+    "tags": [
+      "luxury",
+      "villas",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Business's own website (www.grandisleresort.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Bimini Big Game Club Resort & Marina",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas",
+      "diving"
+    ],
+    "description": "Resort, marina and dive shop on the King's Highway in Alice Town, North Bimini.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Alice Town",
+        "lat": 25.722,
+        "lng": -79.297,
+        "address": "King's Highway"
+      }
+    ],
+    "phone": "242-347-3391",
+    "services": [],
+    "tags": [
+      "marina",
+      "fishing",
+      "diving"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (travelweekly.com, waterwayguide.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Weech's Dock",
+    "categoryId": "marinas",
+    "subcategories": [],
+    "description": "Small marina at the southern end of North Bimini.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Alice Town",
+        "lat": 25.718,
+        "lng": -79.296
+      }
+    ],
+    "phone": "242-347-3028",
+    "services": [],
+    "tags": [
+      "dockage"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (cruiserswiki.org), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Andros South Bonefish Lodge",
+    "categoryId": "fishing",
+    "subcategories": [
+      "hotels"
+    ],
+    "description": "Bonefishing lodge at Johnson Bay, South Andros.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Johnson Bay",
+        "lat": 24.1,
+        "lng": -77.55,
+        "address": "#1 Rahming Way, Johnson Bay"
+      }
+    ],
+    "phone": "242-369-1408",
+    "email": "info@deneki.com",
+    "services": [],
+    "tags": [
+      "bonefishing",
+      "lodge"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Andros Barrier Reef Lodge",
+    "categoryId": "diving",
+    "subcategories": [
+      "hotels"
+    ],
+    "description": "Informal all-inclusive lodge at Driggs Hill for diving, snorkelling and fishing.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Driggs Hill",
+        "lat": 24.18,
+        "lng": -77.585
+      }
+    ],
+    "phone": "242-369-2713",
+    "services": [],
+    "tags": [
+      "all-inclusive",
+      "diving"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (travelweekly.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Shannas Cove",
+    "categoryId": "hotels",
+    "subcategories": [
+      "restaurants"
+    ],
+    "description": "Small resort with a hilltop restaurant at Orange Creek, north Cat Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "Orange Creek",
+        "lat": 24.65,
+        "lng": -75.7
+      }
+    ],
+    "phone": "242-354-4249",
+    "services": [],
+    "tags": [
+      "boutique"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Third-party listing (oyster.com, bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Greenwood Beach Resort",
+    "categoryId": "hotels",
+    "subcategories": [
+      "diving"
+    ],
+    "description": "Beach resort at Port Howe in southern Cat Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "Port Howe",
+        "lat": 24.13,
+        "lng": -75.32
+      }
+    ],
+    "phone": "242-342-3053",
+    "services": [],
+    "tags": [
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Third-party listing (bahamas.com, booking.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Periwinkles Restaurant & Bar",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Restaurant and bar in Orange Creek, Cat Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "Orange Creek",
+        "lat": 24.651,
+        "lng": -75.702
+      }
+    ],
+    "phone": "242-354-4151",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Third-party listing (scubadiving.com Cat Island guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Yardie's Restaurant, Bar & Conch",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bahamian-food",
+      "bars"
+    ],
+    "description": "Restaurant, bar and conch stand at Bennett's Harbour, Cat Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "Bennett's Harbour",
+        "lat": 24.57,
+        "lng": -75.64
+      }
+    ],
+    "phone": "242-354-6076",
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Third-party listing (scubadiving.com Cat Island guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Travellers' Rest",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bahamian-food",
+      "seafood"
+    ],
+    "description": "Long-running seaside Bahamian restaurant on West Bay Street near Gambier.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Gambier",
+        "lat": 25.068,
+        "lng": -77.475,
+        "address": "West Bay Street"
+      }
+    ],
+    "phone": "242-327-7633",
+    "services": [],
+    "tags": [
+      "waterfront",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamasnet.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
