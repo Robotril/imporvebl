@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Minns Water Sports",
+    "categoryId": "boat-rentals",
+    "subcategories": [],
+    "description": "George Town boat rental company renting small powerboats by the day for exploring Elizabeth Harbour and nearby cays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.512,
+        "lng": -75.776
+      }
+    ],
+    "website": "https://www.mwsboats.com",
+    "phone": "242-336-3483",
+    "email": "info@mwsboats.com",
+    "services": [],
+    "tags": [
+      "self-drive boat",
+      "day rental"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Business's own website (www.mwsboats.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Peace & Plenty Resort",
+    "categoryId": "hotels",
+    "subcategories": [
+      "restaurants",
+      "bars"
+    ],
+    "description": "Waterfront hotel in George Town overlooking Elizabeth Harbour, with an open-air restaurant and bar.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "George Town",
+        "lat": 23.509,
+        "lng": -75.772
+      }
+    ],
+    "website": "https://www.peaceandplenty.com",
+    "phone": "242-336-2551",
+    "services": [],
+    "tags": [
+      "waterfront",
+      "honeymoon",
+      "family-friendly"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Business's own website (www.peaceandplenty.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Abaco Beach Resort & Boat Harbour Marina",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas"
+    ],
+    "description": "Beach resort and full-service marina on Bay Street in Marsh Harbour.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Marsh Harbour",
+        "lat": 26.545,
+        "lng": -77.058,
+        "address": "Bay Street"
+      }
+    ],
+    "website": "https://www.abacobeachresort.com",
+    "phone": "242-367-2158",
+    "email": "reservations@abacobeachresort.com",
+    "services": [
+      "Rooms",
+      "Marina berths"
+    ],
+    "tags": [
+      "beachfront",
+      "marina"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Business's own website (www.abacobeachresort.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Coral Sands Inn & Cottages",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Small inn and cottages on Chapel Street in Dunmore Town, Harbour Island, near the pink sand beach.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Dunmore Town",
+        "lat": 25.503,
+        "lng": -76.632,
+        "address": "Chapel Street"
+      }
+    ],
+    "website": "https://www.coralsands.com",
+    "phone": "242-333-2350",
+    "email": "info@coralsands.com",
+    "services": [],
+    "tags": [
+      "pink sand",
+      "boutique",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Business's own website (www.coralsands.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Bahama Bay Pool Club",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Day-pass pool club in downtown Nassau, a short walk from the cruise port.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0775,
+        "lng": -77.346
+      }
+    ],
+    "website": "https://www.bahamabaypoolclub.com",
+    "services": [],
+    "tags": [
+      "day pass",
+      "cruise passengers",
+      "pool"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.bahamabaypoolclub.com), checked 2026-11-28. Street address and phone not listed on the home page. Location pin approximate."
+  }
+]

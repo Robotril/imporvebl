@@ -1,0 +1,342 @@
+[
+  {
+    "name": "Coldwell Banker Lightbourn Realty",
+    "categoryId": "real-estate",
+    "subcategories": [],
+    "description": "Real estate brokerage selling and renting homes and land in Nassau, Paradise Island, Lyford Cay and the Family Islands.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.074,
+        "lng": -77.33
+      }
+    ],
+    "website": "https://www.coldwellbankerbahamas.com",
+    "phone": "242-393-8630",
+    "services": [
+      "Homes for sale",
+      "Rentals",
+      "Land"
+    ],
+    "tags": [
+      "realtor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.coldwellbankerbahamas.com), checked 2026-11-28. Office street address not listed on the home page. Location pin approximate."
+  },
+  {
+    "name": "Better Homes and Gardens Real Estate MCR Bahamas",
+    "categoryId": "real-estate",
+    "subcategories": [],
+    "description": "Real estate agency at One West Plaza on Windsor Field Road, handling sales and long-term and vacation rentals.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Windsor Field Road",
+        "lat": 25.045,
+        "lng": -77.455,
+        "address": "One West Plaza, Windsor Field Road"
+      }
+    ],
+    "website": "https://www.bettermcrbahamas.com",
+    "phone": "242-677-8255",
+    "email": "info@bettermcrbahamas.com",
+    "services": [
+      "Homes for sale",
+      "Rentals"
+    ],
+    "tags": [
+      "realtor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.bettermcrbahamas.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "AID",
+    "categoryId": "hardware",
+    "subcategories": [
+      "shopping"
+    ],
+    "description": "Home, hardware and appliance store on Wulff Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Wulff Road",
+        "lat": 25.058,
+        "lng": -77.325,
+        "address": "Wulff Road"
+      }
+    ],
+    "website": "https://www.aidltd.com",
+    "phone": "242-393-7481",
+    "email": "sales@aidltd.com",
+    "services": [],
+    "tags": [
+      "appliances",
+      "hardware store"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.aidltd.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Kelly's House & Home",
+    "categoryId": "shopping",
+    "subcategories": [
+      "hardware"
+    ],
+    "description": "Large department store at the Mall at Marathon selling housewares, furniture, appliances and hardware.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Marathon",
+        "lat": 25.052,
+        "lng": -77.322,
+        "address": "The Mall at Marathon, Robinson Road"
+      }
+    ],
+    "website": "https://www.kellysbahamas.com",
+    "phone": "242-393-4002",
+    "email": "mail@kellysbahamas.com",
+    "services": [],
+    "tags": [
+      "department store",
+      "appliances",
+      "furniture"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.kellysbahamas.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Nassau Pet Clinic",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Veterinary clinic on Seventh Street in Coconut Grove with in-house imaging and a mobile house-call service across New Providence.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Coconut Grove",
+        "lat": 25.062,
+        "lng": -77.33,
+        "address": "Seventh Street North, Coconut Grove"
+      }
+    ],
+    "website": "https://nassaupetclinic.pages.dev",
+    "phone": "242-322-4209",
+    "services": [
+      "Vet care",
+      "Imaging",
+      "House calls"
+    ],
+    "tags": [
+      "vet",
+      "pets"
+    ],
+    "mobile": true,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (nassaupetclinic.pages.dev), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "John Bull",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Bahamian luxury retailer for watches, jewellery and accessories, with its flagship at 284 Bay Street and stores at Baha Mar, Atlantis, Harbour Bay, Marathon Mall, Palmdale and Southwest Plaza.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Bay Street",
+        "lat": 25.0775,
+        "lng": -77.3395,
+        "address": "284 Bay Street",
+        "label": "Bay Street flagship"
+      },
+      {
+        "id": "2",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harbour Bay",
+        "lat": 25.071,
+        "lng": -77.316,
+        "address": "Harbour Bay",
+        "label": "Harbour Bay"
+      },
+      {
+        "id": "3",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Marathon",
+        "lat": 25.052,
+        "lng": -77.322,
+        "address": "Marathon Mall",
+        "label": "Marathon Mall"
+      }
+    ],
+    "website": "https://www.johnbull.com",
+    "phone": "242-302-2800",
+    "services": [],
+    "tags": [
+      "luxury",
+      "watches",
+      "jewellery",
+      "duty free"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.johnbull.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Graycliff Hotel & Restaurant",
+    "categoryId": "hotels",
+    "subcategories": [
+      "restaurants"
+    ],
+    "description": "Historic boutique hotel and fine-dining restaurant on West Hill Street, downtown Nassau.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0765,
+        "lng": -77.344,
+        "address": "West Hill Street"
+      }
+    ],
+    "website": "https://www.graycliff.com",
+    "phone": "242-302-9150",
+    "services": [],
+    "tags": [
+      "fine dining",
+      "historic",
+      "romantic",
+      "luxury"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.graycliff.com), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Bahamasair",
+    "categoryId": "transportation",
+    "subcategories": [
+      "airports"
+    ],
+    "description": "The national airline of The Bahamas, flying from Nassau to the Family Islands and nearby destinations.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Nassau",
+        "lat": 25.039,
+        "lng": -77.466,
+        "label": "Nassau"
+      }
+    ],
+    "website": "https://www.bahamasair.com",
+    "phone": "242-702-4140",
+    "services": [
+      "Domestic flights",
+      "Family Island flights"
+    ],
+    "tags": [
+      "airline",
+      "flights"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.bahamasair.com), checked 2026-11-28. Pin placed at Lynden Pindling International Airport. Location pin approximate."
+  },
+  {
+    "name": "Commonwealth Bank",
+    "categoryId": "banks",
+    "subcategories": [],
+    "description": "Bahamian bank with Nassau branches on East Bay Street, at William B. Sands Jr. Plaza and on Wulff Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Bay Street",
+        "lat": 25.074,
+        "lng": -77.33,
+        "address": "East Bay Street",
+        "label": "East Bay Street"
+      },
+      {
+        "id": "2",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Wulff Road",
+        "lat": 25.058,
+        "lng": -77.325,
+        "address": "Wulff Road",
+        "label": "Wulff Road"
+      }
+    ],
+    "website": "https://www.combankltd.com",
+    "phone": "242-300-5700",
+    "email": "cbcontact@combankltd.com",
+    "services": [
+      "Banking",
+      "Loans"
+    ],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.combankltd.com), checked 2026-11-28. Branch hours on the site: Mon-Fri 9:00-3:30. Location pin approximate."
+  },
+  {
+    "name": "Nassau Cruise Port",
+    "categoryId": "entertainment",
+    "subcategories": [
+      "community"
+    ],
+    "description": "Downtown cruise terminal with shops, food, an amphitheatre and regular cultural events, a short walk from the Straw Market.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0795,
+        "lng": -77.343,
+        "address": "Prince George Wharf area, downtown"
+      }
+    ],
+    "website": "https://www.nassaucruiseport.com",
+    "services": [],
+    "tags": [
+      "cruise passengers",
+      "events",
+      "downtown",
+      "walkable"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.nassaucruiseport.com), checked 2026-11-28. Location pin approximate."
+  }
+]
