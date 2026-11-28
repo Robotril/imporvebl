@@ -219,6 +219,11 @@ function scoreDoc(index: Index, d: Doc, u: Understanding, terms: { t: string; w:
   }
 
   let score = catMatch * 12 + text;
+  // The whole query is one of the listing's tags ("work permit", "golf cart"):
+  // a precise statement of what the business does, so it outranks loose
+  // category matches (where "permit" alone would mean the fish).
+  const qPhrase = u.allTerms.join(" ");
+  if (u.allTerms.length > 1 && (l.tags ?? []).some((t) => tokens(t).map(stem).join(" ") === qPhrase)) score += 25;
   if (catMatch) why.push(categoryById.get(l.categoryId)?.name ?? "");
   if (nameMatch) {
     score += 14;
