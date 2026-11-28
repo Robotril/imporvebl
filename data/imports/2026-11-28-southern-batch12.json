@@ -1,0 +1,554 @@
+[
+  {
+    "name": "Bimini Undersea",
+    "categoryId": "diving",
+    "subcategories": [],
+    "description": "Dive and snorkel operator on North Bimini.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Alice Town",
+        "lat": 25.726,
+        "lng": -79.297
+      }
+    ],
+    "phone": "242-347-2941",
+    "services": [],
+    "tags": [
+      "scuba",
+      "snorkeling",
+      "dolphins"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (scubadiving.com Bimini guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Neal Watson's Bimini Scuba Center",
+    "categoryId": "diving",
+    "subcategories": [],
+    "description": "Dive centre that runs the dive shop at the Bimini Big Game Club.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Alice Town",
+        "lat": 25.722,
+        "lng": -79.2975
+      }
+    ],
+    "phone": "242-347-3500",
+    "services": [],
+    "tags": [
+      "scuba",
+      "sharks"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (scubadiving.com Bimini guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Sea Crest Hotel & Marina",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas"
+    ],
+    "description": "Small hotel and marina in Alice Town, North Bimini.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Alice Town",
+        "lat": 25.724,
+        "lng": -79.298
+      }
+    ],
+    "phone": "242-347-3071",
+    "services": [],
+    "tags": [
+      "marina"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Resorts World Bimini",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas",
+      "entertainment"
+    ],
+    "description": "Large resort about a mile north of Alice Town with a Hilton hotel, restaurants, a casino, a beach and Bimini Bay Marina.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Bimini Bay",
+        "lat": 25.75,
+        "lng": -79.285
+      }
+    ],
+    "services": [],
+    "tags": [
+      "casino",
+      "marina",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (waterwayguide.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bimini Seafood Company & Conch Bar",
+    "categoryId": "bahamian-food",
+    "subcategories": [
+      "seafood",
+      "bars"
+    ],
+    "description": "Seafood restaurant and conch bar at the Bimini Big Game Club.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Alice Town",
+        "lat": 25.7222,
+        "lng": -79.297
+      }
+    ],
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Joe's Conch Shack",
+    "categoryId": "bahamian-food",
+    "subcategories": [],
+    "description": "Roadside conch stand in Bailey Town, North Bimini.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Bailey Town",
+        "lat": 25.738,
+        "lng": -79.29
+      }
+    ],
+    "services": [],
+    "tags": [
+      "conch",
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (hotelplanner.com area guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Mackey's Sand Bar",
+    "categoryId": "bars",
+    "subcategories": [],
+    "description": "Beach bar in Bailey Town, North Bimini.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Bailey Town",
+        "lat": 25.739,
+        "lng": -79.291
+      }
+    ],
+    "services": [],
+    "tags": [
+      "beach bar"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (hotelplanner.com area guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Creekside Bonefish Lodge",
+    "categoryId": "fishing",
+    "subcategories": [
+      "hotels"
+    ],
+    "description": "Bonefishing lodge on Acklins Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "acklins-crooked-island",
+        "settlement": "Acklins",
+        "lat": 22.6,
+        "lng": -73.97
+      }
+    ],
+    "phone": "242-357-4179",
+    "services": [],
+    "tags": [
+      "bonefishing",
+      "lodge"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "acklins-crooked-island"
+    ],
+    "source": "Third-party listing (meetings-conventions.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Chester's Bonefish Lodge",
+    "categoryId": "fishing",
+    "subcategories": [
+      "hotels"
+    ],
+    "description": "Bonefishing lodge at Chester's Bay, Acklins.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "acklins-crooked-island",
+        "settlement": "Chester's",
+        "lat": 22.75,
+        "lng": -74.05
+      }
+    ],
+    "services": [],
+    "tags": [
+      "bonefishing",
+      "lodge"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "acklins-crooked-island"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Crooked Island Lodge & Marina",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas",
+      "fishing"
+    ],
+    "description": "Fishing lodge and marina on Crooked Island.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "acklins-crooked-island",
+        "settlement": "Landrail Point",
+        "lat": 22.82,
+        "lng": -74.35
+      }
+    ],
+    "services": [],
+    "tags": [
+      "fishing",
+      "marina"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "acklins-crooked-island"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Enrica's Inn Guest House",
+    "categoryId": "guest-houses",
+    "subcategories": [],
+    "description": "Guest house in Matthew Town, Great Inagua.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "inagua",
+        "settlement": "Matthew Town",
+        "lat": 20.951,
+        "lng": -73.672
+      }
+    ],
+    "phone": "242-339-2127",
+    "services": [],
+    "tags": [
+      "flamingos"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "inagua"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Great Inagua Outback Lodge",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Lodge on Great Inagua, near the flamingo country of Inagua National Park.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "inagua",
+        "settlement": "Matthew Town",
+        "lat": 21.0,
+        "lng": -73.62
+      }
+    ],
+    "services": [],
+    "tags": [
+      "flamingos",
+      "nature"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "inagua"
+    ],
+    "source": "Third-party listing (Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Chub Cay Resort & Marina",
+    "categoryId": "hotels",
+    "subcategories": [
+      "marinas",
+      "fishing"
+    ],
+    "description": "Resort and marina at Chub Cay in the southern Berry Islands, a sport-fishing base.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "berry-islands",
+        "settlement": "Chub Cay",
+        "lat": 25.414,
+        "lng": -77.88
+      }
+    ],
+    "phone": "242-325-1490",
+    "services": [],
+    "tags": [
+      "marina",
+      "sport fishing"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "berry-islands"
+    ],
+    "source": "Third-party listing (waterwayguide.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Great Harbour Cay Marina",
+    "categoryId": "marinas",
+    "subcategories": [],
+    "description": "Marina at Great Harbour Cay in the northern Berry Islands.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "berry-islands",
+        "settlement": "Great Harbour Cay",
+        "lat": 25.75,
+        "lng": -77.86
+      }
+    ],
+    "phone": "242-367-8005",
+    "services": [],
+    "tags": [
+      "dockage"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "berry-islands"
+    ],
+    "source": "Third-party listing (waterwayguide.com, noonsite.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Harbour Inn Guest House",
+    "categoryId": "guest-houses",
+    "subcategories": [],
+    "description": "Guest house next to the Great Harbour Cay Marina.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "berry-islands",
+        "settlement": "Great Harbour Cay",
+        "lat": 25.751,
+        "lng": -77.861
+      }
+    ],
+    "phone": "242-367-8370",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "berry-islands"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Riding Rock Inn Resort & Marina",
+    "categoryId": "hotels",
+    "subcategories": [
+      "diving",
+      "marinas",
+      "restaurants"
+    ],
+    "description": "Dive-focused resort on Queen's Highway near Cockburn Town, with a dive shop, bar, restaurant and marina.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "san-salvador",
+        "settlement": "Cockburn Town",
+        "lat": 24.062,
+        "lng": -74.53,
+        "address": "Queen's Highway"
+      }
+    ],
+    "phone": "242-331-2631",
+    "services": [],
+    "tags": [
+      "diving",
+      "wall diving"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "san-salvador"
+    ],
+    "source": "Third-party listing (bahamas.com, Fodor's), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Sands Residence Hotel",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "Small hotel in Cockburn Town, San Salvador.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "san-salvador",
+        "settlement": "Cockburn Town",
+        "lat": 24.05,
+        "lng": -74.53
+      }
+    ],
+    "phone": "242-331-2254",
+    "email": "info@sandshotel.com",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "san-salvador"
+    ],
+    "source": "Third-party listing (scubadiving.com San Salvador guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Club Med Columbus Isle",
+    "categoryId": "hotels",
+    "subcategories": [
+      "diving"
+    ],
+    "description": "All-inclusive Club Med resort at Bonefish Bay, San Salvador.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "san-salvador",
+        "settlement": "Bonefish Bay",
+        "lat": 24.075,
+        "lng": -74.525
+      }
+    ],
+    "phone": "242-331-2000",
+    "services": [],
+    "tags": [
+      "all-inclusive",
+      "beachfront",
+      "diving"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "san-salvador"
+    ],
+    "source": "Third-party listing (meetings-conventions.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Three Ships Restaurant & Bar",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars",
+      "bahamian-food"
+    ],
+    "description": "Restaurant and bar in Cockburn Town, San Salvador.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "san-salvador",
+        "settlement": "Cockburn Town",
+        "lat": 24.049,
+        "lng": -74.531
+      }
+    ],
+    "phone": "242-331-2237",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "san-salvador"
+    ],
+    "source": "Third-party listing (scubadiving.com San Salvador guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "La Pinta Restaurant",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Restaurant on San Salvador.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "san-salvador",
+        "settlement": "Cockburn Town",
+        "lat": 24.051,
+        "lng": -74.53
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "san-salvador"
+    ],
+    "source": "Third-party listing (scubadiving.com San Salvador guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Da Hide Out Bar & Restaurant",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "bars"
+    ],
+    "description": "Bar and restaurant on San Salvador.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "san-salvador",
+        "settlement": "Cockburn Town",
+        "lat": 24.048,
+        "lng": -74.529
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "san-salvador"
+    ],
+    "source": "Third-party listing (scubadiving.com San Salvador guide), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
