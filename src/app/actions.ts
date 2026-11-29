@@ -411,7 +411,10 @@ export async function importListings(_: ImportState, fd: FormData): Promise<Impo
     // Update mode: [{ "match": { "name": "...", "islandId": "..." }, "patch": { photo, photoCredit, longDescription } }]
     // Applies admin overrides to listings that are already published.
     if ((items as Record<string, unknown>[]).every((x) => x && typeof x === "object" && "match" in x && "patch" in x)) {
-      const ALLOWED = new Set(["photo", "photoCredit", "longDescription", "subcategories"]);
+      const ALLOWED = new Set(["photo", "photoCredit", "longDescription", "subcategories", "name", "description", "phone", "email", "website", "source", "tags", "services"]);
+      // Structured fields, checked for shape before they're accepted.
+      const okLocations = (v: unknown) => Array.isArray(v) && v.length > 0 && v.every((x) => x && typeof x === "object" && typeof (x as Record<string, unknown>).islandId === "string" && typeof (x as Record<string, unknown>).lat === "number" && typeof (x as Record<string, unknown>).lng === "number");
+      const okHours = (v: unknown) => v === null || (!!v && typeof v === "object" && Object.values(v as object).every((d) => d === null || (d && typeof d.open === "string" && typeof d.close === "string")));
       const byKey = new Map(allListings().map((l) => [`${slugify(l.name)}|${l.locations[0]?.islandId}`, l]));
       const overrides = read<{ id: string; patch: Partial<Listing> }>("overrides");
       let updated = 0;
@@ -424,6 +427,8 @@ export async function importListings(_: ImportState, fd: FormData): Promise<Impo
         }
         const patch: Partial<Listing> = {};
         for (const [k, v] of Object.entries(raw.patch ?? {})) if (ALLOWED.has(k) && (typeof v === "string" || v === null || (Array.isArray(v) && v.every((x) => typeof x === "string")))) (patch as Record<string, unknown>)[k] = v ?? undefined;
+        if (okLocations(raw.patch?.locations)) patch.locations = raw.patch.locations as Listing["locations"];
+        if ("hours" in (raw.patch ?? {}) && okHours(raw.patch.hours)) patch.hours = (raw.patch.hours ?? undefined) as Listing["hours"];
         const existing = overrides.find((o) => o.id === l.id);
         if (existing) {
           existing.patch = { ...existing.patch, ...patch };

@@ -1,0 +1,1793 @@
+[
+ {
+  "name": "Bahamian Bistro",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Restaurant billed as The Food Archipelago, with eight-plus restaurants in one place for brunch, lunch, apps, drinks and dinner; dine-in, pickup or delivery.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Downtown Nassau",
+    "lat": 25.0772,
+    "lng": -77.3428,
+    "address": "5 Christie Street, Nassau"
+   }
+  ],
+  "phone": "+1 242-822-0328",
+  "email": "info@bahamianbistro.com",
+  "website": "https://bahamianbistro.wpcomstaging.com",
+  "services": [
+   "Dine-in",
+   "Pickup",
+   "Delivery"
+  ],
+  "tags": [
+   "outdoor seating",
+   "delivery",
+   "pickup"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "The Bay Restaurant Bar & Lounge 242",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Outdoor restaurant, bar and lounge at Arawak Cay, at the back by the container port; takes reservations.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Arawak Cay",
+    "lat": 25.0798,
+    "lng": -77.3612,
+    "address": "Arawak Cay (back, by the container port), Nassau"
+   }
+  ],
+  "phone": "+1 242-427-4581",
+  "email": "thebayrestaurant242@gmail.com",
+  "website": "https://linktr.ee/thebayrestaurant242",
+  "hours": {
+   "2": {
+    "open": "11:00",
+    "close": "02:00"
+   },
+   "3": {
+    "open": "11:00",
+    "close": "02:00"
+   },
+   "4": {
+    "open": "11:00",
+    "close": "02:00"
+   },
+   "5": {
+    "open": "11:00",
+    "close": "02:00"
+   },
+   "6": {
+    "open": "11:00",
+    "close": "02:00"
+   },
+   "0": {
+    "open": "11:00",
+    "close": "02:00"
+   }
+  },
+  "services": [
+   "Dine-in",
+   "Reservations",
+   "Online booking"
+  ],
+  "tags": [
+   "outdoor",
+   "late night",
+   "reservations"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "The Bearded Clam Sports Bar",
+  "categoryId": "bars",
+  "subcategories": [],
+  "description": "Sports bar and restaurant at the International Bazaar on Bay Street serving local food and drinks; sister to the Wet Lizard in Belize.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Bay Street",
+    "lat": 25.0777,
+    "lng": -77.3437,
+    "address": "International Bazaar, Bay Street, Nassau"
+   }
+  ],
+  "email": "thebeardedclamnassau@gmail.com",
+  "website": "https://thebeardedclamnassau.com",
+  "services": [
+   "Dine-in",
+   "Pickup"
+  ],
+  "tags": [
+   "sports bar",
+   "outdoor seating"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Lukka Kairi",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Waterfront restaurant and bar over Nassau Harbour on the old 007 pier; known for shrimp ceviche, fire shrimp tacos and cocktails.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Downtown Nassau",
+    "lat": 25.079,
+    "lng": -77.341
+   }
+  ],
+  "services": [],
+  "tags": [
+   "waterfront",
+   "cocktails",
+   "seafood"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by Things To Do In The Bahamas (Instagram) (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Goldie's Conch House",
+  "categoryId": "fish-fry",
+  "subcategories": [],
+  "description": "Arawak Cay Fish Fry spot for conch salad made fresh to order, cracked conch and blackened red snapper.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Arawak Cay",
+    "lat": 25.0795,
+    "lng": -77.36
+   }
+  ],
+  "services": [],
+  "tags": [
+   "conch salad",
+   "cracked conch"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by Things To Do In The Bahamas (Instagram) (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Bahama Bar B King",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "bbq"
+  ],
+  "description": "Barbecue restaurant serving Bahamian dishes and BBQ such as jerk chicken, jerk pork, ribs and lobster; also does catering and runs a food truck. Delivery and curbside pickup.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Anson Road",
+    "lat": 25.06,
+    "lng": -77.345,
+    "address": "Anson Road, Nassau"
+   }
+  ],
+  "phone": "+1 242-359-0507",
+  "email": "thebahamabarbking@gmail.com",
+  "website": "https://instagram.com/bahamabarbking",
+  "services": [
+   "Delivery",
+   "Curbside pickup",
+   "Catering"
+  ],
+  "tags": [
+   "bbq",
+   "jerk",
+   "catering",
+   "food truck",
+   "delivery"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Twisted Lime Restaurant & Sports Bar",
+  "categoryId": "bars",
+  "subcategories": [],
+  "description": "Restaurant and sports bar at Sandyport with a covered terrace; dine-in, pickup and outdoor seating.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Sandyport",
+    "lat": 25.0717,
+    "lng": -77.4372,
+    "address": "Sandyport, West Bay Street, Nassau"
+   }
+  ],
+  "email": "twistedlimebar@gmail.com",
+  "website": "https://twistedlimebar.com",
+  "services": [
+   "Dine-in",
+   "Pickup"
+  ],
+  "tags": [
+   "sports bar",
+   "outdoor seating"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Flamingos Restaurant & Lounge",
+  "categoryId": "bars",
+  "subcategories": [],
+  "description": "Restaurant and lounge with drinks, food, hookah and a live DJ.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Downtown Nassau",
+    "lat": 25.0773,
+    "lng": -77.3427,
+    "address": "#7 Christie Street, Nassau"
+   }
+  ],
+  "email": "flamingosbarlounge@gmail.com",
+  "services": [],
+  "tags": [
+   "hookah",
+   "dj",
+   "lounge",
+   "nightlife"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Gourmet Seafood House",
+  "categoryId": "seafood",
+  "subcategories": [],
+  "description": "Seafood restaurant on Bay Street at Navy Lyon Road, on the eastern side of the British Colonial hotel; dine-in, takeout and reservations.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Bay Street",
+    "lat": 25.0782,
+    "lng": -77.345,
+    "address": "Bay Street at Navy Lyon Road (east side of the British Colonial), Nassau"
+   }
+  ],
+  "phone": "+1 242-826-5049",
+  "email": "gourmetseafoodhouse@gmail.com",
+  "services": [
+   "Dine-in",
+   "Takeout",
+   "Reservations"
+  ],
+  "tags": [
+   "outdoor seating",
+   "reservations"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Big Yard Restaurant",
+  "categoryId": "bahamian-food",
+  "subcategories": [],
+  "description": "Bahamian restaurant at Arawak Cay with a live conch salad station and an upstairs lounge for watching the game and playing pool.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Arawak Cay",
+    "lat": 25.0796,
+    "lng": -77.3605,
+    "address": "Arawak Cay, Nassau"
+   }
+  ],
+  "phone": "+1 242-606-0469",
+  "email": "bigyardbahamas@gmail.com",
+  "services": [],
+  "tags": [
+   "conch salad",
+   "sports",
+   "pool table"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Green Parrot Bar & Grill",
+  "categoryId": "bars",
+  "subcategories": [],
+  "description": "Bar and grill on East Bay Street for burgers, fresh fish and cold beer; dine-in, takeout and outdoor seating.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "East Bay Street",
+    "lat": 25.0758,
+    "lng": -77.3285,
+    "address": "East Bay Street, Nassau"
+   }
+  ],
+  "phone": "+1 242-804-7336",
+  "email": "info@greenparrotbar.com",
+  "website": "https://greenparrotbar.com",
+  "services": [
+   "Dine-in",
+   "Takeout",
+   "Pickup"
+  ],
+  "tags": [
+   "burgers",
+   "waterfront",
+   "outdoor seating"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Heavenly Creations By Chef Mark",
+  "categoryId": "cafes",
+  "subcategories": [
+   "bakery"
+  ],
+  "description": "Bakery run by Chef Mark, known for cakes and desserts; aims for consistency, quality and presentation.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-525-1278",
+  "email": "heavenlycreations242@gmail.com",
+  "services": [],
+  "tags": [
+   "bakery",
+   "cakes",
+   "desserts"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Blue Marlin Restaurant",
+  "categoryId": "seafood",
+  "subcategories": [],
+  "description": "Restaurant steps from the Nassau cruise port with conch fritters, grilled lobster and fresh oysters from a cold bar.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Downtown Nassau",
+    "lat": 25.0785,
+    "lng": -77.3415
+   }
+  ],
+  "services": [],
+  "tags": [
+   "oysters",
+   "lobster",
+   "cruise port"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by Things To Do In The Bahamas (Instagram) (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "High Life Seafood Restaurant & Bar",
+  "categoryId": "seafood",
+  "subcategories": [],
+  "description": "All-Bahamian seafood restaurant at the Arawak Cay Fish Fry serving mahi mahi, yellowfin tuna, grouper and more.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Arawak Cay",
+    "lat": 25.0794,
+    "lng": -77.3598,
+    "address": "Arawak Cay Fish Fry, Nassau"
+   }
+  ],
+  "phone": "+1 242-431-9284",
+  "email": "Highlifeseafood@yahoo.com",
+  "services": [
+   "Dine-in"
+  ],
+  "tags": [
+   "outdoor seating"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "OIA",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Restaurant inside Goldwynn Resort on West Bay Street, led by Chef Bak Shripov, combining local and international influences with ocean views.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "West Bay Street",
+    "lat": 25.079,
+    "lng": -77.373
+   }
+  ],
+  "services": [],
+  "tags": [
+   "fine dining",
+   "ocean view"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by a chef's public Instagram (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Parasol",
+  "categoryId": "cafes",
+  "subcategories": [
+   "bakery"
+  ],
+  "description": "Modern French bakery in Old Fort Town Centre led by Chef Antonie Baillargeon; croissants with Bahamian guava jam.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Old Fort Bay",
+    "lat": 25.031,
+    "lng": -77.52,
+    "address": "Old Fort Town Centre, Nassau"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "bakery",
+   "croissants",
+   "french"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by a chef's public Instagram (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "The Fire Pit Restaurant & Bar",
+  "categoryId": "bars",
+  "subcategories": [],
+  "description": "Dining, entertainment and a smoker's lounge at Nassau Nook on Delancy Street.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Delancy Street",
+    "lat": 25.0752,
+    "lng": -77.3475,
+    "address": "Nassau Nook, Delancy Street, Nassau"
+   }
+  ],
+  "website": "https://linktr.ee/thefirepitbah",
+  "services": [],
+  "tags": [
+   "lounge",
+   "entertainment"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Instagram page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Joey's Restaurant & Lounge",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Restaurant and lounge on Western Arawak Cay with a VIP lounge and drinks.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Arawak Cay",
+    "lat": 25.0799,
+    "lng": -77.3625,
+    "address": "#14 Western Arawak Cay, Nassau"
+   }
+  ],
+  "phone": "+1 242-677-5201",
+  "email": "Joeysbah@gmail.com",
+  "website": "https://www.joeybahamas.com",
+  "hours": {
+   "1": {
+    "open": "11:30",
+    "close": "22:30"
+   },
+   "2": {
+    "open": "11:30",
+    "close": "22:30"
+   },
+   "3": {
+    "open": "11:30",
+    "close": "22:30"
+   },
+   "4": {
+    "open": "11:30",
+    "close": "22:30"
+   },
+   "5": {
+    "open": "11:30",
+    "close": "00:00"
+   },
+   "6": {
+    "open": "11:30",
+    "close": "00:00"
+   },
+   "0": {
+    "open": "11:30",
+    "close": "00:00"
+   }
+  },
+  "services": [],
+  "tags": [
+   "lounge",
+   "vip"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Instagram page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Evelyn's",
+  "categoryId": "bahamian-food",
+  "subcategories": [],
+  "description": "Roadside breakfast and lunch spot on the eastern side of Potter's Cay Dock serving Bahamian and Haitian dishes such as steam ham, griot and fried fish.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Potter's Cay",
+    "lat": 25.0742,
+    "lng": -77.3285
+   }
+  ],
+  "services": [],
+  "tags": [
+   "breakfast",
+   "haitian",
+   "potter's cay"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by a chef's public Instagram (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Da Out Island Delight",
+  "categoryId": "bahamian-food",
+  "subcategories": [],
+  "description": "Neighbourhood restaurant on East Shirley Street with a chef from Andros cooking traditional Bahamian dishes such as stew fish.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Shirley Street",
+    "lat": 25.07,
+    "lng": -77.315,
+    "address": "East Shirley Street, Nassau"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "stew fish",
+   "native dishes"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by a public Instagram post (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Yellow Conch Stall",
+  "categoryId": "fish-fry",
+  "subcategories": [],
+  "description": "Conch salad stall at the Montagu fish dock on East Bay Street; seasonal mango, extra lime, goat pepper and scorched conch.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Montagu",
+    "lat": 25.0733,
+    "lng": -77.307,
+    "address": "Montagu fish dock, East Bay Street, Nassau"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "conch salad",
+   "scorched conch"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by a public Instagram post (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Bahama Hand Prints",
+  "categoryId": "shopping",
+  "subcategories": [],
+  "description": "Shop at Harbour Bay Shopping Plaza selling Bahamian-designed printed fabrics, resort wear and accessories.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Harbour Bay",
+    "lat": 25.073,
+    "lng": -77.3155,
+    "address": "Harbour Bay Shopping Plaza, Nassau"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "bahamian made",
+   "fabrics",
+   "resort wear",
+   "souvenirs"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by a public Instagram post (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Bon Vivants",
+  "categoryId": "bars",
+  "subcategories": [],
+  "description": "Cocktail bar in the Sandyport area, recognised on North America's 50 Best Bars list.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Sandyport",
+    "lat": 25.0714,
+    "lng": -77.438,
+    "address": "Seaskye Lane, Sandyport, Nassau"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "cocktails"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by a public Instagram post (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Sky Juice King",
+  "categoryId": "fish-fry",
+  "subcategories": [],
+  "description": "Sky juice stand at Arawak Cay (gin, coconut water and condensed milk).",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Arawak Cay",
+    "lat": 25.0796,
+    "lng": -77.3602
+   }
+  ],
+  "services": [],
+  "tags": [
+   "sky juice",
+   "drinks"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by Things To Do In The Bahamas (Instagram) (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Bamboo Shack at da Port",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Bamboo Shack outlet at the Nassau Cruise Port; known for chicken in da bag.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Downtown Nassau",
+    "lat": 25.0788,
+    "lng": -77.3418,
+    "address": "Nassau Cruise Port"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "chicken",
+   "cruise port",
+   "fast food"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by Things To Do In The Bahamas (Instagram) (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Nesbitt's",
+  "categoryId": "bahamian-food",
+  "subcategories": [],
+  "description": "Restaurant on West Bay Street known for boiled fish.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "West Bay Street",
+    "lat": 25.077,
+    "lng": -77.37,
+    "address": "West Bay Street, Nassau"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "boiled fish",
+   "breakfast"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party social media post by Things To Do In The Bahamas (Instagram) (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Claudio's Bahamas",
+  "categoryId": "seafood",
+  "subcategories": [],
+  "description": "Seafood restaurant at The Coral, Atlantis, with ocean views and sports on TV; open for breakfast, lunch, dinner and late night. Reservations through SevenRooms.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Paradise Island",
+    "lat": 25.0868,
+    "lng": -77.323,
+    "address": "The Coral, Atlantis, Paradise Island"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "atlantis",
+   "ocean view",
+   "late night",
+   "sports"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Instagram page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "HG Christie Ltd.",
+  "categoryId": "real-estate",
+  "subcategories": [],
+  "description": "Real estate brokerage founded in 1922 and affiliated with Christie's International Real Estate.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Bay Street",
+    "lat": 25.0775,
+    "lng": -77.342,
+    "address": "Bay Street, Nassau"
+   }
+  ],
+  "phone": "+1 242-322-1041",
+  "email": "sales@hgchristie.com",
+  "website": "https://hgchristie.com",
+  "services": [],
+  "tags": [
+   "christie's",
+   "luxury homes"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Keys Bahamas Realty",
+  "categoryId": "real-estate",
+  "subcategories": [],
+  "description": "Independent, locally owned full-service brokerage in Freeport: sales, rentals, appraisals and property management.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "grand-bahama",
+    "settlement": "Freeport",
+    "lat": 26.5285,
+    "lng": -78.6967,
+    "address": "Suite 11, The Lucayan Shopping Center, Freeport"
+   }
+  ],
+  "phone": "+1 242-373-5397",
+  "email": "sales@keysbahamas.com",
+  "website": "https://keysbahamas.com",
+  "services": [
+   "Sales",
+   "Rentals",
+   "Appraisals",
+   "Property management"
+  ],
+  "tags": [],
+  "mobile": false,
+  "servesIslands": [
+   "grand-bahama"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Graham Real Estate",
+  "categoryId": "real-estate",
+  "subcategories": [],
+  "description": "Helps buyers and sellers of real estate in The Bahamas; part of the Savills international network.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Shirley Street",
+    "lat": 25.0745,
+    "lng": -77.338,
+    "address": "107 Shirley Street, Nassau"
+   }
+  ],
+  "phone": "+1 242-356-5030",
+  "email": "info@grahamrealestate.com",
+  "website": "https://grahamrealestate.com",
+  "services": [],
+  "tags": [
+   "savills"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "The Good Life Bahamas",
+  "categoryId": "real-estate",
+  "subcategories": [],
+  "description": "Real estate, vacation rentals and property management.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Montrose Avenue",
+    "lat": 25.07,
+    "lng": -77.332,
+    "address": "17 Montrose Avenue, Nassau"
+   }
+  ],
+  "phone": "+1 305-701-4133",
+  "email": "info@thegoodlifebahamas.com",
+  "website": "https://thegoodlifebahamas.com",
+  "services": [
+   "Real estate",
+   "Vacation rentals",
+   "Property management"
+  ],
+  "tags": [],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "BELC Bahamas (BE Luxury Real Estate Group)",
+  "categoryId": "real-estate",
+  "subcategories": [],
+  "description": "Real estate agency offering a bespoke approach to client representation; associates of HG Christie, Christie's International Real Estate.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-357-5505",
+  "email": "sales@beluxurycollection.com",
+  "website": "https://beluxurycollection.com/real-estate/bahamas",
+  "services": [],
+  "tags": [
+   "luxury homes"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Engel & Völkers Bahamas",
+  "categoryId": "real-estate",
+  "subcategories": [],
+  "description": "Real estate agency for luxury and waterfront properties throughout The Bahamas.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-328-7777",
+  "email": "bahamas@engelvoelkers.com",
+  "website": "https://bahamas.evrealestate.com",
+  "services": [],
+  "tags": [
+   "luxury homes",
+   "waterfront"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Bahamas Islands and Cays Realty",
+  "categoryId": "real-estate",
+  "subcategories": [],
+  "description": "Real estate agency run by the Kemp Team: luxury homes, commercial and residential buildings and vacant land.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "West Bay Street",
+    "lat": 25.077,
+    "lng": -77.38,
+    "address": "West Bay Street, Nassau"
+   }
+  ],
+  "phone": "+1 242-556-0006",
+  "email": "info@bahamasislandsandcaysrealty.com",
+  "website": "https://bahamasislandsandcaysrealty.com",
+  "services": [],
+  "tags": [
+   "land",
+   "commercial",
+   "luxury homes"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Gilbert's Plumbing",
+  "categoryId": "plumbers",
+  "subcategories": [],
+  "description": "Plumbing service that installs, maintains and repairs pipes and fixtures, including waste cleaning.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-820-9402",
+  "email": "Gilbertsplumbing242@gmail.com",
+  "services": [
+   "Installations",
+   "Repairs",
+   "Maintenance",
+   "Waste cleaning"
+  ],
+  "tags": [],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Russell's Plumbing",
+  "categoryId": "plumbers",
+  "subcategories": [],
+  "description": "Residential and commercial plumber: toilet, faucet, shower and bathtub repairs, pipes, water heaters, drain cleaning and leak detection.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-829-6866",
+  "services": [
+   "Toilet repair",
+   "Water heaters",
+   "Drain cleaning",
+   "Leak detection",
+   "Pipe repair"
+  ],
+  "tags": [],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own flyer (photo supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Jones Plumbing",
+  "categoryId": "plumbers",
+  "subcategories": [],
+  "description": "Plumber offering pipe and leak repairs, toilet, sink and faucet installs, water heaters, drains, emergency repairs and bathroom and kitchen renovations; free consultation. The flyer says it is in Nassau for a limited time.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-452-1782",
+  "services": [
+   "Leak repair",
+   "Water heaters",
+   "Emergency repairs",
+   "Renovations"
+  ],
+  "tags": [],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own flyer (photo supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "The Plumbing Solution",
+  "categoryId": "plumbers",
+  "subcategories": [],
+  "description": "Plumbing service for leaks, fixtures and bathroom vanity work.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-447-2603",
+  "services": [],
+  "tags": [],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Touchè De Luxe Beauty Salon",
+  "categoryId": "professional",
+  "subcategories": [
+   "salon"
+  ],
+  "description": "Salon for premium cuts, locs, braids and grooming; cards accepted; contact on WhatsApp.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Baillou Hill Road",
+    "lat": 25.06,
+    "lng": -77.35,
+    "address": "Baillou Hill Road North, at Wulff Road (6th building north), Nassau"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "salon",
+   "barber",
+   "braids",
+   "locs"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Gino Blends Barber Studio",
+  "categoryId": "professional",
+  "subcategories": [
+   "barber"
+  ],
+  "description": "Barber studio ('Quality over Quantity') at Gateway Plaza on Bernard Road; book online.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Bernard Road",
+    "lat": 25.05,
+    "lng": -77.305,
+    "address": "#150 Bernard Road, Gateway Plaza (after Kingsway, two houses down on the left), Nassau"
+   }
+  ],
+  "phone": "+1 242-429-1615",
+  "website": "https://ginoblends.setmore.com",
+  "services": [],
+  "tags": [
+   "barber",
+   "haircut"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "BarberQ Bahamas",
+  "categoryId": "professional",
+  "subcategories": [
+   "barber"
+  ],
+  "description": "Barber ShaQuino ('BarberQ'); appointments or walk-ins, and can travel to you.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-465-6029",
+  "website": "https://sskkbarber-booking.setmore.com/shaquino",
+  "services": [],
+  "tags": [
+   "barber",
+   "mobile barber"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Von Da Barber",
+  "categoryId": "professional",
+  "subcategories": [
+   "barber"
+  ],
+  "description": "Bahamian barber on Carmichael Road; book online.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Carmichael Road",
+    "lat": 25.03,
+    "lng": -77.4,
+    "address": "Carmichael Road, Nassau"
+   }
+  ],
+  "phone": "+1 242-448-1338",
+  "website": "https://vonbarber.setmore.com",
+  "hours": {
+   "1": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "2": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "3": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "4": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "5": {
+    "open": "08:00",
+    "close": "18:00"
+   },
+   "6": {
+    "open": "08:00",
+    "close": "18:00"
+   }
+  },
+  "services": [],
+  "tags": [
+   "barber",
+   "haircut"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "HaloHair Studio",
+  "categoryId": "professional",
+  "subcategories": [
+   "salon"
+  ],
+  "description": "Sells 100% virgin human hair and women's clothing, with a beauty booth/suite; recently moved to #98 Bernard Road.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Bernard Road",
+    "lat": 25.05,
+    "lng": -77.306,
+    "address": "#98 Bernard Road, Nassau"
+   }
+  ],
+  "phone": "+1 242-807-3022",
+  "email": "emcbahamas@gmail.com",
+  "services": [],
+  "tags": [
+   "hair extensions",
+   "wigs",
+   "clothing"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "The Beauty Studio & Wax Bar",
+  "categoryId": "professional",
+  "subcategories": [
+   "spa"
+  ],
+  "description": "Day spa specialising in waxing, including Brazilians; book online.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Cable Beach",
+    "lat": 25.076,
+    "lng": -77.405,
+    "address": "Flamingo Walk Plaza, Cable Beach, ground floor, Nassau"
+   }
+  ],
+  "phone": "+1 242-432-9138",
+  "email": "waxedbykarah@gmail.com",
+  "website": "https://waxedbykarah.as.me",
+  "services": [],
+  "tags": [
+   "waxing",
+   "spa",
+   "brazilian wax"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "2Hands1Head",
+  "categoryId": "professional",
+  "subcategories": [
+   "salon"
+  ],
+  "description": "Luxury hair takedown service, billed as the first in The Bahamas.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.062,
+    "lng": -77.346,
+    "address": "SJ Evans complex, aqua trim white #3 (same as St Barnabas Urban Renewal), Nassau"
+   }
+  ],
+  "phone": "+1 242-819-4844",
+  "services": [],
+  "tags": [
+   "hair takedown",
+   "braids"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "The Island Beauty Lounge",
+  "categoryId": "professional",
+  "subcategories": [
+   "salon"
+  ],
+  "description": "Beauty lounge on Carmichael Road West; 'Beauty with Standards. Service with Excellence.' Appointments by WhatsApp.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Carmichael Road",
+    "lat": 25.03,
+    "lng": -77.405,
+    "address": "Carmichael Road West, Nassau"
+   }
+  ],
+  "phone": "+1 242-445-6796",
+  "email": "bloombeauty242@gmail.com",
+  "services": [],
+  "tags": [
+   "beauty",
+   "wigs"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "The Beauty Cabin Baha",
+  "categoryId": "professional",
+  "subcategories": [
+   "salon"
+  ],
+  "description": "Hair salon specialising in microlink hair extensions; book online.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-465-8983",
+  "services": [],
+  "tags": [
+   "hair extensions",
+   "microlinks"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Bahama Beauty Nail Bar",
+  "categoryId": "professional",
+  "subcategories": [
+   "nails"
+  ],
+  "description": "Nail bar run by a certified nail artist; book through Fresha.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.056,
+    "lng": -77.36,
+    "address": "Poinciana Avenue and 2nd Street, Nassau"
+   }
+  ],
+  "phone": "+1 242-818-4686",
+  "email": "bahamabeautynailbar@gmail.com",
+  "services": [],
+  "tags": [
+   "nails",
+   "manicure"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Solé Beauty",
+  "categoryId": "professional",
+  "subcategories": [
+   "salon"
+  ],
+  "description": "Hair salon for braids ('We Style, You Smile!'); contact on WhatsApp.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "phone": "+1 242-449-8227",
+  "services": [],
+  "tags": [
+   "braids",
+   "hair"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Finessed by Chyn 242",
+  "categoryId": "professional",
+  "subcategories": [
+   "salon"
+  ],
+  "description": "Hair stylist on the Tonique Williams-Darling Highway; book online.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Tonique Williams-Darling Highway",
+    "lat": 25.048,
+    "lng": -77.37,
+    "address": "#38 Tonique Williams-Darling Highway, Nassau"
+   }
+  ],
+  "phone": "+1 242-831-0516",
+  "email": "dhairpalace242@gmail.com",
+  "website": "https://finessedbychyn.as.me",
+  "services": [],
+  "tags": [
+   "hair",
+   "wigs"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Blu on the Water Restaurant & Bar",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Restaurant and bar on the water in Great Exuma; dine-in, pickup and outdoor seating.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "exuma",
+    "settlement": "George Town",
+    "lat": 23.5115,
+    "lng": -75.769
+   }
+  ],
+  "phone": "+1 242-524-6024",
+  "email": "blu.exuma@gmail.com",
+  "website": "https://bahamasblu.com",
+  "services": [
+   "Dine-in",
+   "Pickup"
+  ],
+  "tags": [
+   "waterfront",
+   "outdoor seating"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "exuma"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Exuma Bahamas Rentals",
+  "categoryId": "rentals",
+  "subcategories": [],
+  "description": "Luxury oceanfront vacation rentals in Exuma; book direct.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "exuma",
+    "settlement": "George Town",
+    "lat": 23.517,
+    "lng": -75.78
+   }
+  ],
+  "phone": "+1 719-221-3482",
+  "services": [],
+  "tags": [
+   "oceanfront",
+   "book direct"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "exuma"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Zen Exuma",
+  "categoryId": "rentals",
+  "subcategories": [],
+  "description": "Renovated oceanfront villa: 6 bedrooms, 8 baths, sleeps 16–18, with pool, hot tub, cabana bar and rooftop; direct bookings by message.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "exuma",
+    "settlement": "Great Exuma",
+    "lat": 23.53,
+    "lng": -75.8
+   }
+  ],
+  "website": "https://www.vrbo.com/3945059",
+  "services": [],
+  "tags": [
+   "villa",
+   "pool",
+   "large groups"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "exuma"
+  ],
+  "source": "Business's own public Instagram page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Kalopsia Seaside Villas & Marina",
+  "categoryId": "hotels",
+  "subcategories": [],
+  "description": "Seaside villas with a private marina and pool on Great Guana Cay.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "abaco",
+    "settlement": "Great Guana Cay",
+    "lat": 26.662,
+    "lng": -77.116
+   }
+  ],
+  "phone": "+1 242-821-5256",
+  "email": "kaloinfo@ilovekalo.com",
+  "website": "https://ilovekalo.com",
+  "services": [],
+  "tags": [
+   "marina",
+   "villas",
+   "pool"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "abaco"
+  ],
+  "source": "Business's own public Facebook page (screenshot supplied to Bahamas Search), checked 2026-11-29. Location pin approximate."
+ },
+ {
+  "name": "Snappas Bar & Grill",
+  "categoryId": "bars",
+  "subcategories": [],
+  "description": "Marsh Harbour bar and grill for conch fritters, fresh seafood and burgers while watching the boats.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "abaco",
+    "settlement": "Marsh Harbour",
+    "lat": 26.544,
+    "lng": -77.061
+   }
+  ],
+  "services": [],
+  "tags": [
+   "waterfront",
+   "conch fritters"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "abaco"
+  ],
+  "source": "Third-party social media post by a public Instagram post (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "The Wrecking Tree Restaurant",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "New Plymouth restaurant, a local favourite for cracked conch, ribs and waterfront views.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "abaco",
+    "settlement": "Green Turtle Cay",
+    "lat": 26.757,
+    "lng": -77.327,
+    "address": "New Plymouth, Green Turtle Cay"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "cracked conch",
+   "waterfront"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "abaco"
+  ],
+  "source": "Third-party social media post by a public Instagram post (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Treasure Sands",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Beachfront restaurant at Treasure Cay serving fresh-caught seafood, locally sourced poultry, and herbs and vegetables from its own organic farm.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "abaco",
+    "settlement": "Treasure Cay",
+    "lat": 26.668,
+    "lng": -77.283
+   }
+  ],
+  "services": [],
+  "tags": [
+   "beachfront",
+   "farm to table"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "abaco"
+  ],
+  "source": "Third-party social media post by a public Instagram post (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Latitude 25",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Waterfront restaurant in Alice Town; BBQ ribs.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "bimini",
+    "settlement": "Alice Town",
+    "lat": 25.727,
+    "lng": -79.2975
+   }
+  ],
+  "services": [],
+  "tags": [
+   "waterfront",
+   "bbq"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "bimini"
+  ],
+  "source": "Third-party social media post by Things To Do In The Bahamas (Instagram) (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Big John's Bar & Grill",
+  "categoryId": "bars",
+  "subcategories": [],
+  "description": "Waterfront bar and grill in Alice Town; grilled octopus.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "bimini",
+    "settlement": "Alice Town",
+    "lat": 25.728,
+    "lng": -79.2972
+   }
+  ],
+  "services": [],
+  "tags": [
+   "waterfront",
+   "seafood"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "bimini"
+  ],
+  "source": "Third-party social media post by Things To Do In The Bahamas (Instagram) (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Stuart's Conch Stand",
+  "categoryId": "fish-fry",
+  "subcategories": [],
+  "description": "Conch salad stand on a waterfront deck in Bailey Town.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "bimini",
+    "settlement": "Bailey Town",
+    "lat": 25.735,
+    "lng": -79.294
+   }
+  ],
+  "services": [],
+  "tags": [
+   "conch salad",
+   "waterfront"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "bimini"
+  ],
+  "source": "Third-party social media post by Things To Do In The Bahamas (Instagram) (screenshot supplied to Bahamas Search), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate."
+ }
+]

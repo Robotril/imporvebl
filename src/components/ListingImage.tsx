@@ -24,12 +24,14 @@ export default function ListingImage({
   label?: boolean;
   priority?: boolean;
 }) {
-  if (l.photo && !/^https?:/.test(l.photo))
+  if (l.photo && !/^https?:/.test(l.photo)) {
+    const logo = isLogo(l.photo);
     return (
-      <div className={`relative overflow-hidden ${className}`}>
-        <Image src={l.photo} alt="" fill sizes={sizes} className="object-cover" priority={priority} />
+      <div className={`relative overflow-hidden ${logo ? "bg-white" : ""} ${className}`}>
+        <Image src={l.photo} alt="" fill sizes={sizes} className={logo ? "object-contain p-[8%]" : "object-cover"} priority={priority} />
       </div>
     );
+  }
   if (l.photo) {
     const logo = isLogo(l.photo);
     return (
