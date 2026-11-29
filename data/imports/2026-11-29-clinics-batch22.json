@@ -1,0 +1,1336 @@
+[
+  {
+    "name": "Fox Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Fox Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Fox Town",
+        "lat": 26.92,
+        "lng": -77.79
+      }
+    ],
+    "phone": "242-365-2172",
+    "email": "dphe_FoxTown@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Green Turtle Cay Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Green Turtle Cay, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Green Turtle Cay",
+        "lat": 26.76,
+        "lng": -77.33
+      }
+    ],
+    "phone": "242-365-4028",
+    "email": "dphe_GreenTurtleCay@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Hope Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Hope Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Hope Town",
+        "lat": 26.536,
+        "lng": -76.958
+      }
+    ],
+    "phone": "242-366-0108",
+    "email": "dphe_HopeTown@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Moore's Island Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Moore's Island, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Moore's Island",
+        "lat": 26.3,
+        "lng": -77.56
+      }
+    ],
+    "phone": "242-366-6105",
+    "email": "dphe_MooresIsland@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Sandy Point Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Sandy Point, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "abaco",
+        "settlement": "Sandy Point",
+        "lat": 26.02,
+        "lng": -77.4
+      }
+    ],
+    "phone": "242-366-4010",
+    "email": "dphe_SandyPoint@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "abaco"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Spring Point Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Spring Point, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "acklins-crooked-island",
+        "settlement": "Spring Point",
+        "lat": 22.45,
+        "lng": -73.96
+      }
+    ],
+    "phone": "242-344-2172",
+    "email": "dph_acklins@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "acklins-crooked-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Fresh Creek Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Fresh Creek, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Fresh Creek",
+        "lat": 24.735,
+        "lng": -77.79
+      }
+    ],
+    "phone": "242-368-2038",
+    "email": "dphe_FreshCreek@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Johnson's Bay Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Johnson's Bay, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Johnson's Bay",
+        "lat": 24.09,
+        "lng": -77.54
+      }
+    ],
+    "phone": "242-368-6067",
+    "email": "dphe_JohnsonsBay@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Mangrove Cay Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Mangrove Cay, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Mangrove Cay",
+        "lat": 24.25,
+        "lng": -77.65
+      }
+    ],
+    "phone": "242-369-0089",
+    "email": "dphe_MangroveCay@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Mastic Point Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Mastic Point, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Mastic Point",
+        "lat": 25.06,
+        "lng": -77.98
+      }
+    ],
+    "phone": "242-329-3055",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Nicholls Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Nicholls Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "andros",
+        "settlement": "Nicholls Town",
+        "lat": 25.14,
+        "lng": -78.0
+      }
+    ],
+    "phone": "242-329-2055",
+    "email": "dphe_NichollsTown@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "andros"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Alice Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Alice Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "bimini",
+        "settlement": "Alice Town",
+        "lat": 25.725,
+        "lng": -79.298
+      }
+    ],
+    "phone": "242-347-2210",
+    "email": "dphe_AliceTown@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "bimini"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Bullock's Harbour Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Bullocks Harbour, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "berry-islands",
+        "settlement": "Bullocks Harbour",
+        "lat": 25.81,
+        "lng": -77.85
+      }
+    ],
+    "phone": "242-367-8400",
+    "email": "dphe_BerryIslands@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "berry-islands"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Bain Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Bain Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "Bain Town",
+        "lat": 24.3,
+        "lng": -75.43
+      }
+    ],
+    "phone": "242-342-5057",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Orange Creek Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Orange Creek, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "Orange Creek",
+        "lat": 24.65,
+        "lng": -75.7
+      }
+    ],
+    "phone": "242-354-4050",
+    "email": "dphe_OrangeCreek@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Smiths Bay Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Smiths Bay, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "cat-island",
+        "settlement": "Smiths Bay",
+        "lat": 24.36,
+        "lng": -75.47
+      }
+    ],
+    "phone": "242-342-2160",
+    "email": "dphe_SmithsBay@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "cat-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Colonel Hill Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Colonel Hill, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "acklins-crooked-island",
+        "settlement": "Colonel Hill",
+        "lat": 22.75,
+        "lng": -74.2
+      }
+    ],
+    "phone": "242-344-2350",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "acklins-crooked-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Landrail Point Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Landrail Point, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "acklins-crooked-island",
+        "settlement": "Landrail Point",
+        "lat": 22.82,
+        "lng": -74.35
+      }
+    ],
+    "phone": "242-344-2166",
+    "email": "dphe_LandrailPoint@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "acklins-crooked-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Bluff Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Bluff, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Bluff",
+        "lat": 25.47,
+        "lng": -76.73
+      }
+    ],
+    "phone": "242-335-1122",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Governor's Harbour Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Governor's Harbour, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Governor's Harbour",
+        "lat": 25.197,
+        "lng": -76.245
+      }
+    ],
+    "phone": "242-332-2774",
+    "email": "dphe_GovernorsHarbour@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Gregory Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Gregory Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Gregory Town",
+        "lat": 25.39,
+        "lng": -76.56
+      }
+    ],
+    "phone": "242-335-5108",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Hatchet Bay/Alice Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Hatchet Bay, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Hatchet Bay",
+        "lat": 25.34,
+        "lng": -76.49
+      }
+    ],
+    "phone": "242-335-0091",
+    "email": "dphe_HatchetBay@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Harbour Island Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Harbour Island, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Harbour Island",
+        "lat": 25.5,
+        "lng": -76.635
+      }
+    ],
+    "phone": "242-333-2227",
+    "email": "dphe_HarbourIsland@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Lower Bogue Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Lower Bogue, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Lower Bogue",
+        "lat": 25.47,
+        "lng": -76.7
+      }
+    ],
+    "phone": "242-335-1089",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Rock Sound Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Rock Sound, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Rock Sound",
+        "lat": 24.866,
+        "lng": -76.16
+      }
+    ],
+    "phone": "242-334-2226",
+    "email": "dphe_RockSound@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Spanish Wells Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Spanish Wells, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Spanish Wells",
+        "lat": 25.542,
+        "lng": -76.75
+      }
+    ],
+    "phone": "242-333-4064",
+    "email": "dphe_SpanishWells@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Tarpum Bay Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Tarpum Bay, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Tarpum Bay",
+        "lat": 24.98,
+        "lng": -76.18
+      }
+    ],
+    "phone": "242-334-4102",
+    "email": "dphe_TarpumBay@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Wemyss Bight Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Wemyss Bight, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Wemyss Bight",
+        "lat": 24.73,
+        "lng": -76.22
+      }
+    ],
+    "phone": "242-334-0077",
+    "email": "dphe_WemyssBight@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Green Castle Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Green Castle, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "eleuthera-harbour-island",
+        "settlement": "Green Castle",
+        "lat": 24.78,
+        "lng": -76.22
+      }
+    ],
+    "phone": "242-334-6419",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "eleuthera-harbour-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Black Point Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Black Point, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Black Point",
+        "lat": 24.1,
+        "lng": -76.4
+      }
+    ],
+    "phone": "242-355-3007",
+    "email": "dphe_BlackPoint@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Forbes Hill Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Forbes Hill, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Forbes Hill",
+        "lat": 23.43,
+        "lng": -75.6
+      }
+    ],
+    "phone": "242-345-4144",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Steventon Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Steventon, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "exuma",
+        "settlement": "Steventon",
+        "lat": 23.66,
+        "lng": -75.94
+      }
+    ],
+    "phone": "242-358-0053",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "exuma"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Eight Mile Rock Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Eight Mile Rock, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Eight Mile Rock",
+        "lat": 26.54,
+        "lng": -78.81
+      }
+    ],
+    "phone": "242-348-2227",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Grand Cay Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Grand Cay, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Grand Cay",
+        "lat": 27.22,
+        "lng": -78.32
+      }
+    ],
+    "phone": "242-353-1244",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Hawksbill Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Hawksbill, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "Hawksbill",
+        "lat": 26.54,
+        "lng": -78.72
+      }
+    ],
+    "phone": "242-352-7722",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "High Rock Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in High Rock, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "High Rock",
+        "lat": 26.62,
+        "lng": -78.28
+      }
+    ],
+    "phone": "242-353-5600",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "McCleans Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in McCleans Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "McCleans Town",
+        "lat": 26.65,
+        "lng": -77.95
+      }
+    ],
+    "phone": "242-353-7030",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "West End Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in West End, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "grand-bahama",
+        "settlement": "West End",
+        "lat": 26.69,
+        "lng": -78.97
+      }
+    ],
+    "phone": "242-346-6463",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "grand-bahama"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Matthew Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Matthew Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "inagua",
+        "settlement": "Matthew Town",
+        "lat": 20.95,
+        "lng": -73.672
+      }
+    ],
+    "phone": "242-339-1249",
+    "email": "dphe_MatthewTown@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "inagua"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Abraham's Bay Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Abraham's Bay, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "mayaguana",
+        "settlement": "Abraham's Bay",
+        "lat": 22.362,
+        "lng": -73.0
+      }
+    ],
+    "phone": "242-339-3109",
+    "email": "dphe_AbrahamsBay@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "mayaguana"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Clarence Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Clarence Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Clarence Town",
+        "lat": 23.1,
+        "lng": -74.96
+      }
+    ],
+    "phone": "242-337-3333",
+    "email": "dphe_ClarenceTown@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Deadman's Cay Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Deadman's Cay, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Deadman's Cay",
+        "lat": 23.17,
+        "lng": -75.09
+      }
+    ],
+    "phone": "242-337-1222",
+    "email": "dphe_DeadmansCay@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Simms Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Simms, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "long-island",
+        "settlement": "Simms",
+        "lat": 23.49,
+        "lng": -75.23
+      }
+    ],
+    "phone": "242-338-8488",
+    "email": "dphe_SimmsLongIsland@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "long-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Duncan Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Duncan Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "ragged-island",
+        "settlement": "Duncan Town",
+        "lat": 22.19,
+        "lng": -75.72
+      }
+    ],
+    "phone": "242-344-1560",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "ragged-island"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Cockburn Town Community Clinic",
+    "categoryId": "healthcare",
+    "subcategories": [
+      "government"
+    ],
+    "description": "Government community clinic in Cockburn Town, open 9 am to 5 pm Monday to Friday, except public holidays.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "san-salvador",
+        "settlement": "Cockburn Town",
+        "lat": 24.05,
+        "lng": -74.53
+      }
+    ],
+    "phone": "242-331-2105",
+    "email": "dphe_CockburnTown@bahamas.gov.bs",
+    "services": [],
+    "tags": [
+      "public clinic",
+      "doctor",
+      "nurse"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "san-salvador"
+    ],
+    "source": "Third-party listing (Ministry of Health, Family Islands Health Clinics list (cdn.bahamas.gov.bs, Jan 2025)), checked 2026-11-28. Location pin approximate."
+  }
+]
