@@ -1,0 +1,464 @@
+[
+  {
+    "name": "Bill Simmons Construction & Heavy Equipment",
+    "categoryId": "construction",
+    "subcategories": [],
+    "description": "Construction and heavy equipment company at Ruby House on Wulff Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Wulff Road",
+        "lat": 25.058,
+        "lng": -77.33,
+        "address": "Ruby House, 37 Wulff Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "heavy equipment",
+      "contractor"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Bahamas Public Services Union",
+    "categoryId": "community",
+    "subcategories": [],
+    "description": "Trade union for public servants, on Wulff Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Wulff Road",
+        "lat": 25.058,
+        "lng": -77.328,
+        "address": "Wulff Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "union"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Department of Consumer Affairs",
+    "categoryId": "government",
+    "subcategories": [],
+    "description": "Government consumer affairs office in the National Insurance Board building on Wulff Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Wulff Road",
+        "lat": 25.0585,
+        "lng": -77.327,
+        "address": "NIB Building, Wulff Road"
+      }
+    ],
+    "phone": "242-356-9391",
+    "services": [],
+    "tags": [
+      "consumer complaints",
+      "price control"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.gov.bs contacts), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "John Chea & Sons Food Store #4",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Neighbourhood food store on Carmichael Road, open early to late.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Carmichael Road",
+        "lat": 25.02,
+        "lng": -77.39,
+        "address": "Carmichael Road"
+      }
+    ],
+    "phone": "242-361-7413",
+    "services": [],
+    "tags": [
+      "food store",
+      "convenience store"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yabsta.com directory), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Lickity Split",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Small store on Carmichael Road.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Carmichael Road",
+        "lat": 25.021,
+        "lng": -77.392,
+        "address": "Carmichael Road"
+      }
+    ],
+    "phone": "242-361-5070",
+    "services": [],
+    "tags": [
+      "convenience store"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (vymaps.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Jumbey Café Carmichael",
+    "categoryId": "cafes",
+    "subcategories": [
+      "bahamian-food"
+    ],
+    "description": "Second location of Jumbey Café, at the junction of Carmichael Road and East Avenue across from John's Plaza.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Carmichael Road",
+        "lat": 25.022,
+        "lng": -77.36,
+        "address": "Carmichael Road & East Avenue"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "local-food",
+      "breakfast"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (ewnews.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Jumbey Café",
+    "categoryId": "cafes",
+    "subcategories": [
+      "bahamian-food"
+    ],
+    "description": "Café on Village Road, the original Jumbey Café.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Village Road",
+        "lat": 25.065,
+        "lng": -77.31,
+        "address": "Village Road"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "local-food",
+      "breakfast"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (ewnews.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Ole Nassau Duty Free",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Bay Street duty-free shop for perfume and coral jewellery.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0772,
+        "lng": -77.341,
+        "address": "Bay Street"
+      }
+    ],
+    "phone": "242-322-8833",
+    "services": [],
+    "tags": [
+      "jewelry",
+      "duty free",
+      "watches",
+      "perfume"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (mastercard.com Priceless Bahamas), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Jewelers Warehouse",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Duty-free jewellery store at Bay and Market Streets.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0773,
+        "lng": -77.3435,
+        "address": "240 Bay & Market Street"
+      }
+    ],
+    "phone": "242-322-2214",
+    "services": [],
+    "tags": [
+      "jewelry",
+      "duty free",
+      "watches"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (mastercard.com Priceless Bahamas), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Quantum Duty Free",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Duty-free watch store on Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0773,
+        "lng": -77.343,
+        "address": "240 Bay Street"
+      }
+    ],
+    "phone": "242-328-5007",
+    "services": [],
+    "tags": [
+      "jewelry",
+      "duty free",
+      "watches"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (mastercard.com Priceless Bahamas), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Diamonds International",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Jewellery store on Bay Street, downtown.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0774,
+        "lng": -77.342,
+        "address": "Bay Street"
+      }
+    ],
+    "phone": "242-322-1851",
+    "services": [],
+    "tags": [
+      "jewelry",
+      "duty free",
+      "watches"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (mastercard.com Priceless Bahamas), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Effy Jewelers",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Jewellery store on a Bay Street corner.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0771,
+        "lng": -77.3405,
+        "address": "Bay Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "jewelry",
+      "duty free",
+      "watches"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (mastercard.com Priceless Bahamas), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Crown Jewellers Diamond Shoppe",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Bay Street retailer of precious stones, gold jewellery and watches.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0772,
+        "lng": -77.3402,
+        "address": "Bay Street"
+      }
+    ],
+    "phone": "242-325-4020",
+    "services": [],
+    "tags": [
+      "jewelry",
+      "duty free",
+      "watches"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Tory Burch Nassau",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Tory Burch fashion boutique on Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0773,
+        "lng": -77.3408,
+        "address": "Bay Street"
+      }
+    ],
+    "website": "https://www.toryburch.com/en-eu/store-locator/bs/nassau-bay-street/99993015",
+    "services": [],
+    "tags": [
+      "fashion",
+      "clothing",
+      "handbags"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.toryburch.com/en-eu/store-locator/bs/nassau-bay-street/99993015), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Breitling Boutique Bay Street",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Breitling watch boutique on Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Downtown Nassau",
+        "lat": 25.0774,
+        "lng": -77.3398,
+        "address": "Bay Street"
+      }
+    ],
+    "website": "https://www.breitling.com/us-en/stores/breitling-boutiques/bs/breitling-boutique-nassau-bay-street",
+    "services": [],
+    "tags": [
+      "watches",
+      "luxury",
+      "duty free"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.breitling.com/us-en/stores/breitling-boutiques/bs/breitling-boutique-nassau-bay-street), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Seagrapes Shopping Plaza",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Shopping plaza on Prince Charles Drive.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Prince Charles Drive",
+        "lat": 25.046,
+        "lng": -77.3,
+        "address": "Prince Charles Drive"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "plaza",
+      "stores"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (lokalee.app), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Food Delite Cafe",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Café on East Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "East Street",
+        "lat": 25.06,
+        "lng": -77.343,
+        "address": "East Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "local-food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (yatmo.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
