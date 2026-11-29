@@ -1,0 +1,397 @@
+[
+  {
+    "name": "Showman E-Bistro",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Restaurant on Mackey Street, open Wednesday to Saturday.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Mackey Street",
+        "lat": 25.066,
+        "lng": -77.329,
+        "address": "Mackey Street"
+      }
+    ],
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (lokalee.app), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "KFC Mackey Street",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Kentucky Fried Chicken on Mackey Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Mackey Street",
+        "lat": 25.067,
+        "lng": -77.329,
+        "address": "Mackey Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "fast food",
+      "fried chicken",
+      "takeout"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (airbnb.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "The Poop Deck at Sandyport",
+    "categoryId": "restaurants",
+    "subcategories": [
+      "seafood",
+      "bars"
+    ],
+    "description": "Waterfront seafood restaurant at Sandyport on West Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Sandyport",
+        "lat": 25.067,
+        "lng": -77.474,
+        "address": "West Bay Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "waterfront",
+      "sunset"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (OpenTable), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Meliá Nassau Beach",
+    "categoryId": "hotels",
+    "subcategories": [],
+    "description": "All-inclusive resort on West Bay Street, Cable Beach.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.073,
+        "lng": -77.41,
+        "address": "West Bay Street"
+      }
+    ],
+    "phone": "242-327-6000",
+    "services": [],
+    "tags": [
+      "all-inclusive",
+      "beachfront"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (travel.sygic.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Stir It Up",
+    "categoryId": "bars",
+    "subcategories": [],
+    "description": "Caribbean bar on West Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.0745,
+        "lng": -77.405,
+        "address": "West Bay Street"
+      }
+    ],
+    "phone": "242-424-8826",
+    "services": [],
+    "tags": [
+      "cocktails"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Solemar",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Restaurant on West Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.074,
+        "lng": -77.4,
+        "address": "West Bay Street"
+      }
+    ],
+    "phone": "242-327-3370",
+    "services": [],
+    "tags": [],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (enprimeurclub.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Café Coco",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "Café in the Harbour Green Shopping Plaza on West Bay Street.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "West Bay Street",
+        "lat": 25.076,
+        "lng": -77.385,
+        "address": "Harbour Green Shopping Plaza, West Bay Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "coffee",
+      "breakfast"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (enprimeurclub.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Marco's Pizza Cable Beach",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Marco's Pizza location at Cable Beach.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Cable Beach",
+        "lat": 25.0735,
+        "lng": -77.403
+      }
+    ],
+    "website": "https://www.marcos.com/our-locations/restaurants/bh/nassau/marcos-pizza-cable-beach-nassau-bahamas-nassau-1/",
+    "services": [],
+    "tags": [
+      "pizza",
+      "delivery",
+      "takeout"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Business's own website (www.marcos.com/our-locations/restaurants/bh/nassau/marcos-pizza-cable-beach-nassau-bahamas-nassau-1), checked 2026-11-28. Location pin approximate."
+  },
+  {
+    "name": "Compass Point Beach Resort",
+    "categoryId": "hotels",
+    "subcategories": [
+      "restaurants"
+    ],
+    "description": "Colourful beachfront resort on West Bay Street at Gambier.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Gambier",
+        "lat": 25.07,
+        "lng": -77.48,
+        "address": "West Bay Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "beachfront",
+      "boutique"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (bahamas.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Harbour Bay Shopping Plaza",
+    "categoryId": "shopping",
+    "subcategories": [],
+    "description": "Shopping plaza on East Bay Street with a supermarket, pharmacy, cafés, fast food and a spa.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harbour Bay",
+        "lat": 25.071,
+        "lng": -77.316,
+        "address": "East Bay Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "plaza",
+      "stores"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (lokalee.app Harbour Bay Shopping Plaza listing), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Solomon's Fresh Market Harbour Bay",
+    "categoryId": "grocery",
+    "subcategories": [],
+    "description": "Supermarket at Harbour Bay Shopping Plaza.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harbour Bay",
+        "lat": 25.0712,
+        "lng": -77.3158,
+        "address": "Harbour Bay Shopping Plaza, East Bay Street"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "supermarket",
+      "fresh produce"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (lokalee.app Harbour Bay Shopping Plaza listing, amlfoods.com), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Starbucks Harbour Bay",
+    "categoryId": "cafes",
+    "subcategories": [],
+    "description": "Starbucks at Harbour Bay Shopping Plaza.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harbour Bay",
+        "lat": 25.0711,
+        "lng": -77.3162,
+        "address": "Harbour Bay Shopping Plaza"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "coffee",
+      "wifi"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (lokalee.app Harbour Bay Shopping Plaza listing), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Windermere Spa",
+    "categoryId": "community",
+    "subcategories": [
+      "professional"
+    ],
+    "description": "Day spa at Harbour Bay Shopping Plaza.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harbour Bay",
+        "lat": 25.0709,
+        "lng": -77.3161,
+        "address": "Harbour Bay Shopping Plaza"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "spa",
+      "massage"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (lokalee.app Harbour Bay Shopping Plaza listing), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Domino's Pizza Harbour Bay",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Domino's Pizza at Harbour Bay Shopping Plaza.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harbour Bay",
+        "lat": 25.0708,
+        "lng": -77.3163,
+        "address": "Harbour Bay Shopping Plaza"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "pizza",
+      "delivery"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (lokalee.app Harbour Bay Shopping Plaza listing), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  },
+  {
+    "name": "Dairy Queen Harbour Bay",
+    "categoryId": "restaurants",
+    "subcategories": [],
+    "description": "Dairy Queen at Harbour Bay Shopping Plaza.",
+    "locations": [
+      {
+        "id": "1",
+        "islandId": "nassau-paradise-island",
+        "settlement": "Harbour Bay",
+        "lat": 25.0707,
+        "lng": -77.3164,
+        "address": "Harbour Bay Shopping Plaza"
+      }
+    ],
+    "services": [],
+    "tags": [
+      "ice cream",
+      "fast food"
+    ],
+    "mobile": false,
+    "servesIslands": [
+      "nassau-paradise-island"
+    ],
+    "source": "Third-party listing (lokalee.app Harbour Bay Shopping Plaza listing), checked 2026-11-28. Not yet confirmed with the business. Location pin approximate."
+  }
+]
