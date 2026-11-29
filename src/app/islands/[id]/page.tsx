@@ -11,6 +11,8 @@ import GoogleMap from "@/components/GoogleMap";
 import { mapsSearchUrl } from "@/lib/maps";
 import { islandById, islands } from "@/lib/data/islands";
 import { islandPhoto } from "@/lib/data/photos";
+import { galleryFor } from "@/lib/data/gallery";
+import IslandGallery from "@/components/IslandGallery";
 import { events, guides } from "@/lib/data/guides";
 import { allListings, displayRating } from "@/lib/repository";
 import { openState } from "@/lib/search/hours";
@@ -113,6 +115,8 @@ export default async function IslandPage({ params }: P) {
             </a>
           </div>
         </section>
+
+        <IslandGallery items={galleryFor(i.id)} island={i.short} />
 
         {SECTIONS.map((s, n) => {
           const items = here.filter((l) => s.cats.includes(l.categoryId)).sort(rank).slice(0, s.id === "services" ? 8 : 4);

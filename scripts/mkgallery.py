@@ -1,0 +1,134 @@
+"""Build web copies of the owner's photos and src/lib/data/gallery.ts.
+
+Each entry: (island, source file, caption, crop box as fractions or None,
+rotate degrees, blur boxes as fractions, listing slug or None, credit override).
+"""
+import json, os, re, shutil
+from PIL import Image, ImageFilter
+
+ROOT = "/home/user/imporvebl"
+SRC = f"{ROOT}/docs/photos"
+OUT = f"{ROOT}/public/photos/gallery"
+BS = "Photo: Bahamas Search"
+N, EL, LI, EX = "nassau-paradise-island", "eleuthera-harbour-island", "long-island", "exuma"
+FOLDER = {N: "nassau", EL: "eleuthera", LI: "long-island", EX: "exuma"}
+
+G = [
+    # ── Nassau ───────────────────────────────────────────────
+    (N, "downtown-night-the-pointe.jpg", "Downtown Nassau at night, looking over Bay Street and The Pointe", None, 0, [], None, None),
+    (N, "mangrove-pond-baha-mar-view.jpg", "A mangrove pond in the Cable Beach area, with Baha Mar reflected in the water", None, 0, [], None, None),
+    (N, "park-playground-waterfront.jpg", "A seaside park and playground on New Providence", (0, 0, 1, 0.5), 0, [], None, None),
+    (N, "land-crab.jpg", "A land crab by a fence", None, 0, [], None, None),
+    (N, "residential-street-1.jpg", "A quiet residential street with bougainvillea and white-painted rocks", None, 0, [], None, None),
+    (N, "residential-street-2.jpg", "Walled yards and palms on a residential street", None, 0, [], None, None),
+    (N, "fireworks-parking-lot.jpg", "Fireworks over the palms", (0, 0.28, 1, 0.68), 0, [], None, None),
+    (N, "sunset-from-plane.jpg", "Flying into The Bahamas at sunset", None, 0, [], None, None),
+    (N, "reef-shark-over-reef.jpg", "A Caribbean reef shark over the reef on a Stuart Cove's dive", (0, 0, 0.85, 0.88), 0, [], "stuart-coves-dive-bahamas", None),
+    (N, "reef-shark-wall-dive.jpg", "Reef sharks along a coral slope on a Stuart Cove's dive", (0, 0, 0.85, 0.88), 0, [], "stuart-coves-dive-bahamas", None),
+    (N, "reef-shark-blue-water.jpg", "A reef shark in open blue water on a Stuart Cove's dive", (0, 0, 0.85, 0.88), 0, [], "stuart-coves-dive-bahamas", None),
+    (N, "reef-shark-open-water-fin.jpg", "Diving with reef sharks with Stuart Cove's", (0, 0, 0.8, 0.88), 0, [], "stuart-coves-dive-bahamas", None),
+    (N, "harbour-patrol-vessel-dive-boat.jpg", "Heading out from port on a Stuart Cove's dive boat", None, 0, [], "stuart-coves-dive-bahamas", None),
+    (N, "boat-wake-anchored-yachts.jpg", "The boat's wake heading out to sea, with yachts anchored offshore", (0.08, 0, 1, 1), 0, [], "stuart-coves-dive-bahamas", None),
+    (N, "art-installation-acrylic-reef.jpg", "Acrylic coral reef installation at the National Art Gallery of The Bahamas", None, 0, [], "national-art-gallery-of-the-bahamas", "Artwork on display at the National Art Gallery of The Bahamas. Photo: Bahamas Search"),
+    (N, "artwork-maxwell-taylor-down-and-out.jpg", "Maxwell Taylor, \"Down and Out (It's Better in the Bahamas)\", 1987, at the National Art Gallery of The Bahamas", None, 0, [], "national-art-gallery-of-the-bahamas", "Artwork by Maxwell Taylor, National Art Gallery of The Bahamas. Photo: Bahamas Search"),
+    (N, "sushi-rolls-1.jpg", "Soft-shell crab roll and sushi at Zen Asian Fusion", (0.05, 0.18, 0.95, 0.95), 0, [], "zen-asian-fusion", None),
+    (N, "sushi-rolls-2.jpg", "Seared jalapeño roll and yellowtail nigiri at Zen Asian Fusion", (0.05, 0.1, 0.95, 0.95), 0, [], "zen-asian-fusion", None),
+    (N, "sushi-roll-tobiko.jpg", "Tobiko crab roll at Zen Asian Fusion", (0.25, 0.1, 1, 1), 0, [], "zen-asian-fusion", None),
+    (N, "sushi-dynamite-roll-marble-table.jpg", "Shrimp tempura roll at Zen Asian Fusion", (0.05, 0.15, 0.85, 0.95), 0, [], "zen-asian-fusion", None),
+    (N, "sushi-mango-roll-marble-table.jpg", "Mango and spicy crab roll at Zen Asian Fusion", (0.05, 0.2, 0.95, 1), 0, [], "zen-asian-fusion", None),
+    (N, "kyma-spanakopita.jpg", "Spanakopita on tzatziki at Kyma Seafood Grill", (0.27, 0.15, 0.97, 1), 0, [], "kyma-seafood-grill", None),
+    (N, "kyma-shrimp-bowl.jpg", "Crispy shrimp in a spicy cream sauce at Kyma Seafood Grill", (0, 0, 0.8, 1), 0, [], "kyma-seafood-grill", None),
+    (N, "greek-lamb-chops-takeout-1.jpg", "Lamb chops and Greek salad from Acropolis Cafe", (0.08, 0.3, 0.95, 0.95), 0, [], "acropolis-cafe", None),
+    (N, "greek-lamb-chops-takeout-2.jpg", "Takeout lamb chops from Acropolis Cafe", (0.05, 0.2, 0.95, 0.95), 0, [], "acropolis-cafe", None),
+    (N, "cheeseburger-fries.jpg", "Double cheeseburger at the British Colonial", (0, 0.24, 0.92, 1), 0, [], "british-colonial-nassau", None),
+    (N, "twisted-lime-burger.jpg", "Burger and fries at Twisted Lime", (0.04, 0.16, 0.98, 0.86), 90, [], "twisted-lime-restaurant-and-sports-bar", None),
+    (N, "pasta-alfredo-vegetables.jpg", "Ribbon pasta in cream sauce with vegetables, Nassau", (0.05, 0.15, 0.95, 0.85), 0, [], None, None),
+    (N, "island-queen-coconut-water.jpg", "Island Queen coconut water", None, 0, [], None, None),
+    # ── Eleuthera ────────────────────────────────────────────
+    (EL, "beach-deck-umbrellas.jpg", "Looking over the sea grass to a white beach, Eleuthera", None, 0, [], None, None),
+    (EL, "inland-lake-stone-steps.jpg", "Stone steps down to an inland saltwater lake", None, 0, [], None, None),
+    (EL, "beach-party-tents-dusk.jpg", "A beachside gathering at dusk", None, 0, [], None, None),
+    (EL, "open-sea-from-boat.jpg", "Open water on the way to Eleuthera", None, 0, [], None, None),
+    (EL, "ferry-wake-red-rail.jpg", "The crossing to Eleuthera", None, 0, [], None, None),
+    # ── Long Island ──────────────────────────────────────────
+    (LI, "white-sand-beach-turquoise.jpg", "An empty white-sand beach on Long Island", None, 0, [], None, None),
+    (LI, "columbus-monument-view-channel.jpg", "The view from the Columbus Monument", (0, 0, 1, 0.68), 0, [], "columbus-monument-long-island", None),
+    (LI, "columbus-monument-view-deck.jpg", "Steps down from the Columbus Monument to the flats", None, 0, [], "columbus-monument-long-island", None),
+    (LI, "columbus-monument-plaque.jpg", "The Columbus Monument plaque, dedicated to the Lucayans and the arrival of Columbus on 17 October 1492", None, 0, [], "columbus-monument-long-island", None),
+    (LI, "deans-blue-hole-freedive-platform.jpg", "Dean's Blue Hole, with the freediving platform", None, 0, [], "deans-blue-hole", None),
+    (LI, "cave-pool-clear-water.jpg", "The shrimp pond, Long Island", None, 0, [], None, None),
+    (LI, "limestone-cave-mouth-sea.jpg", "A cave mouth in the limestone above the sea", None, 0, [], None, None),
+    (LI, "cartwright-memories-hut.jpg", "\"Cartwright memories\" hut", None, 0, [], None, None),
+    (LI, "beach-sunset-casuarinas.jpg", "Sunset over a Long Island beach", None, 0, [], None, None),
+    (LI, "beach-sunset-sunburst.jpg", "Sunburst over the water at dusk", None, 0, [], None, None),
+    (LI, "quiet-beach-swimming-dog.jpg", "A quiet beach, with a dog out for a swim", None, 0, [], None, None),
+    (LI, "oceanfront-pool-string-lights.jpg", "An oceanfront pool under a big sky", None, 0, [], None, None),
+    (LI, "clear-water-rocky-shore-fish.jpg", "Fish in clear water off the ironshore", None, 0, [], None, None),
+    (LI, "clear-shallows-wave.jpg", "Clear shallows on Long Island", None, 0, [], None, None),
+    (LI, "shore-wave-breaking.jpg", "A small wave on the shore", None, 0, [], None, None),
+    (LI, "ruined-stone-house.jpg", "An old stone house, overgrown", None, 0, [], None, None),
+    (LI, "deals-settlement-sign.jpg", "The road into Deals", None, 0, [], None, None),
+    (LI, "deals-sign-curve.jpg", "Deals sign on a bend in the road", None, 0, [], None, None),
+    (LI, "bougainvillea-bush.jpg", "Bougainvillea in full bloom", None, 0, [], None, None),
+    (LI, "poinciana-trees-goat.jpg", "Royal poincianas in bloom, and a goat", None, 0, [], None, None),
+    (LI, "sheep-by-wooden-shed.jpg", "Sheep in the shade", None, 0, [], None, None),
+    (LI, "goat-by-wooden-shed-van.jpg", "A goat resting in the shade", None, 0, [(0.86, 0.23, 0.96, 0.29)], None, None),
+    # ── Exuma ────────────────────────────────────────────────
+    (EX, "sandbar-boats-turquoise.jpg", "Boats on a sandbar in the Exuma shallows", (0, 0, 1, 0.8), 0, [], None, None),
+    (EX, "sandbar-boats-branch.jpg", "Looking out to the sandbar", None, 0, [], None, None),
+    (EX, "shipwreck-shallows-1.jpg", "A shipwreck in the shallows off a white beach", None, 0, [], None, None),
+    (EX, "shipwreck-shallows-2.jpg", "The wreck from the beach", None, 0, [], None, None),
+    (EX, "exuma-letters-sign.jpg", "The EXUMA letters by the sea", None, 0, [], None, None),
+    (EX, "cliff-dock-clear-water.jpg", "Clear water below a rocky shore", None, 0, [], None, None),
+    (EX, "exuma-international-airport-sign.jpg", "Exuma International Airport", (0, 0.34, 0.82, 0.78), 0, [], "exuma-international-airport", None),
+    (EX, "swimming-pig-canvas-print.jpg", "A swimming pig, on canvas", (0.15, 0.08, 0.97, 0.7), 0, [], None, "Print on display at a car rental office near Exuma International Airport. Photo: Bahamas Search"),
+]
+
+shutil.rmtree(OUT, ignore_errors=True)
+items = []
+for island, f, cap, box, rot, blurs, slug, credit in G:
+    im = Image.open(f"{SRC}/{FOLDER[island]}/{f}").convert("RGB")
+    for b in blurs:
+        w, h = im.size
+        r = tuple(int(v * s) for v, s in zip(b, (w, h, w, h)))
+        im.paste(im.crop(r).filter(ImageFilter.GaussianBlur(18)), r[:2])
+    if rot:
+        im = im.rotate(rot, expand=True)
+    if box:
+        w, h = im.size
+        im = im.crop((int(box[0] * w), int(box[1] * h), int(box[2] * w), int(box[3] * h)))
+    im.thumbnail((1400, 1400))
+    os.makedirs(f"{OUT}/{FOLDER[island]}", exist_ok=True)
+    name = re.sub(r"\.jpg$", "", f)
+    im.save(f"{OUT}/{FOLDER[island]}/{name}.jpg", quality=80, optimize=True, progressive=True)
+    it = {"island": island, "src": f"/photos/gallery/{FOLDER[island]}/{name}.jpg", "alt": cap, "w": im.width, "h": im.height, "credit": credit or BS}
+    if slug:
+        it["href"] = f"/business/{slug}"
+    items.append(it)
+
+# The turtle clip: a short muted loop with a still as its poster.
+shutil.copy(f"{SRC}/nassau/sea-turtle-clip.mp4", f"{OUT}/nassau/sea-turtle.mp4")
+im = Image.open(f"{SRC}/nassau/sea-turtle-still.jpg").convert("RGB"); im.thumbnail((1400, 1400)); im.save(f"{OUT}/nassau/sea-turtle-poster.jpg", quality=80)
+items.insert(9, {"island": N, "src": "/photos/gallery/nassau/sea-turtle-poster.jpg", "video": "/photos/gallery/nassau/sea-turtle.mp4", "alt": "A sea turtle gliding over the reef on a Stuart Cove's dive", "w": im.width, "h": im.height, "credit": BS, "href": "/business/stuart-coves-dive-bahamas"})
+
+ts = '''// Photos the site owner took around the islands, shown on each island page.
+// Generated by the gallery script from docs/photos (see the READMEs there).
+
+export interface GalleryItem {
+  island: string;
+  src: string;
+  alt: string;
+  w: number;
+  h: number;
+  credit: string;
+  href?: string;
+  video?: string;
+}
+
+export const gallery: GalleryItem[] = ''' + json.dumps(items, indent=2, ensure_ascii=False) + ''';
+
+export const galleryFor = (island: string) => gallery.filter((g) => g.island === island);
+'''
+open(f"{ROOT}/src/lib/data/gallery.ts", "w").write(ts)
+total = sum(os.path.getsize(os.path.join(d, x)) for d, _, fs in os.walk(OUT) for x in fs)
+print(len(items), "items,", round(total / 1e6, 1), "MB")
