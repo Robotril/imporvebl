@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Kyma Seafood Grill",
+  "categoryId": "seafood",
+  "subcategories": [
+   "greek"
+  ],
+  "description": "Greek and Latin fusion seafood grill at One West on Windsor Field Road, near the airport; takeout orders by phone.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Windsor Field Road",
+    "lat": 25.035,
+    "lng": -77.45,
+    "address": "One West, Windsor Field Road, Nassau"
+   }
+  ],
+  "phone": "+1 242-377-5962",
+  "hours": {
+   "0": {
+    "open": "12:00",
+    "close": "22:00"
+   },
+   "1": {
+    "open": "12:00",
+    "close": "22:00"
+   },
+   "2": {
+    "open": "12:00",
+    "close": "22:00"
+   },
+   "3": {
+    "open": "12:00",
+    "close": "22:00"
+   },
+   "4": {
+    "open": "12:00",
+    "close": "22:00"
+   },
+   "5": {
+    "open": "12:00",
+    "close": "23:00"
+   },
+   "6": {
+    "open": "12:00",
+    "close": "23:00"
+   }
+  },
+  "services": [
+   "Dine-in",
+   "Takeout"
+  ],
+  "tags": [
+   "greek",
+   "seafood",
+   "takeout",
+   "near airport"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party listings (OpenTable and AAA), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate. Photo by Bahamas Search."
+ },
+ {
+  "name": "Zen Asian Fusion",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "sushi",
+   "chinese"
+  ],
+  "description": "Asian fusion restaurant on Windsor Field Road in western New Providence, with Chinese dishes on one side of the menu and an extensive sushi selection on the other.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Windsor Field Road",
+    "lat": 25.033,
+    "lng": -77.455,
+    "address": "Windsor Field Road, Western New Providence"
+   }
+  ],
+  "phone": "+1 242-826-4000",
+  "services": [],
+  "tags": [
+   "sushi",
+   "chinese",
+   "asian fusion",
+   "near airport"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party listing (Fodor's), checked 2026-11-29. Not yet confirmed with the business. Location pin approximate. Photo by Bahamas Search."
+ }
+]
