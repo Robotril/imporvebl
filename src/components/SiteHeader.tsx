@@ -4,11 +4,10 @@ import MobileNav from "./MobileNav";
 import { PaletteButton } from "./CommandPalette";
 
 export const NAV = [
-  { href: "/islands", label: "Explore" },
-  { href: "/businesses", label: "Businesses" },
+  { href: "/businesses", label: "Categories" },
+  { href: "/islands", label: "Islands" },
   { href: "/search?q=things+to+do", label: "Things to Do" },
   { href: "/events", label: "Events" },
-  { href: "/deals", label: "Deals" },
 ];
 
 export function Wordmark({ tone = "dark" }: { tone?: "dark" | "light" }) {
@@ -16,7 +15,7 @@ export function Wordmark({ tone = "dark" }: { tone?: "dark" | "light" }) {
     <Link href="/" className={`flex items-center gap-2.5 text-[19px] font-semibold tracking-[-0.03em] ${tone === "dark" ? "text-ink" : "text-ink"}`} aria-label="Bahamas Search, home">
       <svg viewBox="0 0 28 28" className="h-7 w-7" aria-hidden>
         <rect width="28" height="28" fill="#0a2538" />
-        <path d="M12 0h16v16A16 16 0 0 0 12 0Z" fill="#46e0cf" />
+        <path d="M12 0h16v16A16 16 0 0 0 12 0Z" fill="#19c3b0" />
       </svg>
       Bahamas Search
     </Link>

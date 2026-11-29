@@ -224,6 +224,10 @@ function scoreDoc(index: Index, d: Doc, u: Understanding, terms: { t: string; w:
   // category matches (where "permit" alone would mean the fish).
   const qPhrase = u.allTerms.join(" ");
   if (u.allTerms.length > 1 && (l.tags ?? []).some((t) => tokens(t).map(stem).join(" ") === qPhrase)) score += 25;
+  // A query word that is one of the listing's own tags ("chinese", "sushi",
+  // "golf cart") says more than the same word in a name ("Food Delite").
+  const tagHits = u.allTerms.filter((t) => d.fields.tags.includes(t)).length;
+  if (tagHits) score += 6 * tagHits;
   if (catMatch) why.push(categoryById.get(l.categoryId)?.name ?? "");
   if (nameMatch) {
     score += 14;

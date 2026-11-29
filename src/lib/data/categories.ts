@@ -13,7 +13,7 @@ export const categories: Category[] = [
     name: "Restaurant",
     plural: "Restaurants",
     group: "food",
-    synonyms: ["restaurant", "restaurants", "food", "eat", "eatery", "dining", "dinner", "lunch", "breakfast", "brunch", "diner", "grill", "kitchen", "takeout", "take out", "cook shop", "cookshop"],
+    synonyms: ["restaurant", "restaurants", "food", "eat", "eatery", "dining", "dinner", "lunch", "breakfast", "brunch", "diner", "grill", "kitchen", "takeout", "take out", "cook shop", "cookshop", "pizza", "pizzeria", "burger", "burgers", "fast food", "chicken", "wings", "chinese", "indian", "italian", "thai", "japanese", "mexican", "jerk"],
     intents: ["somewhere to eat", "place to eat", "where to eat", "get food", "grab a bite", "hungry", "good food", "food spot"],
     related: ["bahamian-food", "seafood", "cafes", "bars", "fish-fry", "food-trucks"],
     audience: { visitor: 1, local: 0.8 },

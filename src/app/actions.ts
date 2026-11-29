@@ -251,6 +251,7 @@ export async function moderateSubmission(fd: FormData) {
         kind: "business",
         name: p.name!,
         categoryId: p.categoryId!,
+        subcategories: p.subcategories,
         description: p.description!,
         services: p.services,
         tags: p.tags,
@@ -407,6 +408,31 @@ export async function importListings(_: ImportState, fd: FormData): Promise<Impo
       return { message: "That isn't valid JSON. Paste an array of listings." };
     }
     if (!Array.isArray(items) || !items.length) return { message: "Paste a JSON array with at least one listing." };
+    // Update mode: [{ "match": { "name": "...", "islandId": "..." }, "patch": { photo, photoCredit, longDescription } }]
+    // Applies admin overrides to listings that are already published.
+    if ((items as Record<string, unknown>[]).every((x) => x && typeof x === "object" && "match" in x && "patch" in x)) {
+      const ALLOWED = new Set(["photo", "photoCredit", "longDescription", "subcategories"]);
+      const byKey = new Map(allListings().map((l) => [`${slugify(l.name)}|${l.locations[0]?.islandId}`, l]));
+      const overrides = read<{ id: string; patch: Partial<Listing> }>("overrides");
+      let updated = 0;
+      const missing: string[] = [];
+      for (const raw of items as { match: { name?: string; islandId?: string }; patch: Record<string, unknown> }[]) {
+        const l = byKey.get(`${slugify(String(raw.match?.name ?? ""))}|${raw.match?.islandId ?? ""}`);
+        if (!l) {
+          missing.push(String(raw.match?.name ?? "(no name)"));
+          continue;
+        }
+        const patch: Partial<Listing> = {};
+        for (const [k, v] of Object.entries(raw.patch ?? {})) if (ALLOWED.has(k) && (typeof v === "string" || v === null || (Array.isArray(v) && v.every((x) => typeof x === "string")))) (patch as Record<string, unknown>)[k] = v ?? undefined;
+        const existing = overrides.find((o) => o.id === l.id);
+        if (existing) {
+          existing.patch = { ...existing.patch, ...patch };
+          update("overrides", l.id, { patch: existing.patch });
+        } else insert("overrides", { id: l.id, patch });
+        updated++;
+      }
+      return { ok: true, message: `${updated} listing${updated === 1 ? "" : "s"} updated.${missing.length ? ` Not found: ${missing.join("; ")}.` : ""}` };
+    }
     const existing = new Set(allListings().map((l) => `${slugify(l.name)}|${l.locations[0]?.islandId}`));
     const pending = new Set(read<Submission>("submissions").filter((x) => x.status === "pending").map((x) => `${slugify(x.payload.name ?? "")}|${x.payload.islandId}`));
     let added = 0;

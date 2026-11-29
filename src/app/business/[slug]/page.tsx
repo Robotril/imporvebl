@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import ListingImage from "@/components/ListingImage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import SiteHeader from "@/components/SiteHeader";
@@ -132,6 +132,10 @@ export default async function BusinessPage({ params }: P) {
             )}
 
             <p className="mt-8 max-w-[62ch] text-[19px] leading-[1.55]">{l.longDescription ?? l.description}</p>
+            {l.longDescription && (
+              <p className="mt-3 max-w-[62ch] text-small text-muted">Summary written by Bahamas Search with AI help, using only the public information we hold for this listing. It isn't a review.</p>
+            )}
+            {l.source && <p className="mt-1 max-w-[62ch] text-small text-muted">Source: {l.source}</p>}
 
             {l.offer && l.tier !== "free" && <p className="mt-6 inline-block bg-gold-2 px-4 py-3 text-[17px] font-medium">Offer: {l.offer}</p>}
 
@@ -182,14 +186,14 @@ export default async function BusinessPage({ params }: P) {
           </div>
 
           <aside className="space-y-8 lg:col-span-5">
-            {l.photo && (
-              <div>
-                <div className="relative aspect-[4/3] overflow-hidden bank">
-                  <Image src={l.photo} alt={l.name} fill sizes="40vw" className="object-cover" priority />
-                </div>
-                {l.photoCredit && <p className="mt-2 text-small text-muted">{l.photoCredit}</p>}
-              </div>
-            )}
+            <div>
+              <ListingImage l={l} sizes="40vw" className="aspect-[4/3] bank" label priority />
+              {l.photo ? (
+                l.photoCredit && <p className="mt-2 text-small text-muted">{l.photoCredit}</p>
+              ) : (
+                <p className="mt-2 text-small text-muted">Illustration, not a photo of this business. Own it? Claim the listing to add real photos.</p>
+              )}
+            </div>
 
             <div className="bg-paper p-6">
               <h2 className="text-[22px] tracking-[-0.02em]">Location</h2>
@@ -288,7 +292,7 @@ export default async function BusinessPage({ params }: P) {
                   {rating.rating?.toFixed(1)} out of 5 from {rating.count} reviews{sample ? " (sample figures)" : ""}. {reviews.length > 0 ? `${reviews.length} written on Bahamas Search.` : ""}
                 </p>
               ) : (
-                <p className="mt-3 text-[17px]">No reviews yet. Be the first.</p>
+                <p className="mt-3 text-[17px]">No reviews yet. Been here? Your review is the first thing the next person will read, so tell them what it was really like.</p>
               )}
               <ul className="mt-8 space-y-6">
                 {reviews.map((r) => (

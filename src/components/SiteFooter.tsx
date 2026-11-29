@@ -46,7 +46,6 @@ export default function SiteFooter() {
               <li><Link className="hover:text-bank-2" href="/list-your-business">List your business</Link></li>
               <li><Link className="hover:text-bank-2" href="/list-your-business#plans">Featured &amp; Premium</Link></li>
               <li><Link className="hover:text-bank-2" href="/dashboard">Owner dashboard</Link></li>
-              <li><Link className="hover:text-bank-2" href="/deals">Deals</Link></li>
             </ul>
           </div>
           <div className="md:col-span-2">
@@ -66,7 +65,7 @@ export default function SiteFooter() {
 
         <div className="mt-14 flex flex-col gap-4 pb-10 text-small text-ink/80 md:flex-row md:items-start md:justify-between">
           <div className="max-w-4xl">
-            <p>© {new Date().getFullYear()} Bahamas Search. Listings marked “Sample listing” are demonstration data, not real businesses.</p>
+            <p>© {new Date().getFullYear()} Bahamas Search. Listings come from public sources and owners; community listings are not yet confirmed by the business.</p>
             {PHOTO_CREDITS.length > 0 && <p className="mt-2">Photographs: {PHOTO_CREDITS.join(" · ")}</p>}
           </div>
           <Link href="/list-your-business" className="btn btn-primary min-h-[40px] text-[15px]">

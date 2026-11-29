@@ -5,7 +5,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SearchBox from "@/components/SearchBox";
 import ResultCard from "@/components/ResultCard";
-import MapPanel from "@/components/MapPanel";
+import GoogleMap from "@/components/GoogleMap";
 import FilterForm from "@/components/FilterForm";
 import ResponsiveDetails from "@/components/ResponsiveDetails";
 import { Notice } from "@/components/ui";
@@ -66,9 +66,8 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
     return `/search?${p}`;
   };
 
-  const pins = [...res.sponsored, ...res.results, ...res.related.flatMap((g) => g.items)]
-    .filter((r, i, a) => a.findIndex((x) => x.listing.id === r.listing.id) === i)
-    .flatMap((r) => r.listing.locations.slice(0, 1).map((loc) => ({ id: r.listing.id, lat: loc.lat, lng: loc.lng, label: r.listing.name, href: `/business/${r.listing.slug}`, sponsored: res.sponsored.some((s) => s.listing.id === r.listing.id) })));
+  const top = (res.results[0] ?? res.related[0]?.items[0])?.listing;
+  const topLoc = top?.locations[0];
   const pages = Math.ceil(res.total / res.pageSize);
   const heading = q ? (res.corrected ? res.corrected.replace(/^./, (c) => c.toUpperCase()) : q) : filters.category ? categoryById.get(filters.category)?.plural : res.understanding.island ? `Everything in ${res.understanding.island.name}` : "Search";
 
@@ -335,21 +334,18 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
               )}
             </section>
 
-            {/* Map */}
-            <aside className="lg:col-span-3" aria-label="Map">
-              {pins.length > 0 && (
-                <details className="group lg:hidden">
-                  <summary className="flex min-h-[48px] cursor-pointer list-none items-center justify-between bg-sand-2 px-4 text-[17px] font-medium [&::-webkit-details-marker]:hidden">
-                    Show map <span aria-hidden className="transition-transform group-open:rotate-45">+</span>
-                  </summary>
-                  <div className="mt-3">
-                    <MapPanel pins={pins} focusIsland={res.understanding.island?.id} />
-                  </div>
-                </details>
-              )}
-              {pins.length > 0 && (
-                <div className="sticky top-28 hidden lg:block">
-                  <MapPanel pins={pins} focusIsland={res.understanding.island?.id} />
+            {/* Map: a real Google map of the top result (the old schematic
+                outline couldn't tell anyone where anything was). */}
+            <aside className="hidden lg:col-span-3 lg:block" aria-label="Map">
+              {top && topLoc && (
+                <div className="sticky top-28">
+                  <p className="mb-2 text-small text-muted">Top result on the map</p>
+                  <GoogleMap
+                    title={`Google map of ${top.name}`}
+                    embed={{ mode: "place", q: `${top.name}, ${topLoc.address ? `${topLoc.address}, ` : ""}${topLoc.settlement}, The Bahamas`, zoom: 14 }}
+                  >
+                    <div className="flex h-full items-center justify-center bg-sand-2 text-small text-muted">Map loads when shown</div>
+                  </GoogleMap>
                 </div>
               )}
             </aside>

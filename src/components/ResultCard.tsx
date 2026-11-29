@@ -1,11 +1,11 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { OpenState } from "@/lib/search/hours";
 import { formatTime } from "@/lib/search/hours";
 import { directionsUrl, formatDistance } from "@/lib/search/geo";
 import type { Listing } from "@/lib/types";
 import { categoryName, placeLine, priceLabel, telHref } from "@/lib/format";
-import { InitialTile, SponsoredLabel, Stars, TrustBadge } from "./ui";
+import { SponsoredLabel, Stars, TrustBadge } from "./ui";
+import ListingImage from "./ListingImage";
 import TrackLink from "./TrackLink";
 
 export function OpenBadge({ open }: { open: OpenState }) {
@@ -41,7 +41,7 @@ export default function ResultCard({
   return (
     <article className={`group grid grid-cols-[76px_1fr] gap-4 py-5 sm:grid-cols-[112px_1fr] sm:gap-6 ${sponsored ? "bg-gold-2/60 px-4 sm:px-5" : ""}`} data-id={l.id}>
       <Link href={href} className="relative block aspect-square overflow-hidden bank-sm" tabIndex={-1} aria-hidden>
-        {l.photo ? <Image src={l.photo} alt="" fill sizes="112px" className="object-cover transition-transform duration-500 group-hover:scale-105" /> : <InitialTile l={l} className="h-full w-full text-[20px] sm:text-[26px]" />}
+        <ListingImage l={l} sizes="112px" className="h-full w-full" />
       </Link>
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">

@@ -31,7 +31,17 @@ export function homeData(audience: Audience) {
   const countByCategory = new Map<string, number>();
   for (const l of listings) for (const c of [l.categoryId, ...(l.subcategories ?? [])]) countByCategory.set(c, (countByCategory.get(c) ?? 0) + 1);
 
+  // Recently added: researched real businesses, newest first, one per category
+  // so the row shows the range of the directory.
+  const seenCat = new Set<string>();
+  const recent = [...listings]
+    .filter((l) => l.verification !== "sample" && l.kind === "business")
+    .sort((a, b) => (b.updatedAt ?? "").localeCompare(a.updatedAt ?? "") || (b.photo ? 1 : 0) - (a.photo ? 1 : 0))
+    .filter((l) => (seenCat.has(l.categoryId) ? false : (seenCat.add(l.categoryId), true)))
+    .slice(0, 8);
+
   return {
+    recent,
     popular,
     featured,
     gems,

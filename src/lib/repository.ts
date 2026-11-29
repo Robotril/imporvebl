@@ -8,7 +8,9 @@ import { read, storeVersion } from "./store";
 // approved through the admin queue; with a database configured, replace the
 // body of `allListings` with a query (see supabase/schema.sql).
 
-export const includeSampleData = process.env.INCLUDE_SAMPLE_DATA !== "false";
+// Off by default: the site shows only real places and researched businesses.
+// Set INCLUDE_SAMPLE_DATA=true locally to demo the sample listings again.
+export const includeSampleData = process.env.INCLUDE_SAMPLE_DATA === "true";
 
 let memo: { v: string; rows: Listing[] } | null = null;
 

@@ -11,24 +11,25 @@
 */
 
 @theme {
-  /* Night chart palette: abyss, shelf and bank, lit by bioluminescent turquoise. */
-  --color-ocean: #020c15; /* deepest: hero, footer, dark text on bright fills */
+  /* Daylight palette: readable in Bahamian sun. Deep ocean stays dark for the
+     footer and feature bands; everything people read sits on white. */
+  --color-ocean: #04121e; /* dark bands and footer */
   --color-ocean-2: #0a2538;
   --color-ocean-3: #123a57;
-  --color-bank: #46e0cf; /* the shallow bank glowing: actions, live data */
-  --color-bank-2: #a6f3ea; /* bank light: text accents on dark */
-  --color-bank-ink: #5fe6d6; /* accent text on page */
-  --color-sand: #061420; /* page ground */
-  --color-sand-2: #0b2131; /* raised surface */
-  --color-sand-3: #12304a; /* hover / pressed surface, field borders */
-  --color-paper: #0c2335; /* cards, fields */
-  --color-ink: #eef3f1; /* text: moonlit sand */
-  --color-muted: #94adbb;
-  --color-gold: #ffcb5c; /* paid placements only */
-  --color-gold-2: #2b2412;
-  --color-coral: #ff8a6b;
-  --color-sample: #cbb5f5;
-  --color-glow: #0f3d3c;
+  --color-bank: #19c3b0; /* action fills (dark text on top) */
+  --color-bank-2: #0f766e; /* accent text */
+  --color-bank-ink: #0f766e; /* links and accent text on white */
+  --color-sand: #ffffff; /* page ground */
+  --color-sand-2: #f2f6f8; /* raised surface */
+  --color-sand-3: #dfe7ec; /* hover / pressed surface, field borders */
+  --color-paper: #ffffff; /* cards, fields */
+  --color-ink: #0f1c26; /* text */
+  --color-muted: #55656f;
+  --color-gold: #f2b52c; /* paid placements only */
+  --color-gold-2: #fff5d9;
+  --color-coral: #c2410c;
+  --color-sample: #6d28d9;
+  --color-glow: #d6f3ef;
 
   --font-sans: "Switzer", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
@@ -63,7 +64,7 @@
 
 :root {
   --gutter: clamp(16px, 3vw, 40px);
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 html {
@@ -155,14 +156,15 @@ p {
   color: var(--color-ocean);
 }
 .btn-primary:hover {
-  background: var(--color-bank-2);
+  background: #14a896;
 }
 .btn-dark {
   background: var(--color-ink);
-  color: var(--color-ocean);
+  color: #ffffff;
 }
 .btn-dark:hover {
-  background: var(--color-bank-2);
+  background: var(--color-bank-ink);
+  color: #ffffff;
 }
 .btn-quiet {
   background: var(--color-sand-2);
@@ -595,3 +597,19 @@ kbd {
     animation: none !important;
   }
 }
+
+/* Dark bands keep the night palette for everything inside them. */
+.bg-ocean,
+.bg-ocean-2,
+.bg-ocean-3 {
+  --color-ink: #eef3f1;
+  --color-muted: #9fb6c3;
+  --color-bank-2: #a6f3ea;
+  --color-bank-ink: #5fe6d6;
+  --color-sand-2: #0b2131;
+  --color-sand-3: #12304a;
+  --color-paper: #0c2335;
+  color-scheme: dark;
+}
+/* Netlify's preview badge sits over content on small screens. */
+[data-netlify-deploy-id], #netlify-preview-badge { display: none !important; }
