@@ -33,3 +33,7 @@ Body grey: #4A4A4A. Text pairs that pass 4.5:1: Black on White, Black on Paper, 
 ## Search homepage (mockup)
 Paper ground. Header: lockup left; "Islands", "Business", black pill "Sign in" right.
 Centre: large mark, "Potcake" wordmark, tagline, rounded search field (black outline, "Search the Bahamas") with a black pill "Search" button, island chips below (Nassau, Freeport, Exuma, Abaco, Eleuthera, Bimini).
+
+## Logo suite (01)
+"A potcake dog inside a search lens. Potcakes are the Bahamas' own street dogs: scrappy, quick and good at tracking things down."
+Versions: primary lockup on Sand (with "FETCH THE ISLANDS" tagline in spaced caps), mark on Black, reversed lockup on Black, stacked lockup on white (tagline under), one-colour lockup on Gold.
