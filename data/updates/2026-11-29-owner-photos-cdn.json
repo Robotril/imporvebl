@@ -1,0 +1,92 @@
+[
+ {
+  "match": {
+   "name": "Twisted Lime Restaurant & Sports Bar",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "https://cdn.jsdelivr.net/gh/Robotril/imporvebl@95d51473de3dd5c3d894e1c46884f5c02776db49/public/photos/listings/twisted-lime-burger.jpg",
+   "photoCredit": "Photo: Bahamas Search. Twisted Lime burger and fries."
+  }
+ },
+ {
+  "match": {
+   "name": "Acropolis Cafe",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "https://cdn.jsdelivr.net/gh/Robotril/imporvebl@95d51473de3dd5c3d894e1c46884f5c02776db49/public/photos/listings/acropolis-lamb-chops.jpg",
+   "photoCredit": "Photo: Bahamas Search. Lamb chops with Greek salad, takeout."
+  }
+ },
+ {
+  "match": {
+   "name": "British Colonial Nassau",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "https://cdn.jsdelivr.net/gh/Robotril/imporvebl@95d51473de3dd5c3d894e1c46884f5c02776db49/public/photos/listings/british-colonial-burger.jpg",
+   "photoCredit": "Photo: Bahamas Search. Double cheeseburger from the hotel's restaurant."
+  }
+ },
+ {
+  "match": {
+   "name": "Stuart Cove's Dive Bahamas",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "https://cdn.jsdelivr.net/gh/Robotril/imporvebl@95d51473de3dd5c3d894e1c46884f5c02776db49/public/photos/listings/stuart-cove-reef-shark.jpg",
+   "photoCredit": "Photo: Bahamas Search. Caribbean reef shark seen on a Stuart Cove's dive."
+  }
+ },
+ {
+  "match": {
+   "name": "Kyma Seafood Grill",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "https://cdn.jsdelivr.net/gh/Robotril/imporvebl@95d51473de3dd5c3d894e1c46884f5c02776db49/public/photos/listings/kyma-spanakopita.jpg",
+   "photoCredit": "Photo: Bahamas Search. Spanakopita on tzatziki."
+  }
+ },
+ {
+  "match": {
+   "name": "Zen Asian Fusion",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "https://cdn.jsdelivr.net/gh/Robotril/imporvebl@95d51473de3dd5c3d894e1c46884f5c02776db49/public/photos/listings/zen-asian-fusion-sushi.jpg",
+   "photoCredit": "Photo: Bahamas Search. Soft-shell crab roll and sushi rolls."
+  }
+ },
+ {
+  "match": {
+   "name": "Dean's Blue Hole",
+   "islandId": "long-island"
+  },
+  "patch": {
+   "photo": "https://cdn.jsdelivr.net/gh/Robotril/imporvebl@95d51473de3dd5c3d894e1c46884f5c02776db49/public/photos/bs-deans-blue-hole.jpg",
+   "photoCredit": "Photo: Bahamas Search. The freediving platform on Dean's Blue Hole."
+  }
+ },
+ {
+  "match": {
+   "name": "Columbus Monument, Long Island",
+   "islandId": "long-island"
+  },
+  "patch": {
+   "photo": "https://cdn.jsdelivr.net/gh/Robotril/imporvebl@95d51473de3dd5c3d894e1c46884f5c02776db49/public/photos/bs-columbus-monument-view.jpg",
+   "photoCredit": "Photo: Bahamas Search. The view from the monument."
+  }
+ },
+ {
+  "match": {
+   "name": "Exuma International Airport",
+   "islandId": "exuma"
+  },
+  "patch": {
+   "photo": "https://cdn.jsdelivr.net/gh/Robotril/imporvebl@95d51473de3dd5c3d894e1c46884f5c02776db49/public/photos/bs-exuma-airport.jpg",
+   "photoCredit": "Photo: Bahamas Search."
+  }
+ }
+]
