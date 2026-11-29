@@ -1,4 +1,4 @@
-// Core domain types for Bahamas Search.
+// Core domain types for Potcake.
 // These mirror the PostgreSQL schema in supabase/schema.sql so the in-memory
 // repository can be swapped for a database without touching the UI.
 

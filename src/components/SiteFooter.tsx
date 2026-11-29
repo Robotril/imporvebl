@@ -2,27 +2,24 @@ import Link from "next/link";
 import { islands } from "@/lib/data/islands";
 import { PHOTO_CREDITS } from "@/lib/data/photos";
 
-// The close: the name built from blocks of sea and bank, then plain links.
-const LETTERS = "BAHAMAS".split("");
-const HEIGHTS = [100, 78, 92, 66, 86, 72, 96];
-const FILLS = ["#46e0cf", "#0a2538", "#a6f3ea", "#123a57", "#46e0cf", "#ffcb5c", "#a6f3ea"];
+// The close: the reversed Potcake lockup and tagline, then plain links.
 
 export default function SiteFooter() {
   return (
     <footer className="bg-ocean pt-2 text-ink">
       <div className="frame pt-0">
-        <div className="flex h-[22svh] min-h-[150px] items-end gap-1 md:h-[34svh] md:max-h-[340px]" aria-hidden>
-          {LETTERS.map((ch, i) => (
-            <div key={i} className={`flex flex-1 items-end justify-center pb-[2%] ${i === 0 ? "bank-sm" : ""} ${i === LETTERS.length - 1 ? "bank" : ""}`} style={{ height: `${HEIGHTS[i]}%`, background: FILLS[i], color: FILLS[i] === "#0a2538" || FILLS[i] === "#123a57" ? "#eef3f1" : "#020c15" }}>
-              <span className="text-[clamp(40px,11vw,190px)] font-semibold leading-[0.8] tracking-[-0.06em]">{ch}</span>
-            </div>
-          ))}
+        <div className="flex flex-col gap-6 border-b border-sand-3 py-12 md:flex-row md:items-end md:justify-between">
+          <Link href="/" className="flex items-center gap-4" aria-label="Potcake, home">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/potcake-mark-reversed.svg" alt="" width={88} height={88} className="h-[clamp(64px,8vw,104px)] w-auto" />
+            <span className="font-display text-[clamp(48px,8vw,112px)] font-extrabold leading-none tracking-[-0.04em]">Potcake</span>
+          </Link>
+          <p className="text-[clamp(18px,1.6vw,24px)] font-medium uppercase tracking-[0.2em] text-muted">Fetch the islands.</p>
         </div>
-        <p className="sr-only">Bahamas Search</p>
 
         <div className="mt-14 grid grid-cols-2 gap-x-6 gap-y-10 text-[15px] md:grid-cols-12">
           <div className="md:col-span-2">
-            <h2 className="mb-3 text-[15px] font-semibold tracking-normal">Search</h2>
+            <h2 className="mb-3 font-sans text-[15px] font-semibold tracking-normal">Search</h2>
             <ul className="space-y-2">
               <li><Link className="hover:text-bank-2" href="/search?q=restaurants">Restaurants</Link></li>
               <li><Link className="hover:text-bank-2" href="/search?q=hotels">Hotels &amp; resorts</Link></li>
@@ -32,7 +29,7 @@ export default function SiteFooter() {
             </ul>
           </div>
           <div className="md:col-span-2">
-            <h2 className="mb-3 text-[15px] font-semibold tracking-normal">Islands</h2>
+            <h2 className="mb-3 font-sans text-[15px] font-semibold tracking-normal">Islands</h2>
             <ul className="space-y-2">
               {islands.slice(0, 6).map((i) => (
                 <li key={i.id}><Link className="hover:text-bank-2" href={`/islands/${i.id}`}>{i.short}</Link></li>
@@ -41,7 +38,7 @@ export default function SiteFooter() {
             </ul>
           </div>
           <div className="md:col-span-2">
-            <h2 className="mb-3 text-[15px] font-semibold tracking-normal">For business</h2>
+            <h2 className="mb-3 font-sans text-[15px] font-semibold tracking-normal">For business</h2>
             <ul className="space-y-2">
               <li><Link className="hover:text-bank-2" href="/list-your-business">List your business</Link></li>
               <li><Link className="hover:text-bank-2" href="/list-your-business#plans">Featured &amp; Premium</Link></li>
@@ -49,7 +46,7 @@ export default function SiteFooter() {
             </ul>
           </div>
           <div className="md:col-span-2">
-            <h2 className="mb-3 text-[15px] font-semibold tracking-normal">Trust</h2>
+            <h2 className="mb-3 font-sans text-[15px] font-semibold tracking-normal">Trust</h2>
             <ul className="space-y-2">
               <li><Link className="hover:text-bank-2" href="/about#ranking">How ranking works</Link></li>
               <li><Link className="hover:text-bank-2" href="/about#sponsored">Sponsored results</Link></li>
@@ -65,7 +62,7 @@ export default function SiteFooter() {
 
         <div className="mt-14 flex flex-col gap-4 pb-10 text-small text-ink/80 md:flex-row md:items-start md:justify-between">
           <div className="max-w-4xl">
-            <p>© {new Date().getFullYear()} Bahamas Search. Listings come from public sources and owners; community listings are not yet confirmed by the business.</p>
+            <p>© {new Date().getFullYear()} Potcake. Listings come from public sources and owners; community listings are not yet confirmed by the business.</p>
             {PHOTO_CREDITS.length > 0 && <p className="mt-2">Photographs: {PHOTO_CREDITS.join(" · ")}</p>}
           </div>
           <Link href="/list-your-business" className="btn btn-primary min-h-[40px] text-[15px]">

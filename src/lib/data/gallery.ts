@@ -19,7 +19,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Downtown Nassau at night, looking over Bay Street and The Pointe",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "nassau-paradise-island",
@@ -27,7 +27,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A mangrove pond in the Cable Beach area, with Baha Mar reflected in the water",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "nassau-paradise-island",
@@ -35,7 +35,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A seaside park and playground on New Providence",
     "w": 1400,
     "h": 933,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "nassau-paradise-island",
@@ -43,7 +43,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A land crab by a fence",
     "w": 1400,
     "h": 1050,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "nassau-paradise-island",
@@ -51,7 +51,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A quiet residential street with bougainvillea and white-painted rocks",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "nassau-paradise-island",
@@ -59,7 +59,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Walled yards and palms on a residential street",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "nassau-paradise-island",
@@ -67,7 +67,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Fireworks over the palms",
     "w": 1400,
     "h": 746,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "nassau-paradise-island",
@@ -75,7 +75,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Flying into The Bahamas at sunset",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "nassau-paradise-island",
@@ -83,7 +83,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A Caribbean reef shark over the reef on a Stuart Cove's dive",
     "w": 1400,
     "h": 815,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/stuart-coves-dive-bahamas"
   },
   {
@@ -93,7 +93,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A sea turtle gliding over the reef on a Stuart Cove's dive",
     "w": 1400,
     "h": 736,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/stuart-coves-dive-bahamas"
   },
   {
@@ -102,7 +102,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Reef sharks along a coral slope on a Stuart Cove's dive",
     "w": 1400,
     "h": 815,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/stuart-coves-dive-bahamas"
   },
   {
@@ -111,7 +111,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A reef shark in open blue water on a Stuart Cove's dive",
     "w": 1400,
     "h": 815,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/stuart-coves-dive-bahamas"
   },
   {
@@ -120,7 +120,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Diving with reef sharks with Stuart Cove's",
     "w": 1400,
     "h": 867,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/stuart-coves-dive-bahamas"
   },
   {
@@ -129,7 +129,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Heading out from port on a Stuart Cove's dive boat",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/stuart-coves-dive-bahamas"
   },
   {
@@ -138,7 +138,7 @@ export const gallery: GalleryItem[] = [
     "alt": "The boat's wake heading out to sea, with yachts anchored offshore",
     "w": 967,
     "h": 1400,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/stuart-coves-dive-bahamas"
   },
   {
@@ -147,7 +147,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Acrylic coral reef installation at the National Art Gallery of The Bahamas",
     "w": 1050,
     "h": 1400,
-    "credit": "Artwork on display at the National Art Gallery of The Bahamas. Photo: Bahamas Search",
+    "credit": "Artwork on display at the National Art Gallery of The Bahamas. Photo: Potcake",
     "href": "/business/national-art-gallery-of-the-bahamas"
   },
   {
@@ -156,7 +156,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Maxwell Taylor, \"Down and Out (It's Better in the Bahamas)\", 1987, at the National Art Gallery of The Bahamas",
     "w": 1050,
     "h": 1400,
-    "credit": "Artwork by Maxwell Taylor, National Art Gallery of The Bahamas. Photo: Bahamas Search",
+    "credit": "Artwork by Maxwell Taylor, National Art Gallery of The Bahamas. Photo: Potcake",
     "href": "/business/national-art-gallery-of-the-bahamas"
   },
   {
@@ -165,7 +165,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Soft-shell crab roll and sushi at Zen Asian Fusion",
     "w": 1400,
     "h": 898,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/zen-asian-fusion"
   },
   {
@@ -174,7 +174,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Seared jalapeño roll and yellowtail nigiri at Zen Asian Fusion",
     "w": 1400,
     "h": 991,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/zen-asian-fusion"
   },
   {
@@ -183,7 +183,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Tobiko crab roll at Zen Asian Fusion",
     "w": 1400,
     "h": 1260,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/zen-asian-fusion"
   },
   {
@@ -192,7 +192,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Shrimp tempura roll at Zen Asian Fusion",
     "w": 1400,
     "h": 1050,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/zen-asian-fusion"
   },
   {
@@ -201,7 +201,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Mango and spicy crab roll at Zen Asian Fusion",
     "w": 1400,
     "h": 933,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/zen-asian-fusion"
   },
   {
@@ -210,7 +210,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Spanakopita on tzatziki at Kyma Seafood Grill",
     "w": 1400,
     "h": 1276,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/kyma-seafood-grill"
   },
   {
@@ -219,7 +219,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Crispy shrimp in a spicy cream sauce at Kyma Seafood Grill",
     "w": 1400,
     "h": 1313,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/kyma-seafood-grill"
   },
   {
@@ -228,7 +228,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Lamb chops and Greek salad from Acropolis Cafe",
     "w": 1400,
     "h": 785,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/acropolis-cafe"
   },
   {
@@ -237,7 +237,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Takeout lamb chops from Acropolis Cafe",
     "w": 1400,
     "h": 875,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/acropolis-cafe"
   },
   {
@@ -246,7 +246,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Double cheeseburger at the British Colonial",
     "w": 1400,
     "h": 868,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/british-colonial-nassau"
   },
   {
@@ -255,7 +255,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Burger and fries at Twisted Lime",
     "w": 1400,
     "h": 782,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/twisted-lime-restaurant-and-sports-bar"
   },
   {
@@ -264,7 +264,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Ribbon pasta in cream sauce with vegetables, Nassau",
     "w": 1350,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "nassau-paradise-island",
@@ -272,7 +272,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Island Queen coconut water",
     "w": 1400,
     "h": 1050,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "eleuthera-harbour-island",
@@ -280,7 +280,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Looking over the sea grass to a white beach, Eleuthera",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "eleuthera-harbour-island",
@@ -288,7 +288,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Stone steps down to an inland saltwater lake",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "eleuthera-harbour-island",
@@ -296,7 +296,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A beachside gathering at dusk",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "eleuthera-harbour-island",
@@ -304,7 +304,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Open water on the way to Eleuthera",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "eleuthera-harbour-island",
@@ -312,7 +312,7 @@ export const gallery: GalleryItem[] = [
     "alt": "The crossing to Eleuthera",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -320,7 +320,7 @@ export const gallery: GalleryItem[] = [
     "alt": "An empty white-sand beach on Long Island",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -328,7 +328,7 @@ export const gallery: GalleryItem[] = [
     "alt": "The view from the Columbus Monument",
     "w": 1400,
     "h": 1269,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/columbus-monument-long-island"
   },
   {
@@ -337,7 +337,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Steps down from the Columbus Monument to the flats",
     "w": 1400,
     "h": 1050,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/columbus-monument-long-island"
   },
   {
@@ -346,7 +346,7 @@ export const gallery: GalleryItem[] = [
     "alt": "The Columbus Monument plaque, dedicated to the Lucayans and the arrival of Columbus on 17 October 1492",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/columbus-monument-long-island"
   },
   {
@@ -355,7 +355,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Dean's Blue Hole, with the freediving platform",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/deans-blue-hole"
   },
   {
@@ -364,7 +364,7 @@ export const gallery: GalleryItem[] = [
     "alt": "The shrimp pond, Long Island",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -372,7 +372,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A cave mouth in the limestone above the sea",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -380,7 +380,7 @@ export const gallery: GalleryItem[] = [
     "alt": "\"Cartwright memories\" hut",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -388,7 +388,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Sunset over a Long Island beach",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -396,7 +396,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Sunburst over the water at dusk",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -404,7 +404,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A quiet beach, with a dog out for a swim",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -412,7 +412,7 @@ export const gallery: GalleryItem[] = [
     "alt": "An oceanfront pool under a big sky",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -420,7 +420,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Fish in clear water off the ironshore",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -428,7 +428,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Clear shallows on Long Island",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -436,7 +436,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A small wave on the shore",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -444,7 +444,7 @@ export const gallery: GalleryItem[] = [
     "alt": "An old stone house, overgrown",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -452,7 +452,7 @@ export const gallery: GalleryItem[] = [
     "alt": "The road into Deals",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -460,7 +460,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Deals sign on a bend in the road",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -468,7 +468,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Bougainvillea in full bloom",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -476,7 +476,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Royal poincianas in bloom, and a goat",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -484,7 +484,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Sheep in the shade",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "long-island",
@@ -492,7 +492,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A goat resting in the shade",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "exuma",
@@ -500,7 +500,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Boats on a sandbar in the Exuma shallows",
     "w": 1313,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "exuma",
@@ -508,7 +508,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Looking out to the sandbar",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "exuma",
@@ -516,7 +516,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A shipwreck in the shallows off a white beach",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "exuma",
@@ -524,7 +524,7 @@ export const gallery: GalleryItem[] = [
     "alt": "The wreck from the beach",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "exuma",
@@ -532,7 +532,7 @@ export const gallery: GalleryItem[] = [
     "alt": "The EXUMA letters by the sea",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "exuma",
@@ -540,7 +540,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Clear water below a rocky shore",
     "w": 1050,
     "h": 1400,
-    "credit": "Photo: Bahamas Search"
+    "credit": "Photo: Potcake"
   },
   {
     "island": "exuma",
@@ -548,7 +548,7 @@ export const gallery: GalleryItem[] = [
     "alt": "Exuma International Airport",
     "w": 1239,
     "h": 887,
-    "credit": "Photo: Bahamas Search",
+    "credit": "Photo: Potcake",
     "href": "/business/exuma-international-airport"
   },
   {
@@ -557,7 +557,7 @@ export const gallery: GalleryItem[] = [
     "alt": "A swimming pig, on canvas",
     "w": 1240,
     "h": 1250,
-    "credit": "Print on display at a car rental office near Exuma International Airport. Photo: Bahamas Search"
+    "credit": "Print on display at a car rental office near Exuma International Airport. Photo: Potcake"
   }
 ];
 

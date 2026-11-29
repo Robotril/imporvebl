@@ -1,37 +1,36 @@
 @import "tailwindcss";
 
 /*
-  Bahamas Search design tokens.
-  The motif: the curved edge where the deep Tongue of the Ocean meets the
-  turquoise shallows of the Great Bahama Bank. It appears as one large curved
-  corner (--bank) on photographs, the hero field and the footer, and as a
-  quarter-circle bullet at text size. Everything else is square.
-  Colours: ocean ground for the hero and footer, sand ground for reading,
-  turquoise for the action, flag gold for paid placements only.
+  Potcake design tokens ("Black, white, one flash of gold").
+  Brand guide: docs/brand/README.md. Paper ground for reading, black for text,
+  buttons and dark bands, Junkanoo Gold used sparingly (primary action on dark
+  bands, paid placements), Lagoon only as a rare accent. Display type is
+  Bricolage Grotesque ExtraBold; text is DM Sans.
 */
 
 @theme {
   /* Daylight palette: readable in Bahamian sun. Deep ocean stays dark for the
      footer and feature bands; everything people read sits on white. */
-  --color-ocean: #04121e; /* dark bands and footer */
-  --color-ocean-2: #0a2538;
-  --color-ocean-3: #123a57;
-  --color-bank: #19c3b0; /* action fills (dark text on top) */
-  --color-bank-2: #0f766e; /* accent text */
-  --color-bank-ink: #0f766e; /* links and accent text on white */
-  --color-sand: #ffffff; /* page ground */
-  --color-sand-2: #f2f6f8; /* raised surface */
-  --color-sand-3: #dfe7ec; /* hover / pressed surface, field borders */
+  --color-ocean: #0a0a0a; /* dark bands and footer */
+  --color-ocean-2: #161616;
+  --color-ocean-3: #3a3a3a;
+  --color-bank: #ffc20e; /* action fills (dark text on top) */
+  --color-bank-2: #00788a; /* accent text */
+  --color-bank-ink: #00788a; /* links and accent text on white */
+  --color-sand: #f2f1ed; /* page ground */
+  --color-sand-2: #e9e7e1; /* raised surface */
+  --color-sand-3: #d8d5cc; /* hover / pressed surface, field borders */
   --color-paper: #ffffff; /* cards, fields */
-  --color-ink: #0f1c26; /* text */
-  --color-muted: #55656f;
-  --color-gold: #f2b52c; /* paid placements only */
+  --color-ink: #0a0a0a; /* text */
+  --color-muted: #4a4a4a;
+  --color-gold: #ffc20e; /* paid placements only */
   --color-gold-2: #fff5d9;
   --color-coral: #c2410c;
   --color-sample: #6d28d9;
-  --color-glow: #d6f3ef;
+  --color-glow: #fff3c4;
 
-  --font-sans: "Switzer", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Bricolage Grotesque", "DM Sans", ui-sans-serif, system-ui, sans-serif;
 
   --text-small: clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem);
   --text-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
@@ -44,21 +43,27 @@
 }
 
 @font-face {
-  font-family: "Switzer";
-  src: url("./fonts/Switzer-400.woff2") format("woff2");
+  font-family: "DM Sans";
+  src: url("./fonts/DMSans-400.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
-  font-family: "Switzer";
-  src: url("./fonts/Switzer-500.woff2") format("woff2");
+  font-family: "DM Sans";
+  src: url("./fonts/DMSans-500.woff2") format("woff2");
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
-  font-family: "Switzer";
-  src: url("./fonts/Switzer-600.woff2") format("woff2");
-  font-weight: 600;
+  font-family: "DM Sans";
+  src: url("./fonts/DMSans-700.woff2") format("woff2");
+  font-weight: 600 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./fonts/Bricolage-800.woff2") format("woff2");
+  font-weight: 700 800;
   font-display: swap;
 }
 
@@ -84,11 +89,17 @@ body {
 }
 
 h1,
-h2,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  text-wrap: balance;
+}
 h3,
 h4 {
-  font-weight: 600;
-  letter-spacing: -0.035em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
   line-height: 1;
   text-wrap: balance;
 }
@@ -103,7 +114,7 @@ p {
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-bank);
+  outline: 3px solid var(--color-ink);
   outline-offset: 2px;
 }
 
@@ -156,14 +167,14 @@ p {
   color: var(--color-ocean);
 }
 .btn-primary:hover {
-  background: #14a896;
+  background: #ffd24d;
 }
 .btn-dark {
   background: var(--color-ink);
   color: #ffffff;
 }
 .btn-dark:hover {
-  background: var(--color-bank-ink);
+  background: #3a3a3a;
   color: #ffffff;
 }
 .btn-quiet {
@@ -602,13 +613,13 @@ kbd {
 .bg-ocean,
 .bg-ocean-2,
 .bg-ocean-3 {
-  --color-ink: #eef3f1;
-  --color-muted: #9fb6c3;
-  --color-bank-2: #a6f3ea;
-  --color-bank-ink: #5fe6d6;
-  --color-sand-2: #0b2131;
-  --color-sand-3: #12304a;
-  --color-paper: #0c2335;
+  --color-ink: #ffffff;
+  --color-muted: #c9c9c9;
+  --color-bank-2: #ffc20e;
+  --color-bank-ink: #ffc20e;
+  --color-sand-2: #1c1c1c;
+  --color-sand-3: #3a3a3a;
+  --color-paper: #161616;
   color-scheme: dark;
 }
 /* Netlify's preview badge sits over content on small screens. */

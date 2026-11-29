@@ -1,4 +1,4 @@
-// The Bahamas Search engine.
+// The Potcake engine.
 //
 //   Layer 1  exact      names, categories, services, places, descriptions (BM25 over fields)
 //   Layer 2  fuzzy      spelling correction against the lexicon and the index vocabulary

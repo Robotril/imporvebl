@@ -12,7 +12,7 @@ export default function IslandGallery({ items, island }: { items: GalleryItem[];
         <h2 id="photos-h" className="text-[clamp(30px,3vw,48px)] leading-[1]">
           What {island} looks like
         </h2>
-        <p className="mt-3 max-w-[60ch] text-[17px] text-muted">Photos taken around {island} by Bahamas Search. Tap one tied to a listing to open it.</p>
+        <p className="mt-3 max-w-[60ch] text-[17px] text-muted">Photos taken around {island} by Potcake. Tap one tied to a listing to open it.</p>
         <ul className="mt-8 columns-2 gap-3 md:columns-3 lg:columns-4 [&>li]:mb-3">
           {items.map((g) => {
             const media = g.video ? (

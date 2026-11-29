@@ -29,14 +29,11 @@ export default async function Home() {
       <main id="main">
         {/* ── The box ─────────────────────────────────────────── */}
         <section className="frame flex min-h-[calc(100svh-72px-96px)] flex-col items-center justify-center pb-16 pt-6 text-center md:min-h-[calc(100svh-72px-140px)]">
-          <h1 className="flex items-center gap-3 text-[clamp(2.4rem,1.4rem+3.4vw,4.4rem)] font-semibold leading-none tracking-[-0.045em]">
-            <svg viewBox="0 0 28 28" className="h-[0.9em] w-[0.9em]" aria-hidden>
-              <rect width="28" height="28" fill="#0a2538" />
-              <path d="M12 0h16v16A16 16 0 0 0 12 0Z" fill="#19c3b0" />
-            </svg>
-            Bahamas Search
-          </h1>
-          <p className="mt-4 text-[clamp(16px,1.2vw,19px)] text-muted">Every business, place and service across the islands.</p>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/potcake-mark.svg" alt="" width={120} height={120} className="h-[clamp(84px,9vw,128px)] w-auto" />
+          <h1 className="mt-4 text-[clamp(3rem,1.6rem+4.6vw,5.75rem)] leading-none tracking-[-0.045em]">Potcake</h1>
+          <p className="mt-3 text-[clamp(17px,1.3vw,21px)] font-medium uppercase tracking-[0.2em] text-muted">Fetch the islands.</p>
+          <p className="mt-3 text-[clamp(16px,1.2vw,19px)] text-muted">Every business, place and service across The Bahamas. Local first.</p>
 
           <div className="mt-8 w-full max-w-[760px] text-left">
             <SearchBox size="xl" examples={INTENTS} />

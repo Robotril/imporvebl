@@ -75,7 +75,7 @@ export default function BahamasMap({ pins = [], focusIsland, activeId, onHover, 
   // Night chart: land as lit shallows on a deep sea. "dark" is the deeper variant for cards.
   const land = tone === "dark" ? "#1f6f78" : "#1b5466";
   const landFocus = "#1f7a80";
-  const sea = tone === "dark" ? "#020c15" : "#0a1f30";
+  const sea = tone === "dark" ? "#0a0a0a" : "#161616";
   const pinColor = "#ffcb5c";
   const pinR = 16; // viewBox units; the map renders ~300–700px wide
 
@@ -84,7 +84,7 @@ export default function BahamasMap({ pins = [], focusIsland, activeId, onHover, 
       {islands.map((isl) => {
         const focus = isl.id === focusIsland || isl.id === hoverIsland;
         const shape = isl.shape.map((ring, i) => (
-          <polygon key={i} points={ring.map(([lng, lat]) => `${x(lng).toFixed(1)},${y(lat).toFixed(1)}`).join(" ")} fill={focus ? landFocus : land} stroke={focus ? "#46e0cf" : land} strokeWidth={Math.max(2, 3 * scale)} strokeLinejoin="round" style={{ transition: "fill 200ms" }} />
+          <polygon key={i} points={ring.map(([lng, lat]) => `${x(lng).toFixed(1)},${y(lat).toFixed(1)}`).join(" ")} fill={focus ? landFocus : land} stroke={focus ? "#00b4c8" : land} strokeWidth={Math.max(2, 3 * scale)} strokeLinejoin="round" style={{ transition: "fill 200ms" }} />
         ));
         const cx = x(isl.lng);
         const cy = y(isl.lat);

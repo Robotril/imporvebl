@@ -145,7 +145,7 @@ export const guides: Guide[] = [
     body: [
       "Most businesses need a business licence, and many need National Insurance registration as employers. Requirements depend on the activity and island; confirm with the official government portal.",
       "Register a business name with the Registrar General's Department. A lawyer or accountant can advise on company formation and VAT registration thresholds.",
-      "Listing your business on Bahamas Search is free and does not require a website.",
+      "Listing your business on Potcake is free and does not require a website.",
     ],
     islandIds: ["*"],
     categoryIds: ["government", "lawyers", "banks"],

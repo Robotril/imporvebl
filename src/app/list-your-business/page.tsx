@@ -4,7 +4,7 @@ import SiteFooter from "@/components/SiteFooter";
 import PlanPicker from "@/components/PlanPicker";
 import { ListingForm } from "@/components/forms";
 
-export const metadata: Metadata = { title: "List your business, free", description: "Add your business to Bahamas Search for free, with or without a website. Upgrade to Featured or Premium for labelled placements, photos, offers and analytics.", alternates: { canonical: "/list-your-business" } };
+export const metadata: Metadata = { title: "List your business, free", description: "Add your business to Potcake for free, with or without a website. Upgrade to Featured or Premium for labelled placements, photos, offers and analytics.", alternates: { canonical: "/list-your-business" } };
 
 export default function ListYourBusiness() {
   return (

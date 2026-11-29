@@ -65,14 +65,14 @@ function GlyphArt({ g }: { g: Glyph }) {
       return (
         <g>
           <path d="M-6 6 L2 -14 L10 6z" fill="#9fb7c6" />
-          <path d="M-18 8 q6 -5 12 0 t12 0 t12 0" stroke="#46e0cf" strokeWidth="2" fill="none" strokeLinecap="round" />
+          <path d="M-18 8 q6 -5 12 0 t12 0 t12 0" stroke="#00b4c8" strokeWidth="2" fill="none" strokeLinecap="round" />
         </g>
       );
     case "dolphin":
       return (
         <g>
           <path d="M-16 8 C-8 -10 10 -12 17 -2 C11 -5 4 -4 -1 0 L3 6 L-4 2 C-8 6 -11 9 -16 8z" fill="#8fd0ff" />
-          <path d="M-18 12 q6 -4 12 0 t12 0" stroke="#46e0cf" strokeWidth="1.8" fill="none" strokeLinecap="round" />
+          <path d="M-18 12 q6 -4 12 0 t12 0" stroke="#00b4c8" strokeWidth="1.8" fill="none" strokeLinecap="round" />
         </g>
       );
     case "turtle":
@@ -88,7 +88,7 @@ function GlyphArt({ g }: { g: Glyph }) {
       return (
         <g>
           <path d="M0 8 C0 0 -2 -4 -12 -8 C-6 -10 -2 -8 0 -4 C2 -8 6 -10 12 -8 C2 -4 0 0 0 8z" fill="#7fa9c9" />
-          <path d="M-16 10 q8 -5 16 0 t16 0" stroke="#46e0cf" strokeWidth="1.8" fill="none" strokeLinecap="round" />
+          <path d="M-16 10 q8 -5 16 0 t16 0" stroke="#00b4c8" strokeWidth="1.8" fill="none" strokeLinecap="round" />
         </g>
       );
     case "bonefish":
@@ -120,19 +120,19 @@ export default function ExploreChart({ counts }: { counts: Record<string, number
 
   return (
     <div className="grid gap-6 lg:grid-cols-12">
-      <div className="relative overflow-hidden bg-[#020c15] lg:col-span-9" onMouseLeave={() => setFocus(null)}>
+      <div className="relative overflow-hidden bg-[#0a0a0a] lg:col-span-9" onMouseLeave={() => setFocus(null)}>
         <div aria-hidden className="pointer-events-none absolute left-1/2 top-1/2 aspect-square w-[130%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full">
           <div className="sonar-sweep absolute inset-0 rounded-full" />
         </div>
         <svg viewBox={`0 0 ${W} ${H}`} className="relative block h-auto w-full" role="group" aria-label="Interactive chart of The Bahamas with seas, channels and wildlife">
           <defs>
             <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
-              <path d="M0 0 L10 5 L0 10z" fill="#46e0cf" fillOpacity="0.5" />
+              <path d="M0 0 L10 5 L0 10z" fill="#00b4c8" fillOpacity="0.5" />
             </marker>
           </defs>
 
           {/* grid */}
-          <g stroke="#46e0cf" strokeOpacity="0.08">
+          <g stroke="#00b4c8" strokeOpacity="0.08">
             {[21, 22, 23, 24, 25, 26, 27].map((l) => (
               <line key={l} x1="0" x2={W} y1={y(l)} y2={y(l)} />
             ))}
@@ -154,7 +154,7 @@ export default function ExploreChart({ counts }: { counts: Record<string, number
           </g>
 
           {/* the Gulf Stream, flowing north up the Straits of Florida */}
-          <path d={gulf} stroke="#46e0cf" strokeOpacity="0.35" strokeWidth="2" strokeDasharray="2 10" strokeLinecap="round" fill="none" markerEnd="url(#arrow)" />
+          <path d={gulf} stroke="#00b4c8" strokeOpacity="0.35" strokeWidth="2" strokeDasharray="2 10" strokeLinecap="round" fill="none" markerEnd="url(#arrow)" />
           <text x={x(-79.95)} y={y(26.6)} fill="#a6f3ea" fillOpacity="0.5" fontSize="12" fontStyle="italic" transform={`rotate(-84 ${x(-79.95)} ${y(26.6)})`}>
             Gulf Stream
           </text>
@@ -174,7 +174,7 @@ export default function ExploreChart({ counts }: { counts: Record<string, number
           ))}
 
           {/* banks */}
-          <g strokeLinejoin="round" fill="none" stroke="#46e0cf">
+          <g strokeLinejoin="round" fill="none" stroke="#00b4c8">
             {[40, 22, 9].map((w, n) => (
               <g key={w} strokeWidth={w} strokeOpacity={[0.05, 0.09, 0.17][n]}>
                 {islands.flatMap((i) => i.shape.map((r, m) => <polygon key={`${i.id}${m}`} points={pts(r)} />))}
@@ -217,7 +217,7 @@ export default function ExploreChart({ counts }: { counts: Record<string, number
                 className="creature"
               >
                 <g transform={`translate(${x(c.lng).toFixed(1)},${y(c.lat).toFixed(1)})`}>
-                  <circle r="24" fill="#020c15" fillOpacity="0.55" stroke="#46e0cf" strokeOpacity={on ? 0.9 : 0.25} />
+                  <circle r="24" fill="#0a0a0a" fillOpacity="0.55" stroke="#00b4c8" strokeOpacity={on ? 0.9 : 0.25} />
                   <g className="bob" style={{ ["--d" as string]: `${(n * 0.43) % 3}s` }}>
                     <GlyphArt g={c.glyph} />
                   </g>

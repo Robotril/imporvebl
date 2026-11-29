@@ -126,7 +126,7 @@ export default function SearchBox({
       }}
     >
       <div className={`flex w-full flex-col gap-2 sm:flex-row sm:gap-0 ${dark ? "" : ""}`}>
-        <div className={`relative flex w-full flex-none items-center bg-paper ring-1 ring-sand-3 focus-within:ring-2 focus-within:ring-bank-ink sm:flex-1 ${h}`}>
+        <div className={`relative flex w-full flex-none items-center bg-paper ring-1 ring-ink focus-within:ring-2 focus-within:ring-ink sm:flex-1 ${h}`}>
           <svg aria-hidden viewBox="0 0 24 24" className="ml-4 h-5 w-5 flex-none text-muted" fill="none" stroke="currentColor" strokeWidth="2">
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" />
@@ -204,7 +204,7 @@ export default function SearchBox({
               </option>
             ))}
           </select>
-          <button type="submit" className={`btn btn-primary ${size === "xl" ? "sm:h-auto sm:min-h-0 sm:px-10 md:text-xl" : size === "lg" ? "sm:h-auto sm:min-h-0 sm:px-8 md:text-lg" : "sm:px-6"} sm:rounded-none`} disabled={pending}>
+          <button type="submit" className={`btn btn-dark ${size === "xl" ? "sm:h-auto sm:min-h-0 sm:px-10 md:text-xl" : size === "lg" ? "sm:h-auto sm:min-h-0 sm:px-8 md:text-lg" : "sm:px-6"} sm:rounded-none`} disabled={pending}>
             {pending ? "Searching…" : "Search"}
           </button>
         </div>

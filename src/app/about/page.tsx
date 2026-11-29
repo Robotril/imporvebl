@@ -3,7 +3,7 @@ import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 
-export const metadata: Metadata = { title: "How Bahamas Search works", description: "How results are ranked, how sponsored placements work, where listings come from and how reviews are moderated.", alternates: { canonical: "/about" } };
+export const metadata: Metadata = { title: "How Potcake works", description: "How results are ranked, how sponsored placements work, where listings come from and how reviews are moderated.", alternates: { canonical: "/about" } };
 
 const SECTIONS = [
   {
@@ -51,7 +51,7 @@ export default function About() {
       <SiteHeader />
       <main id="main" className="frame pb-24 pt-10">
         <div className="grid gap-8 lg:grid-cols-12">
-          <h1 className="text-[clamp(44px,5.6vw,92px)] leading-[0.95] lg:col-span-7">How Bahamas Search works</h1>
+          <h1 className="text-[clamp(44px,5.6vw,92px)] leading-[0.95] lg:col-span-7">How Potcake works</h1>
           <nav aria-label="On this page" className="flex flex-col gap-2 text-[17px] lg:col-span-4 lg:col-start-9 lg:self-end">
             {SECTIONS.map((s) => (
               <a key={s.id} href={`#${s.id}`} className="flex items-baseline gap-3 hover:text-bank-ink">

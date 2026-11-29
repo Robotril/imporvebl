@@ -97,7 +97,7 @@ export default function CommandPalette() {
   return (
     <dialog
       ref={ref}
-      aria-label="Search Bahamas Search"
+      aria-label="Search Potcake"
       className="palette m-0 mx-auto mt-[12vh] w-[min(680px,calc(100vw-32px))] bg-transparent p-0 text-ink backdrop:bg-[rgb(2_12_21/0.72)]"
       onClick={(e) => {
         if (e.target === ref.current) close();

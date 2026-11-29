@@ -9,7 +9,7 @@ from PIL import Image, ImageFilter
 ROOT = "/home/user/imporvebl"
 SRC = f"{ROOT}/docs/photos"
 OUT = f"{ROOT}/public/photos/gallery"
-BS = "Photo: Bahamas Search"
+BS = "Photo: Potcake"
 N, EL, LI, EX = "nassau-paradise-island", "eleuthera-harbour-island", "long-island", "exuma"
 FOLDER = {N: "nassau", EL: "eleuthera", LI: "long-island", EX: "exuma"}
 
@@ -29,8 +29,8 @@ G = [
     (N, "reef-shark-open-water-fin.jpg", "Diving with reef sharks with Stuart Cove's", (0, 0, 0.8, 0.88), 0, [], "stuart-coves-dive-bahamas", None),
     (N, "harbour-patrol-vessel-dive-boat.jpg", "Heading out from port on a Stuart Cove's dive boat", None, 0, [], "stuart-coves-dive-bahamas", None),
     (N, "boat-wake-anchored-yachts.jpg", "The boat's wake heading out to sea, with yachts anchored offshore", (0.08, 0, 1, 1), 0, [], "stuart-coves-dive-bahamas", None),
-    (N, "art-installation-acrylic-reef.jpg", "Acrylic coral reef installation at the National Art Gallery of The Bahamas", None, 0, [], "national-art-gallery-of-the-bahamas", "Artwork on display at the National Art Gallery of The Bahamas. Photo: Bahamas Search"),
-    (N, "artwork-maxwell-taylor-down-and-out.jpg", "Maxwell Taylor, \"Down and Out (It's Better in the Bahamas)\", 1987, at the National Art Gallery of The Bahamas", None, 0, [], "national-art-gallery-of-the-bahamas", "Artwork by Maxwell Taylor, National Art Gallery of The Bahamas. Photo: Bahamas Search"),
+    (N, "art-installation-acrylic-reef.jpg", "Acrylic coral reef installation at the National Art Gallery of The Bahamas", None, 0, [], "national-art-gallery-of-the-bahamas", "Artwork on display at the National Art Gallery of The Bahamas. Photo: Potcake"),
+    (N, "artwork-maxwell-taylor-down-and-out.jpg", "Maxwell Taylor, \"Down and Out (It's Better in the Bahamas)\", 1987, at the National Art Gallery of The Bahamas", None, 0, [], "national-art-gallery-of-the-bahamas", "Artwork by Maxwell Taylor, National Art Gallery of The Bahamas. Photo: Potcake"),
     (N, "sushi-rolls-1.jpg", "Soft-shell crab roll and sushi at Zen Asian Fusion", (0.05, 0.18, 0.95, 0.95), 0, [], "zen-asian-fusion", None),
     (N, "sushi-rolls-2.jpg", "Seared jalapeño roll and yellowtail nigiri at Zen Asian Fusion", (0.05, 0.1, 0.95, 0.95), 0, [], "zen-asian-fusion", None),
     (N, "sushi-roll-tobiko.jpg", "Tobiko crab roll at Zen Asian Fusion", (0.25, 0.1, 1, 1), 0, [], "zen-asian-fusion", None),
@@ -81,7 +81,7 @@ G = [
     (EX, "exuma-letters-sign.jpg", "The EXUMA letters by the sea", None, 0, [], None, None),
     (EX, "cliff-dock-clear-water.jpg", "Clear water below a rocky shore", None, 0, [], None, None),
     (EX, "exuma-international-airport-sign.jpg", "Exuma International Airport", (0, 0.34, 0.82, 0.78), 0, [], "exuma-international-airport", None),
-    (EX, "swimming-pig-canvas-print.jpg", "A swimming pig, on canvas", (0.15, 0.08, 0.97, 0.7), 0, [], None, "Print on display at a car rental office near Exuma International Airport. Photo: Bahamas Search"),
+    (EX, "swimming-pig-canvas-print.jpg", "A swimming pig, on canvas", (0.15, 0.08, 0.97, 0.7), 0, [], None, "Print on display at a car rental office near Exuma International Airport. Photo: Potcake"),
 ]
 
 shutil.rmtree(OUT, ignore_errors=True)

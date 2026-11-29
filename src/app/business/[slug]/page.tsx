@@ -133,7 +133,7 @@ export default async function BusinessPage({ params }: P) {
 
             <p className="mt-8 max-w-[62ch] text-[19px] leading-[1.55]">{l.longDescription ?? l.description}</p>
             {l.longDescription && (
-              <p className="mt-3 max-w-[62ch] text-small text-muted">Summary written by Bahamas Search with AI help, using only the public information we hold for this listing. It isn't a review.</p>
+              <p className="mt-3 max-w-[62ch] text-small text-muted">Summary written by Potcake with AI help, using only the public information we hold for this listing. It isn't a review.</p>
             )}
             {l.source && <p className="mt-1 max-w-[62ch] text-small text-muted">Source: {l.source}</p>}
 
@@ -289,7 +289,7 @@ export default async function BusinessPage({ params }: P) {
               </h2>
               {rating.count > 0 ? (
                 <p className="mt-3 text-[17px]">
-                  {rating.rating?.toFixed(1)} out of 5 from {rating.count} reviews{sample ? " (sample figures)" : ""}. {reviews.length > 0 ? `${reviews.length} written on Bahamas Search.` : ""}
+                  {rating.rating?.toFixed(1)} out of 5 from {rating.count} reviews{sample ? " (sample figures)" : ""}. {reviews.length > 0 ? `${reviews.length} written on Potcake.` : ""}
                 </p>
               ) : (
                 <p className="mt-3 text-[17px]">No reviews yet. Been here? Your review is the first thing the next person will read, so tell them what it was really like.</p>
@@ -332,7 +332,7 @@ export default async function BusinessPage({ params }: P) {
             </div>
           </section>
         )}
-        <p className="sr-only">{allListings().length} listings on Bahamas Search.</p>
+        <p className="sr-only">{allListings().length} listings on Potcake.</p>
       </main>
       <SiteFooter />
     </>

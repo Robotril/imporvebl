@@ -11,13 +11,12 @@ export const NAV = [
 ];
 
 export function Wordmark({ tone = "dark" }: { tone?: "dark" | "light" }) {
+  // Lockup: the mark plus the wordmark in Bricolage. Never below 120px wide.
   return (
-    <Link href="/" className={`flex items-center gap-2.5 text-[19px] font-semibold tracking-[-0.03em] ${tone === "dark" ? "text-ink" : "text-ink"}`} aria-label="Bahamas Search, home">
-      <svg viewBox="0 0 28 28" className="h-7 w-7" aria-hidden>
-        <rect width="28" height="28" fill="#0a2538" />
-        <path d="M12 0h16v16A16 16 0 0 0 12 0Z" fill="#19c3b0" />
-      </svg>
-      Bahamas Search
+    <Link href="/" className="flex min-w-[120px] items-center gap-2 text-ink" aria-label="Potcake, home">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={tone === "dark" ? "/brand/potcake-mark-reversed.svg" : "/brand/potcake-mark.svg"} alt="" width={36} height={36} className="h-9 w-9" />
+      <span className="font-display text-[24px] font-extrabold leading-none tracking-[-0.04em]">Potcake</span>
     </Link>
   );
 }

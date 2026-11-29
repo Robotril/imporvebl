@@ -33,7 +33,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
           <div className="frame grid gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <h1 className="text-[clamp(48px,6vw,104px)] leading-[0.92]">Ask The Bahamas</h1>
-              <p className="mt-6 max-w-md text-lead">Describe your trip or what you need, the way you'd ask a friend. Every answer comes from listings and guides on Bahamas Search.</p>
+              <p className="mt-6 max-w-md text-lead">Describe your trip or what you need, the way you'd ask a friend. Every answer comes from listings and guides on Potcake.</p>
             </div>
             <form action="/ask" method="get" className="lg:col-span-7">
               <label htmlFor="ask-q" className="sr-only">
@@ -90,7 +90,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
                 </div>
               ))}
             </div>
-            <p className="mt-14 bg-sand-2 px-5 py-4 text-[16px]">Suggestions come only from listings and guides indexed on Bahamas Search, ranked the same way as search. Sponsored placements are never included here.</p>
+            <p className="mt-14 bg-sand-2 px-5 py-4 text-[16px]">Suggestions come only from listings and guides indexed on Potcake, ranked the same way as search. Sponsored placements are never included here.</p>
           </section>
         )}
       </main>

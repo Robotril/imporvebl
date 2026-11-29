@@ -91,12 +91,12 @@ const raw: P[] = [
   { id: "pl-inagua-np", kind: "place", name: "Inagua National Park", categoryId: "parks", island: "inagua", settlement: "Matthew Town", lat: 21.1, lng: -73.4, description: "Wetlands and salt ponds home to one of the largest breeding colonies of West Indian flamingos. Visits are arranged through the Bahamas National Trust.", tags: ["nature", "flamingos", "birding"] },
 ];
 
-// Photographs of the places themselves: our own (Bahamas Search) or openly licensed (see photos.ts).
+// Photographs of the places themselves: our own (Potcake) or openly licensed (see photos.ts).
 const PLACE_PHOTOS: Record<string, [string, string]> = {
   "pl-pink-sands": ["/photos/pink-sands.jpg", "Photo: Mike's Birds, CC BY-SA 2.0, via Wikimedia Commons"],
-  "pl-deans": ["/photos/bs-deans-blue-hole.jpg", "Photo: Bahamas Search"],
-  "pl-columbus-li": ["/photos/bs-columbus-monument-view.jpg", "Photo: Bahamas Search (view from the monument)"],
-  "pl-ggt": ["/photos/bs-exuma-airport.jpg", "Photo: Bahamas Search"],
+  "pl-deans": ["/photos/bs-deans-blue-hole.jpg", "Photo: Potcake"],
+  "pl-columbus-li": ["/photos/bs-columbus-monument-view.jpg", "Photo: Potcake (view from the monument)"],
+  "pl-ggt": ["/photos/bs-exuma-airport.jpg", "Photo: Potcake"],
   "pl-pig-beach": ["/photos/big-major-cay-pigs.jpg", "Photo: cdorobek, CC BY 2.0, via Wikimedia Commons"],
   "pl-cable-beach": ["/photos/cable-beach-1988.jpg", "Photo (1988): Rüdiger Stehn, CC BY-SA 2.0, via Wikimedia Commons"],
 };
