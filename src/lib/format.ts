@@ -31,5 +31,6 @@ export function telHref(phone: string) {
 export const DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
 export function siteUrl() {
-  return process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  // Netlify sets URL to the site's current primary address, so a rename is picked up automatically.
+  return process.env.URL || process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 }
