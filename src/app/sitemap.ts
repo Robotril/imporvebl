@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   await loadStore();
   const base = siteUrl();
-  const fixed = ["", "/islands", "/businesses", "/events", "/deals", "/list-your-business", "/about"].map((p) => ({ url: `${base}${p}`, changeFrequency: "weekly" as const, priority: p === "" ? 1 : 0.7 }));
+  const fixed = ["", "/islands", "/businesses", "/events", "/list-your-business", "/about"].map((p) => ({ url: `${base}${p}`, changeFrequency: "weekly" as const, priority: p === "" ? 1 : 0.7 }));
   return [
     ...fixed,
     ...islands.map((i) => ({ url: `${base}/islands/${i.id}`, changeFrequency: "weekly" as const, priority: 0.8 })),

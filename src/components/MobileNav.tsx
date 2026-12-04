@@ -9,7 +9,6 @@ const NAV = [
   { href: "/businesses", label: "Businesses" },
   { href: "/search?q=things+to+do", label: "Things to Do" },
   { href: "/events", label: "Events" },
-  { href: "/deals", label: "Deals" },
   { href: "/ask", label: "Ask The Bahamas" },
   { href: "/list-your-business", label: "List Your Business" },
 ];

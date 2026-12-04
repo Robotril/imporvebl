@@ -15,7 +15,7 @@ export const PLANS = [
     price: 49,
     period: "per month",
     summary: "Stand out in a labelled placement above the results for your category and island.",
-    includes: ["Everything in Free", "Sponsored placement for your category and island, always labelled", "Logo and photos", "Expanded description and social links", "A promotional offer on the Deals page"],
+    includes: ["Everything in Free", "Sponsored placement for your category and island, always labelled", "Logo and photos", "Expanded description and social links", "A promotional offer shown on your listing"],
   },
   {
     id: "premium",
