@@ -313,6 +313,22 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/pineapple-plant.jpg",
+    "alt": "A pineapple ripening in a New Providence yard",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/lily-pond-garden.jpg",
+    "alt": "Water lilies in a small garden pond",
+    "w": 1313,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/island-queen-coconut-water.jpg",
     "alt": "Island Queen coconut water",
     "w": 1400,

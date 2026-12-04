@@ -1,0 +1,113 @@
+[
+ {
+  "match": {
+   "name": "Oku Sushi Bar",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/oku-sushi-board.jpg",
+   "photoCredit": "Photo: Potcake. A board of rolls.",
+   "longDescription": "Oku Sushi Bar is a restaurant in Downtown Nassau, Nassau & Paradise Island. Sushi bar on Marlborough Street, across from the British Colonial; takeout by phone. The address on record is Marlborough Street, across from the British Colonial, Nassau. Services listed include Dine-in and Takeout. Good to know: sushi, japanese, downtown. You can reach them by phone. Opening hours are shown below as published by the business; they haven't been confirmed by Potcake yet. Many island restaurants take cash and cards, but smaller spots may prefer cash. This listing was compiled from a public listing and hasn't been confirmed by the business yet. If it's yours, claim it to correct anything."
+  }
+ },
+ {
+  "match": {
+   "name": "Gourmet Seafood House",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/gourmet-seafood-house-seafood-boil.jpg",
+   "photoCredit": "Photo: Potcake. Seafood boil."
+  }
+ },
+ {
+  "match": {
+   "name": "British Colonial Nassau",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/british-colonial-pool-beach.jpg",
+   "photoCredit": "Photo: Potcake. The pools and beach, with the harbour beyond."
+  }
+ },
+ {
+  "match": {
+   "name": "Twisted Lime Restaurant & Sports Bar",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/twisted-lime-burger.jpg",
+   "photoCredit": "Photo: Potcake. Twisted Lime burger and fries."
+  }
+ },
+ {
+  "match": {
+   "name": "Acropolis Cafe",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/acropolis-lamb-chops.jpg",
+   "photoCredit": "Photo: Potcake. Lamb chops with Greek salad, takeout."
+  }
+ },
+ {
+  "match": {
+   "name": "Stuart Cove's Dive Bahamas",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/stuart-cove-reef-shark.jpg",
+   "photoCredit": "Photo: Potcake. Caribbean reef shark seen on a Stuart Cove's dive."
+  }
+ },
+ {
+  "match": {
+   "name": "Kyma Seafood Grill",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/kyma-spanakopita.jpg",
+   "photoCredit": "Photo: Potcake. Spanakopita on tzatziki."
+  }
+ },
+ {
+  "match": {
+   "name": "Zen Asian Fusion",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/zen-asian-fusion-sushi.jpg",
+   "photoCredit": "Photo: Potcake. Soft-shell crab roll and sushi rolls."
+  }
+ },
+ {
+  "match": {
+   "name": "Dean's Blue Hole",
+   "islandId": "long-island"
+  },
+  "patch": {
+   "photo": "/photos/bs-deans-blue-hole.jpg",
+   "photoCredit": "Photo: Potcake. The freediving platform on Dean's Blue Hole."
+  }
+ },
+ {
+  "match": {
+   "name": "Columbus Monument, Long Island",
+   "islandId": "long-island"
+  },
+  "patch": {
+   "photo": "/photos/bs-columbus-monument-view.jpg",
+   "photoCredit": "Photo: Potcake. The view from the monument."
+  }
+ },
+ {
+  "match": {
+   "name": "Exuma International Airport",
+   "islandId": "exuma"
+  },
+  "patch": {
+   "photo": "/photos/bs-exuma-airport.jpg",
+   "photoCredit": "Photo: Potcake."
+  }
+ }
+]

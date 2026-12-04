@@ -48,6 +48,8 @@ G = [
     (N, "british-colonial-pool-beach.jpg", "The pools and beach at the British Colonial, with the harbour beyond", (0, 0.12, 1, 0.88), 0, [], "british-colonial-nassau", None),
     (N, "british-colonial-garden.jpg", "The gardens at the British Colonial", None, 0, [], "british-colonial-nassau", None),
     (N, "pasta-alfredo-vegetables.jpg", "Ribbon pasta in cream sauce with vegetables, Nassau", (0.05, 0.15, 0.95, 0.85), 0, [], None, None),
+    (N, "pineapple-plant.jpg", "A pineapple ripening in a New Providence yard", None, 0, [], None, None),
+    (N, "lily-pond-garden.jpg", "Water lilies in a small garden pond", (0, 0, 1, 0.8), 0, [], None, None),
     (N, "island-queen-coconut-water.jpg", "Island Queen coconut water", None, 0, [], None, None),
     # ── Eleuthera ────────────────────────────────────────────
     (EL, "beach-deck-umbrellas.jpg", "Looking over the sea grass to a white beach, Eleuthera", None, 0, [], None, None),

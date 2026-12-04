@@ -36,3 +36,5 @@ Re-saved upright with no metadata (the originals had no GPS anyway). None are pu
 | reef-shark-open-water-fin.jpg | A reef shark in blue water with the diver's blue fin in the bottom-right | Diving pages | Same dive as the 2025-12-20 sharks. Crop out the fin and the date stamp. |
 | sea-turtle-still.jpg | Frame from the clip: a sea turtle swimming over sand and sea fans | Diving / snorkelling / nature pages | Taken from the video, with the date stamp cropped off. |
 | sea-turtle-clip.mp4 | 15-second clip of the turtle gliding over the reef (dive on 2025-12-21) | Diving / nature pages (short muted loop) | Web copy: 1280px wide, sound removed, date stamp cropped, 1.3 MB. The original is 16.8 MB. |
+| pineapple-plant.jpg | A pineapple ripening on its plant in a pot, in a New Providence yard | Nassau gallery (island life) | A home garden; no location given. |
+| lily-pond-garden.jpg | A small tiled garden pond with water lilies (one purple flower) and elephant-ear plants beside a wooden deck | Nassau gallery | The photographer's shoe and shadow at the bottom are cropped out. |
