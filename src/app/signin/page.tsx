@@ -12,7 +12,7 @@ export default async function SignIn({ searchParams }: { searchParams: Promise<{
       <SiteHeader />
       <main id="main" className="frame grid gap-12 pb-24 pt-10 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <h1 className="text-[clamp(44px,5vw,84px)] leading-[0.95]">Sign in</h1>
+          <h1 className="text-title leading-tight">Sign in</h1>
           <p className="mt-6 text-[18px]">Members write reviews. Business owners manage their listing and see their numbers. Administrators moderate and watch search quality.</p>
           <p className="mt-4 bg-gold-2 px-4 py-3 text-[16px]">Demonstration sign-in: no password is needed for members and owners. Connect Supabase Auth (or another provider) before launch; see the README.</p>
         </div>

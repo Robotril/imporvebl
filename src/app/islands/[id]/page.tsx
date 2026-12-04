@@ -65,14 +65,14 @@ export default async function IslandPage({ params }: P) {
         <section className="bg-ocean pb-16 text-ink">
           <div className="frame grid gap-10 pt-6 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-6">
-              <nav aria-label="Other islands" className="no-scrollbar -mx-[var(--gutter)] mb-10 flex gap-2 overflow-x-auto px-[var(--gutter)]">
+              <nav aria-label="Other islands" className="mb-8 flex flex-wrap gap-2">
                 {islands.map((x) => (
-                  <Link key={x.id} href={`/islands/${x.id}`} aria-current={x.id === i.id ? "page" : undefined} className={`flex-none px-3 py-2 text-[15px] transition-colors ${x.id === i.id ? "bg-bank text-ocean" : "bg-ocean-2 hover:bg-ocean-3"}`}>
+                  <Link key={x.id} href={`/islands/${x.id}`} aria-current={x.id === i.id ? "page" : undefined} className={`rounded-full px-3 py-1.5 text-[14px] transition-colors ${x.id === i.id ? "bg-white text-[#0a0a0a]" : "bg-ocean-2 hover:bg-ocean-3"}`}>
                     {x.short}
                   </Link>
                 ))}
               </nav>
-              <h1 className="text-[clamp(48px,6.4vw,110px)] leading-[0.92]">{i.name}</h1>
+              <h1 className="text-title leading-tight">{i.name}</h1>
               <p className="mt-6 max-w-[48ch] text-lead">{i.character}</p>
               <div className="mt-8 max-w-[640px]">
                 <SearchBox defaultIsland={i.id} size="md" placeholder={`Search ${i.short}`} />
@@ -88,8 +88,8 @@ export default async function IslandPage({ params }: P) {
                 </a>
               </nav>
             </div>
-            <div className="relative -mr-[var(--gutter)] aspect-[4/3] overflow-hidden bg-bank lg:col-span-6 bank">
-              {photo && <Image src={photo.src} alt={photo.alt} fill priority sizes="50vw" className="drift object-cover" />}
+            <div className="relative aspect-[4/3] overflow-hidden bg-ocean-2 lg:col-span-6">
+              {photo && <Image src={photo.src} alt={photo.alt} fill priority sizes="50vw" className="object-cover" />}
             </div>
           </div>
         </section>
@@ -124,7 +124,7 @@ export default async function IslandPage({ params }: P) {
             <section key={s.id} id={s.id} className={`scroll-mt-6 py-16 ${n % 2 === 0 ? "bg-sand-2" : ""}`} aria-labelledby={`${s.id}-h`}>
               <div className="frame grid gap-8 lg:grid-cols-12">
                 <div className="lg:col-span-4">
-                  <h2 id={`${s.id}-h`} className="text-[clamp(30px,3vw,48px)] leading-[1]">
+                  <h2 id={`${s.id}-h`} className="text-section leading-tight">
                     {s.title}
                   </h2>
                   <Link href={searchHref(s.q, { island: i.id })} className="link mt-4 inline-block text-[17px] font-medium">
@@ -186,7 +186,7 @@ export default async function IslandPage({ params }: P) {
           <section className="frame grid gap-12 py-20 lg:grid-cols-2" aria-label="Events and guides">
             {islEvents.length > 0 && (
               <div>
-                <h2 className="text-[clamp(30px,3vw,48px)]">Events on {i.short}</h2>
+                <h2 className="text-section">Events on {i.short}</h2>
                 <ul className="mt-6 space-y-5">
                   {islEvents.map((e) => (
                     <li key={e.id}>
@@ -203,7 +203,7 @@ export default async function IslandPage({ params }: P) {
             )}
             {islGuides.length > 0 && (
               <div>
-                <h2 className="text-[clamp(30px,3vw,48px)]">Guides</h2>
+                <h2 className="text-section">Guides</h2>
                 <ul className="mt-6 space-y-3">
                   {islGuides.map((g) => (
                     <li key={g.id}>

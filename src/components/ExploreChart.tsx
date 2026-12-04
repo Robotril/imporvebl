@@ -235,7 +235,7 @@ export default function ExploreChart({ counts }: { counts: Record<string, number
           {isl ? (
             <div key={isl.id} className="fade-in">
               <p className="text-small text-bank-2">Island group</p>
-              <h3 className="mt-1 text-[30px] leading-tight tracking-[-0.03em]">{isl.name}</h3>
+              <h3 className="mt-1 text-[30px] leading-tight">{isl.name}</h3>
               <p className="mt-3 text-[16px]">{isl.character}</p>
               <p className="mt-3 text-[15px] text-muted tabular">{counts[isl.id] ?? 0} listings · {isl.airports.length} airport{isl.airports.length === 1 ? "" : "s"}</p>
               <div className="mt-5 flex flex-wrap gap-2">
@@ -255,7 +255,7 @@ export default function ExploreChart({ counts }: { counts: Record<string, number
               <svg viewBox="-24 -24 48 48" className="h-16 w-16" aria-hidden>
                 <GlyphArt g={cr.glyph} />
               </svg>
-              <h3 className="mt-2 text-[28px] leading-tight tracking-[-0.03em]">{cr.name}</h3>
+              <h3 className="mt-2 text-[28px] leading-tight">{cr.name}</h3>
               <p className="mt-1 text-[15px] text-bank-2">{cr.where}</p>
               <p className="mt-3 text-[16px]">{cr.fact}</p>
               <Link href={`/search?q=${encodeURIComponent(cr.q)}`} className="btn btn-primary mt-5 min-h-[42px]">
@@ -264,7 +264,7 @@ export default function ExploreChart({ counts }: { counts: Record<string, number
             </div>
           ) : (
             <div>
-              <h3 className="text-[24px] leading-tight tracking-[-0.03em]">Point at anything</h3>
+              <h3 className="text-[24px] leading-tight">Point at anything</h3>
               <p className="mt-2 text-[16px] text-muted">Islands open their own page. Animals show where to see them.</p>
               <ul className="mt-5 grid grid-cols-2 gap-x-3 gap-y-3">
                 {creatures.map((c) => (

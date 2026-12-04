@@ -51,7 +51,7 @@ export default function About() {
       <SiteHeader />
       <main id="main" className="frame pb-24 pt-10">
         <div className="grid gap-8 lg:grid-cols-12">
-          <h1 className="text-[clamp(44px,5.6vw,92px)] leading-[0.95] lg:col-span-7">How Potcake works</h1>
+          <h1 className="text-title leading-tight lg:col-span-7">How Potcake works</h1>
           <nav aria-label="On this page" className="flex flex-col gap-2 text-[17px] lg:col-span-4 lg:col-start-9 lg:self-end">
             {SECTIONS.map((s) => (
               <a key={s.id} href={`#${s.id}`} className="flex items-baseline gap-3 hover:text-bank-ink">
@@ -63,7 +63,7 @@ export default function About() {
         </div>
         {SECTIONS.map((s, i) => (
           <section key={s.id} id={s.id} className={`mt-16 grid scroll-mt-6 gap-6 p-6 md:p-10 lg:grid-cols-12 ${i % 2 === 0 ? "bg-sand-2" : ""}`}>
-            <h2 className="text-[clamp(30px,3vw,48px)] leading-[1] lg:col-span-4">{s.title}</h2>
+            <h2 className="text-section leading-tight lg:col-span-4">{s.title}</h2>
             <div className="space-y-4 text-[18px] leading-[1.6] lg:col-span-7 lg:col-start-6">
               {s.body.map((p, j) => (
                 <p key={j}>{p}</p>

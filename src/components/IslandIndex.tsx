@@ -30,7 +30,7 @@ export default function IslandIndex({ rows }: { rows: IslandRow[] }) {
             >
               <span className="flex items-baseline gap-4">
                 <span className={`bank-bullet translate-y-[-0.1em] text-bank transition-opacity duration-200 ${i === active ? "opacity-100" : "opacity-0"}`} aria-hidden />
-                <span className="text-[clamp(32px,4.4vw,68px)] font-semibold leading-[1.02] tracking-[-0.045em]">{r.name}</span>
+                <span className="text-section font-semibold leading-[1.02]">{r.name}</span>
               </span>
               <span className="hidden text-[15px] tabular sm:inline">{r.count} listings</span>
             </Link>

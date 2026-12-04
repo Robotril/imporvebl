@@ -235,7 +235,7 @@ export function ListingForm() {
         <input type="checkbox" name="mobile" className="h-5 w-5 accent-ocean" /> We travel to customers (no storefront)
       </label>
       <div className="md:col-span-2 mt-4">
-        <h3 className="text-[22px] tracking-[-0.02em]">About you</h3>
+        <h3 className="text-[22px]">About you</h3>
         <p className="hint">Not shown publicly. We use it to confirm the listing.</p>
       </div>
       <Field name="contactName" label="Your name" s={s}>

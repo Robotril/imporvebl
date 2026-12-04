@@ -179,7 +179,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
 
             {/* Results */}
             <section className="min-w-0 lg:col-span-6" aria-labelledby="results-h">
-              <h1 id="results-h" className="text-[clamp(30px,3.2vw,48px)] leading-[1.02]">
+              <h1 id="results-h" className="text-section leading-[1.02]">
                 {heading}
               </h1>
               <p className="mt-3 text-[16px] text-muted" aria-live="polite">
@@ -258,7 +258,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
 
               {res.related.map((g) => (
                 <div key={g.title} className="mt-12">
-                  <h2 className="text-[26px] tracking-[-0.03em]">{g.title}</h2>
+                  <h2 className="text-[26px]">{g.title}</h2>
                   <p className="mt-1 text-[16px] text-muted">{g.reason}</p>
                   <div className="mt-2">
                     {g.items.map((r) => (
@@ -275,12 +275,12 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
 
               {res.guides.length > 0 && (
                 <div className="mt-14">
-                  <h2 className="text-[26px] tracking-[-0.03em]">{res.total === 0 && !res.related.length ? "Helpful information" : "Guides for this search"}</h2>
+                  <h2 className="text-[26px]">{res.total === 0 && !res.related.length ? "Helpful information" : "Guides for this search"}</h2>
                   <ul className="mt-4 space-y-3">
                     {res.guides.map((g) => (
                       <li key={g.id}>
                         <Link href={`/guides/${g.slug}`} className="group block bg-sand-2 p-5 transition-colors hover:bg-sand-3 bank-sm">
-                          <h3 className="text-[20px] tracking-[-0.02em] group-hover:text-bank-ink">{g.title}</h3>
+                          <h3 className="text-[20px] group-hover:text-bank-ink">{g.title}</h3>
                           <p className="mt-1 text-[16px]">{g.summary}</p>
                         </Link>
                       </li>
@@ -291,7 +291,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
 
               {res.events.length > 0 && (
                 <div className="mt-14">
-                  <h2 className="text-[26px] tracking-[-0.03em]">Events</h2>
+                  <h2 className="text-[26px]">Events</h2>
                   <ul className="mt-3">
                     {res.events.map((e) => (
                       <li key={e.id} className="py-3">
@@ -307,7 +307,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
 
               {!hasAny && res.guides.length === 0 && (
                 <div className="mt-10 bg-sand-2 p-6 bank-sm">
-                  <h2 className="text-[24px] tracking-[-0.03em]">Help us find it</h2>
+                  <h2 className="text-[24px]">Help us find it</h2>
                   <p className="mt-2 text-[16px]">
                     We log searches that come up empty so we know which businesses and islands to add next. If you know a business that fits, add it and we'll check it.
                   </p>
@@ -320,7 +320,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
 
               {res.suggestions.length > 0 && (
                 <div className="mt-14">
-                  <h2 className="text-[22px] tracking-[-0.02em]">Related searches</h2>
+                  <h2 className="text-[22px]">Related searches</h2>
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {res.suggestions.map((s) => (
                       <li key={s.label}>

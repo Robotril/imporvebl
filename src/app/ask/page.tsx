@@ -32,7 +32,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
         <section className="bg-ocean pb-16 pt-10 text-ink">
           <div className="frame grid gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <h1 className="text-[clamp(48px,6vw,104px)] leading-[0.92]">Ask The Bahamas</h1>
+              <h1 className="text-title leading-tight">Ask The Bahamas</h1>
               <p className="mt-6 max-w-md text-lead">Describe your trip or what you need, the way you'd ask a friend. Every answer comes from listings and guides on Potcake.</p>
             </div>
             <form action="/ask" method="get" className="lg:col-span-7">
@@ -64,7 +64,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
 
         {answer && (
           <section className="frame pb-24 pt-14" aria-labelledby="answer-h">
-            <h2 id="answer-h" className="max-w-[28ch] text-[clamp(28px,3vw,44px)] leading-[1.05]">
+            <h2 id="answer-h" className="max-w-[28ch] text-section leading-[1.05]">
               {answer.summary}
             </h2>
             {answer.notes.length > 0 && (
@@ -78,7 +78,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
               {answer.sections.map((s) => (
                 <div key={s.title}>
                   <div className="flex items-baseline justify-between gap-4">
-                    <h3 className="text-[28px] tracking-[-0.03em]">{s.title}</h3>
+                    <h3 className="text-[28px]">{s.title}</h3>
                     <Link href={searchHref(s.q, { island: s.island })} className="link text-[15px]">
                       See all
                     </Link>

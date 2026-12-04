@@ -126,8 +126,8 @@ export default function SearchBox({
       }}
     >
       <div className={`flex w-full flex-col gap-2 sm:flex-row sm:gap-0 ${dark ? "" : ""}`}>
-        <div className={`relative flex w-full flex-none items-center bg-paper ring-1 ring-ink focus-within:ring-2 focus-within:ring-ink sm:flex-1 ${h}`}>
-          <svg aria-hidden viewBox="0 0 24 24" className="ml-4 h-5 w-5 flex-none text-muted" fill="none" stroke="currentColor" strokeWidth="2">
+        <div className={`relative flex w-full flex-none items-center overflow-hidden rounded-full border border-sand-3 bg-paper text-ink transition-colors hover:border-muted focus-within:border-ink sm:flex-1 ${h}`}>
+          <svg aria-hidden viewBox="0 0 24 24" className="ml-5 h-5 w-5 flex-none text-muted" fill="none" stroke="currentColor" strokeWidth="2">
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" />
           </svg>
@@ -171,7 +171,7 @@ export default function SearchBox({
                 setOpen(false);
               }
             }}
-            className={`h-full min-w-0 flex-1 bg-transparent px-3 text-ink placeholder:text-muted focus:outline-none ${size === "xl" ? "text-[18px] md:text-[22px]" : "text-[17px] md:text-lg"}`}
+            className={`h-full min-w-0 flex-1 bg-transparent px-3 text-ink placeholder:text-muted focus:outline-none text-[16px] md:text-[17px]`}
           />
           <label htmlFor={`${listId}-island`} className="sr-only">
             Island
@@ -180,7 +180,7 @@ export default function SearchBox({
             id={`${listId}-island`}
             value={island}
             onChange={(e) => setIsland(e.target.value)}
-            className="hidden h-full max-w-[13rem] cursor-pointer bg-sand-2 pl-4 pr-8 text-[15px] font-medium text-ink focus:outline-none sm:block"
+            className="mr-2 hidden h-[70%] max-w-[13rem] cursor-pointer rounded-full bg-transparent pl-4 pr-3 text-[15px] text-muted hover:bg-sand-2 focus:outline-none sm:block"
           >
             <option value="">All islands</option>
             {islands.map((i) => (
@@ -195,7 +195,8 @@ export default function SearchBox({
             aria-label="Island"
             value={island}
             onChange={(e) => setIsland(e.target.value)}
-            className="field h-12 flex-1 sm:hidden"
+            className="field h-12 flex-1 px-4 sm:hidden"
+            style={{ borderRadius: 9999 }}
           >
             <option value="">All islands</option>
             {islands.map((i) => (
@@ -204,14 +205,14 @@ export default function SearchBox({
               </option>
             ))}
           </select>
-          <button type="submit" className={`btn btn-dark ${size === "xl" ? "sm:h-auto sm:min-h-0 sm:px-10 md:text-xl" : size === "lg" ? "sm:h-auto sm:min-h-0 sm:px-8 md:text-lg" : "sm:px-6"} sm:rounded-none`} disabled={pending}>
+          <button type="submit" className="btn btn-dark h-12 rounded-full px-6 text-[15px] sm:ml-3 sm:h-auto" disabled={pending}>
             {pending ? "Searching…" : "Search"}
           </button>
         </div>
       </div>
 
       {open && items.length > 0 && (
-        <ul data-ui id={`${listId}-list`} role="listbox" className="fade-in absolute left-0 right-0 top-full z-40 mt-2 max-h-[70vh] overflow-auto bg-paper py-2 text-ink shadow-[0_18px_50px_-12px_rgba(10,44,74,0.45)]">
+        <ul data-ui id={`${listId}-list`} role="listbox" className="fade-in absolute left-0 right-0 top-full z-40 mt-2 max-h-[70vh] overflow-auto rounded-2xl bg-paper py-2 text-ink shadow-[0_8px_28px_rgba(0,0,0,0.18)]">
           {!q && <li className="px-4 pb-1 pt-1 text-small text-muted">Try one of these</li>}
           {items.map((s, i) => (
             <li

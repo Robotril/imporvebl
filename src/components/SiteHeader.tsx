@@ -16,7 +16,7 @@ export function Wordmark({ tone = "dark" }: { tone?: "dark" | "light" }) {
     <Link href="/" className="flex min-w-[120px] items-center gap-2 text-ink" aria-label="Potcake, home">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={tone === "dark" ? "/brand/potcake-mark-reversed.svg" : "/brand/potcake-mark.svg"} alt="" width={36} height={36} className="h-9 w-9" />
-      <span className="font-display text-[24px] font-extrabold leading-none tracking-[-0.04em]">Potcake</span>
+      <span className="text-[22px] font-bold leading-tight">Potcake</span>
     </Link>
   );
 }

@@ -13,7 +13,7 @@ export default function ListYourBusiness() {
       <main id="main">
         <section className="bg-ocean pb-24 pt-10 text-ink">
           <div className="frame grid gap-10 lg:grid-cols-12 lg:items-end">
-            <h1 className="text-[clamp(48px,6.4vw,110px)] leading-[0.92] lg:col-span-7">Get found on every island</h1>
+            <h1 className="text-title leading-tight lg:col-span-7">Get found on every island</h1>
             <div className="lg:col-span-5">
               <p className="text-lead">Listing is free and takes five minutes. You don't need a website. People searching for what you do, on your island, will find you.</p>
               <a href="#add" className="btn btn-primary mt-8">Add your business</a>
@@ -24,9 +24,9 @@ export default function ListYourBusiness() {
         <section className="frame py-24" id="plans" aria-label="Plans">
           <PlanPicker />
           <div className="mt-20 grid gap-8 bg-sand-2 p-8 md:grid-cols-3 bank-sm">
-            <div><h2 className="text-[22px] tracking-[-0.02em]">Paying never buys rank</h2><p className="mt-2 text-[16px]">Organic results are ordered by relevance, distance and what customers say. Paid plans buy labelled placements beside them, never a higher organic position.</p></div>
-            <div><h2 className="text-[22px] tracking-[-0.02em]">Paying never buys reviews</h2><p className="mt-2 text-[16px]">Businesses can't pay to add, hide or reorder reviews. Suspicious reviews are held for moderation.</p></div>
-            <div><h2 className="text-[22px] tracking-[-0.02em]">Every listing is checked</h2><p className="mt-2 text-[16px]">New listings and changes go through a short review before they appear, so people can trust what they find.</p></div>
+            <div><h2 className="text-[22px]">Paying never buys rank</h2><p className="mt-2 text-[16px]">Organic results are ordered by relevance, distance and what customers say. Paid plans buy labelled placements beside them, never a higher organic position.</p></div>
+            <div><h2 className="text-[22px]">Paying never buys reviews</h2><p className="mt-2 text-[16px]">Businesses can't pay to add, hide or reorder reviews. Suspicious reviews are held for moderation.</p></div>
+            <div><h2 className="text-[22px]">Every listing is checked</h2><p className="mt-2 text-[16px]">New listings and changes go through a short review before they appear, so people can trust what they find.</p></div>
           </div>
         </section>
 

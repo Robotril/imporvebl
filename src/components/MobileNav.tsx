@@ -36,7 +36,7 @@ export default function MobileNav({ dark, account }: { dark: boolean; account: {
         <div id="mobile-menu" className="fade-in fixed inset-x-0 bottom-0 top-[72px] z-50 overflow-auto bg-ocean px-4 pb-10 pt-6 text-ink">
           <nav aria-label="Mobile" className="flex flex-col">
             {[...NAV, account].map((n) => (
-              <Link key={n.href + n.label} href={n.href} className="py-3 text-[28px] font-semibold tracking-[-0.03em] hover:text-bank-2">
+              <Link key={n.href + n.label} href={n.href} className="py-3 text-[28px] font-semibold hover:text-bank-2">
                 {n.label}
               </Link>
             ))}

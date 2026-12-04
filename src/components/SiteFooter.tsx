@@ -12,9 +12,9 @@ export default function SiteFooter() {
           <Link href="/" className="flex items-center gap-4" aria-label="Potcake, home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/brand/potcake-mark-reversed.svg" alt="" width={88} height={88} className="h-[clamp(64px,8vw,104px)] w-auto" />
-            <span className="font-display text-[clamp(48px,8vw,112px)] font-extrabold leading-none tracking-[-0.04em]">Potcake</span>
+            <span className="text-title font-bold leading-tight">Potcake</span>
           </Link>
-          <p className="text-[clamp(18px,1.6vw,24px)] font-medium uppercase tracking-[0.2em] text-muted">Fetch the islands.</p>
+          <p className="text-[17px] text-muted">Fetch the islands.</p>
         </div>
 
         <div className="mt-14 grid grid-cols-2 gap-x-6 gap-y-10 text-[15px] md:grid-cols-12">

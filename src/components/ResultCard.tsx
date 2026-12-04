@@ -44,11 +44,8 @@ export default function ResultCard({
         <ListingImage l={l} sizes="112px" className="h-full w-full" />
       </Link>
       <div className="min-w-0">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-          {sponsored && <SponsoredLabel tier={l.tier} />}
-          <TrustBadge l={l} />
-        </div>
-        <h3 className="mt-1.5 text-[20px] leading-tight tracking-[-0.02em] sm:text-[22px]">
+        {sponsored && <SponsoredLabel tier={l.tier} />}
+        <h3 className={`${sponsored ? "mt-1.5" : ""} text-[19px] leading-snug`}>
           <Link href={href} className="hover:text-bank-ink">
             {l.name}
           </Link>
@@ -59,6 +56,7 @@ export default function ResultCard({
         <p className="mt-2 line-clamp-2 max-w-[62ch] text-[16px]">{l.description}</p>
         <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
           <Stars rating={r.rating} count={r.count} sample={l.verification === "sample"} />
+          <TrustBadge l={l} />
           <OpenBadge open={open} />
           {why && why.length > 0 && <span className="text-small text-muted">Matches: {why.slice(0, 3).join(", ")}</span>}
         </div>

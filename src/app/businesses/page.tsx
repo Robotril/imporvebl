@@ -24,13 +24,13 @@ export default async function BusinessesPage() {
       <SiteHeader />
       <main id="main" className="frame pb-24 pt-10">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
-          <h1 className="text-[clamp(44px,5.6vw,92px)] leading-[0.95] lg:col-span-7">Every kind of business</h1>
+          <h1 className="text-title leading-tight lg:col-span-7">Every kind of business</h1>
           <div className="lg:col-span-5"><SearchBox size="md" tone="light" placeholder="Search a business or service" /></div>
         </div>
         <div className="mt-16 columns-1 gap-10 sm:columns-2 lg:columns-3">
           {GROUPS.map(([g, label]) => (
             <section key={g} className="mb-12 break-inside-avoid" aria-labelledby={`g-${g}`}>
-              <h2 id={`g-${g}`} className="text-[28px] tracking-[-0.03em]">{label}</h2>
+              <h2 id={`g-${g}`} className="text-[28px]">{label}</h2>
               <ul className="mt-3">
                 {categories.filter((c) => c.group === g).map((c) => (
                   <li key={c.id}>

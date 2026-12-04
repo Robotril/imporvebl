@@ -20,7 +20,7 @@ export default function PlanPicker() {
             aria-controls="plan-stage"
             onClick={() => setSel(i)}
             onFocus={() => setSel(i)}
-            className={`flex items-center gap-5 py-1 text-left text-[clamp(48px,6vw,104px)] font-semibold leading-[1.05] tracking-[-0.05em] transition-colors duration-200 ${i === sel ? "text-ink" : "text-muted hover:text-ink"}`}
+            className={`flex items-center gap-5 py-1 text-left text-title font-semibold leading-[1.05] transition-colors duration-200 ${i === sel ? "text-ink" : "text-muted hover:text-ink"}`}
           >
             <span className={`bank-bullet text-[0.3em] text-bank transition-opacity ${i === sel ? "opacity-100" : "opacity-0"}`} aria-hidden />
             {x.name}
@@ -30,7 +30,7 @@ export default function PlanPicker() {
       <div id="plan-stage" role="tabpanel" aria-labelledby={`plan-${p.id}`} className="lg:col-span-5 lg:col-start-8">
         <div key={p.id} className="fade-in">
           <p className="flex items-baseline gap-3">
-            <span className="text-[clamp(64px,8vw,132px)] font-semibold leading-none tracking-[-0.05em] tabular">${p.price}</span>
+            <span className="text-title font-semibold leading-tight tabular">${p.price}</span>
             <span className="text-[18px] text-muted">{p.period}</span>
           </p>
           <p className="mt-6 text-[18px]">{p.summary}</p>

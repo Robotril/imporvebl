@@ -107,7 +107,7 @@ export default async function BusinessPage({ params }: P) {
               {l.tier !== "free" && <SponsoredLabel tier={l.tier} />}
               <span className="text-small text-muted">Updated {new Date(l.updatedAt).toLocaleDateString("en-GB", { month: "long", year: "numeric" })}</span>
             </div>
-            <h1 className="mt-4 text-[clamp(40px,5vw,80px)] leading-[0.98]">{l.name}</h1>
+            <h1 className="mt-4 text-title leading-tight">{l.name}</h1>
             <p className="mt-4 text-lead">
               {[categoryName(l.categoryId), placeLine(l), priceLabel(l.priceLevel)].filter(Boolean).join(" · ")}
             </p>
@@ -159,7 +159,7 @@ export default async function BusinessPage({ params }: P) {
 
             {l.services && l.services.length > 0 && (
               <div className="mt-12">
-                <h2 className="text-[28px] tracking-[-0.03em]">Services</h2>
+                <h2 className="text-[28px]">Services</h2>
                 <ul className="mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2">
                   {l.services.map((s) => (
                     <li key={s} className="flex items-baseline gap-3 text-[17px]">
@@ -173,7 +173,7 @@ export default async function BusinessPage({ params }: P) {
 
             {(l.amenities?.length || l.tags?.length) && (
               <div className="mt-10">
-                <h2 className="text-[28px] tracking-[-0.03em]">Good to know</h2>
+                <h2 className="text-[28px]">Good to know</h2>
                 <ul className="mt-4 flex flex-wrap gap-2">
                   {[...(l.amenities ?? []), ...(l.tags ?? []).map((t) => t.replace(/-/g, " "))].map((t) => (
                     <li key={t} className="bg-sand-2 px-3 py-1.5 text-[15px] first-letter:uppercase">
@@ -196,7 +196,7 @@ export default async function BusinessPage({ params }: P) {
             </div>
 
             <div className="bg-paper p-6">
-              <h2 className="text-[22px] tracking-[-0.02em]">Location</h2>
+              <h2 className="text-[22px]">Location</h2>
               {loc && (
                 <>
                   <p className="mt-2 text-[17px]">
@@ -238,7 +238,7 @@ export default async function BusinessPage({ params }: P) {
 
             {l.hours && (
               <div className="bg-paper p-6">
-                <h2 className="text-[22px] tracking-[-0.02em]">Opening hours</h2>
+                <h2 className="text-[22px]">Opening hours</h2>
                 {!l.hoursVerified && <p className="hint">Hours not yet confirmed by the business.</p>}
                 <table className="mt-3 w-full text-[16px] tabular">
                   <tbody>
@@ -305,14 +305,14 @@ export default async function BusinessPage({ params }: P) {
                       {r.verifiedVisit && <span className="text-small font-medium text-bank-ink">Verified visit</span>}
                       <span className="text-small text-muted">{new Date(r.createdAt).toLocaleDateString("en-GB", { month: "short", year: "numeric" })}</span>
                     </div>
-                    {r.title && <h3 className="mt-3 text-[19px] tracking-[-0.01em]">{r.title}</h3>}
+                    {r.title && <h3 className="mt-3 text-[19px]">{r.title}</h3>}
                     <p className="mt-2 text-[16px]">{r.body}</p>
                   </li>
                 ))}
               </ul>
             </div>
             <div className="lg:col-span-5">
-              <h3 className="text-[26px] tracking-[-0.03em]">Write a review</h3>
+              <h3 className="text-[26px]">Write a review</h3>
               <div className="mt-5">
                 <ReviewForm listingId={l.id} signedIn={!!session} path={`/business/${l.slug}`} />
               </div>

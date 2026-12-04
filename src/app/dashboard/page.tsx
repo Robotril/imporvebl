@@ -56,7 +56,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="text-[15px] text-muted">Signed in as {s.email}</p>
-            <h1 className="mt-1 text-[clamp(34px,3.6vw,56px)] leading-[1]">Business dashboard</h1>
+            <h1 className="mt-1 text-section leading-tight">Business dashboard</h1>
           </div>
           <form action={signOut}>
             <button className="btn btn-quiet">Sign out</button>
@@ -65,7 +65,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
 
         {!l ? (
           <div className="mt-10 max-w-2xl bg-paper p-8">
-            <h2 className="text-[26px] tracking-[-0.03em]">You don't manage a listing yet</h2>
+            <h2 className="text-[26px]">You don't manage a listing yet</h2>
             <p className="mt-3 text-[17px]">Find your business and choose “Is this your business?” to claim it, or add a new free listing. We'll verify you and link it to this account.</p>
             <div className="mt-6 flex gap-3">
               <Link href="/search" className="btn btn-dark">Find my business</Link>
@@ -111,7 +111,7 @@ function DashboardBody({ l, pendingCount, ids }: { l: NonNullable<ReturnType<typ
             <TrustBadge l={l} />
             {l.tier !== "free" && <SponsoredLabel tier={l.tier} />}
           </div>
-          <h2 className="mt-2 text-[30px] tracking-[-0.03em]">{l.name}</h2>
+          <h2 className="mt-2 text-[30px]">{l.name}</h2>
           <p className="text-[16px] text-muted">
             {categoryName(l.categoryId)} · {placeLine(l)}
           </p>
@@ -130,14 +130,14 @@ function DashboardBody({ l, pendingCount, ids }: { l: NonNullable<ReturnType<typ
 
       <section className="mt-10" aria-labelledby="stats-h">
         <div className="flex items-baseline justify-between">
-          <h2 id="stats-h" className="text-[26px] tracking-[-0.03em]">Last 30 days</h2>
+          <h2 id="stats-h" className="text-[26px]">Last 30 days</h2>
           {l.tier !== "premium" && <p className="text-small text-muted">Full analytics are part of Premium. Basic counts are free.</p>}
         </div>
         <div className="mt-4 grid grid-cols-2 gap-2 md:grid-cols-3 xl:grid-cols-6">
           {tiles.map(([k, v, d]) => (
             <div key={k} className="bg-paper p-5">
               <p className="text-[15px] text-muted">{k}</p>
-              <p className="mt-2 text-[36px] font-semibold leading-none tracking-[-0.04em] tabular">{v}</p>
+              <p className="mt-2 text-[36px] font-semibold leading-tight tabular">{v}</p>
               <p className="mt-2 text-small text-muted">{d}</p>
             </div>
           ))}
@@ -171,7 +171,7 @@ function DashboardBody({ l, pendingCount, ids }: { l: NonNullable<ReturnType<typ
 
       <section className="mt-12 grid gap-8 lg:grid-cols-12" aria-labelledby="edit-h">
         <div className="bg-paper p-6 md:p-8 lg:col-span-8">
-          <h2 id="edit-h" className="text-[26px] tracking-[-0.03em]">Edit your listing</h2>
+          <h2 id="edit-h" className="text-[26px]">Edit your listing</h2>
           <p className="mt-1 text-[16px] text-muted">Changes are checked before they go live.{pendingCount ? ` ${pendingCount} change${pendingCount > 1 ? "s" : ""} waiting for review.` : ""}</p>
           <div className="mt-6">
             <EditListingForm listing={{ id: l.id, description: l.description, phone: l.phone, website: l.website, services: l.services, offer: l.offer, hoursText: hoursText(l.hours), canOffer: l.tier !== "free" }} />
@@ -179,11 +179,11 @@ function DashboardBody({ l, pendingCount, ids }: { l: NonNullable<ReturnType<typ
         </div>
         <div className="space-y-2 lg:col-span-4">
           <div className="bg-paper p-6">
-            <h2 className="text-[22px] tracking-[-0.02em]">Photos</h2>
+            <h2 className="text-[22px]">Photos</h2>
             <p className="mt-2 text-[16px]">{l.tier === "free" ? "Logo and photos come with Featured and Premium." : "Photo upload needs storage configured (Supabase Storage or S3). See the README."}</p>
           </div>
           <div className="bg-paper p-6">
-            <h2 className="text-[22px] tracking-[-0.02em]">Subscription</h2>
+            <h2 className="text-[22px]">Subscription</h2>
             <p className="mt-2 text-[17px]">
               Current plan: <strong className="font-semibold">{plan.name}</strong> {plan.price ? `· $${plan.price} ${plan.period}` : ""}
             </p>

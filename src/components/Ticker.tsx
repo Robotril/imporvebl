@@ -8,7 +8,7 @@ export default function Ticker({ items }: { items: string[] }) {
     <ul className="flex shrink-0 items-center gap-10 pr-10" aria-hidden={hidden || undefined}>
       {items.map((q) => (
         <li key={q} className="flex items-center gap-10 whitespace-nowrap">
-          <Link href={searchHref(q)} tabIndex={hidden ? -1 : undefined} className="text-[clamp(22px,2.4vw,36px)] font-semibold tracking-[-0.03em] transition-colors duration-150 hover:text-ocean-3">
+          <Link href={searchHref(q)} tabIndex={hidden ? -1 : undefined} className="text-section font-semibold transition-colors duration-150 hover:text-ocean-3">
             {q}
           </Link>
           <span className="bank-bullet text-ocean" />

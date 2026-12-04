@@ -48,7 +48,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="text-[15px] text-muted">Administrator · {s.email}</p>
-            <h1 className="mt-1 text-[clamp(34px,3.6vw,56px)] leading-[1]">Admin</h1>
+            <h1 className="mt-1 text-section leading-tight">Admin</h1>
           </div>
           <form action={signOut}>
             <button className="btn btn-quiet">Sign out</button>
@@ -83,7 +83,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
 function Panel({ title, children, note }: { title: string; children: React.ReactNode; note?: string }) {
   return (
     <section className="bg-paper p-5 md:p-6">
-      <h2 className="text-[20px] tracking-[-0.02em]">{title}</h2>
+      <h2 className="text-[20px]">{title}</h2>
       {note && <p className="mt-1 text-small text-muted">{note}</p>}
       <div className="mt-4">{children}</div>
     </section>
@@ -135,7 +135,7 @@ function SearchQuality() {
         ].map(([k, v]) => (
           <div key={k} className="bg-paper p-5">
             <p className="text-[15px] text-muted">{k}</p>
-            <p className="mt-2 text-[36px] font-semibold leading-none tracking-[-0.04em] tabular">{v}</p>
+            <p className="mt-2 text-[36px] font-semibold leading-tight tabular">{v}</p>
           </div>
         ))}
       </div>
@@ -219,7 +219,7 @@ function Queue({ subs }: { subs: Submission[] }) {
         return (
           <li key={s.id} className="bg-paper p-5">
             <div className="flex flex-wrap items-baseline justify-between gap-3">
-              <h2 className="text-[20px] tracking-[-0.02em]">
+              <h2 className="text-[20px]">
                 {s.type === "new" ? `New listing: ${s.payload.name}` : s.type === "claim" ? `Ownership claim: ${target?.name}` : `Owner edit: ${target?.name}`}
               </h2>
               <span className="text-small text-muted">{when(s.createdAt)}</span>

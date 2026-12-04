@@ -9,7 +9,7 @@ export default function IslandGallery({ items, island }: { items: GalleryItem[];
   return (
     <section id="photos" className="scroll-mt-6 py-16" aria-labelledby="photos-h">
       <div className="frame">
-        <h2 id="photos-h" className="text-[clamp(30px,3vw,48px)] leading-[1]">
+        <h2 id="photos-h" className="text-section leading-tight">
           What {island} looks like
         </h2>
         <p className="mt-3 max-w-[60ch] text-[17px] text-muted">Photos taken around {island} by Potcake. Tap one tied to a listing to open it.</p>

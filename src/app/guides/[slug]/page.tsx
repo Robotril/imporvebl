@@ -29,13 +29,13 @@ export default async function GuidePage({ params }: P) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
         <article className="lg:col-span-7">
           <p className="text-[16px] text-muted">{island ? <Link className="link" href={`/islands/${island.id}`}>{island.name}</Link> : "All islands"} · updated {new Date(g.updatedAt).toLocaleDateString("en-GB", { month: "long", year: "numeric" })}</p>
-          <h1 className="mt-4 text-[clamp(40px,4.6vw,72px)] leading-[0.98]">{g.title}</h1>
+          <h1 className="mt-4 text-title leading-tight">{g.title}</h1>
           <p className="mt-6 text-lead">{g.summary}</p>
           <div className="mt-10 space-y-6 text-[19px] leading-[1.65]">{g.body.map((p, i) => <p key={i}>{p}</p>)}</div>
         </article>
         <aside className="lg:col-span-4 lg:col-start-9">
           <div className="sticky top-8 bg-sand-2 p-6 bank-sm">
-            <h2 className="text-[22px] tracking-[-0.02em]">Search related listings</h2>
+            <h2 className="text-[22px]">Search related listings</h2>
             <ul className="mt-4 space-y-2">
               {g.categoryIds.map((c) => (
                 <li key={c}><Link className="flex items-baseline gap-3 text-[17px] hover:text-bank-ink" href={searchHref(categoryById.get(c)!.plural.toLowerCase(), { island: island?.id })}><span className="bank-bullet text-bank" aria-hidden />{categoryById.get(c)!.plural}{island ? ` on ${island.short}` : ""}</Link></li>
