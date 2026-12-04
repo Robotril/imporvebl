@@ -1,6 +1,6 @@
 # Free websites for Bahamian businesses: campaign assessment
 
-> **Decided Dec 4:** AdSense split dropped. Free sites start on a wildcard subdomain (`name.potcake.bs`); custom domains and extras are paid; Potcake earns from labelled Sponsored placements. Pilot is Nassau-only in person; other islands remotely. Dates are in `launch-plan.md`.
+> **Decided Dec 4:** The campaign runs under **Deal's Aid**, a youth-led Bahamian non-profit, and every site it builds is listed on **Potcake**. Requests open Dec 21 – Jan 11 (three weeks only). AdSense split dropped. Free sites start on a wildcard subdomain (`name.potcake.bs`); custom domains and extras are paid; Potcake earns from labelled Sponsored placements. Pilot is Nassau-only in person; other islands remotely. Dates are in `launch-plan.md`.
 
 December 2026. Reads with `.agents/product-marketing.md`.
 
@@ -65,3 +65,30 @@ If you ever do run ads, put them on Potcake itself, labelled and kept apart from
 - "Free" has to mean free: no hidden fee later for what was promised. If extras cost money, say so up front.
 - Use "a technological revolution" sparingly, as the mission line in an About section or a launch video. Everyday posts work better when they show one real business and one real result.
 - Don't promise Google rankings. Promise "set up so Google can find you" and "on Google Maps".
+
+## Deal's Aid × Potcake: how the two brands connect
+
+Deal's Aid is the friendly non-profit face of the campaign. Potcake is where the traffic should end up. Every touchpoint connects them:
+
+| Touchpoint | What it says |
+|---|---|
+| Deal's Aid video end card | "Free websites for Bahamian businesses. WhatsApp us. **Every site listed on Potcake.**" + small Potcake mark |
+| Deal's Aid captions | Last line: "Find every business we build on Potcake: [link]" |
+| Deal's Aid bio | "Youth-led Bahamian non-profit. Free websites for Bahamian businesses. Find them on Potcake ↓" |
+| Each free website (footer) | "Website by Deal's Aid · Find more local businesses on Potcake" (link) |
+| Potcake business page | Badge: "Website by Deal's Aid" (shows the business is owner-confirmed) |
+| Owner hand-off message | "Your site is live, and you're listed on Potcake. Share both links with your customers." |
+| Potcake bio / About page | "Free websites for Bahamian businesses by our partner Deal's Aid." |
+
+**End card, 2-3 seconds, text kept in the middle of the frame (out of the bottom 20% and right edge):**
+
+> FREE WEBSITES
+> for Bahamian businesses
+> WhatsApp [number]
+> Every site listed on **Potcake**
+
+**Caption template:**
+
+> Free websites for Bahamian businesses, big or small. Requests open Dec 21 to Jan 11. WhatsApp us or tag a business owner who needs one. Every site we build goes on Potcake, the search engine for The Bahamas: [link]
+
+Keep Deal's Aid non-profit and free. Anything paid (sponsored placements, custom domains) is sold by Potcake.

@@ -16,11 +16,13 @@ Reads with `.agents/product-marketing.md` and `social-plan.md`. Built around the
 |---|---|---|
 | **Domain** | Buy one **before launch** (e.g. potcake.bs, or potcake242.com / getpotcake.com if .bs is slow) and put it on Cloudflare. | Launching on `potcake.potcake.workers.dev` and switching later wastes every link shared at launch. Free business sites at `yourname.potcake.bs` need a domain you own (wildcard subdomains). workers.dev can't do this. |
 | **Sponsorship** | Businesses can pay to appear in the **labelled "Sponsored" slot** at the top of their category and island. The site already does this. They never pay to move up the normal results. | Keeps "paying never buys rank", the thing that makes Potcake trustworthy compared with Bahamas Local. Pricing stays undecided; don't sell it until there is traffic to sell. |
+| **Brands** | **Deal's Aid** (non-profit) builds the free sites; **Potcake** is where people find them. Every Deal's Aid video ends pointing to Potcake. | Decided Dec 4 (option A). |
 | **Free website offer** | Free: a site at `name.potcake.bs` + Google Business Profile set up with them. Paid later: their own domain (name.com), extras. | Agreed Dec 4. |
 
 ### Checklist
 
-- [ ] Claim handles on TikTok, Instagram, Facebook, YouTube and WhatsApp Channel. Try @potcake, then @potcakebs, @potcake242, @fetchtheislands. Same name everywhere if possible.
+- [ ] Re-cut the three existing Deal's Aid videos: hook text on frame one, key text out of the bottom 20% and right edge, end card 2-3 s with the Potcake line, no dead air (see `free-websites-campaign.md`).
+- [ ] Claim Potcake handles on TikTok, Instagram, Facebook, YouTube and WhatsApp Channel (Deal's Aid keeps its own accounts). Try @potcake, then @potcakebs, @potcake242, @fetchtheislands. Same name everywhere if possible.
 - [ ] Bios: "Fetch the islands. Search anything in The Bahamas. Built in Nassau." with the link (tagged `?utm_source=instagram` etc.).
 - [ ] Warm up the accounts: 15 min a day scrolling and commenting on Bahamian accounts. Don't post until ~Dec 14.
 - [ ] Launch site checklist: domain live; `NEXT_PUBLIC_SITE_URL` updated; sample listings off (they are, unless `INCLUDE_SAMPLE_DATA=true`); old "Bahamas Search" text replaced; old Netlify project deleted; Google Search Console + sitemap submitted; analytics working.

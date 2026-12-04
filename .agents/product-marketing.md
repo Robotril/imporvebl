@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v3
+**Document version:** v4
 **Last updated:** 2026-12-04
 
 > Drafted from the repo (README, `docs/brand/README.md`, `docs/potcake-summary.pdf`, site copy), then updated with the owner's answers (v2). Items marked **TBD** still need input; *(assumed)* marks inferences to confirm.
@@ -10,8 +10,14 @@
 **What it does:** Finds restaurants, hotels, beaches, tours, plumbers, mechanics, clinics and government services on any island, and understands typos, everyday phrases and Bahamian words ("jitney", "food store", "Briland"). When an island has no exact match it says so and shows the closest real options instead of an empty page. Businesses list for free and can pay for labelled placements and analytics.
 **Product category:** Local search / business directory for The Bahamas (how people search: "Bahamas business directory", "[service] in [island]", "things to do in Exuma").
 **Product type:** Two-sided local search platform (consumer search + business listings), web app.
+**Brand architecture (decided Dec 4):** two brands, one system.
+- **Deal's Aid**: youth-led Bahamian non-profit that **builds free websites** for Bahamian businesses (robot mascot, retro/illustrated style, WhatsApp-first contact). Campaign: requests open Dec 21 – Jan 11, three weeks only.
+- **Potcake**: the search engine where people **find** those businesses (and everything else).
+- The link between them: **every Deal's Aid site is listed on Potcake**, and every Deal's Aid video ends by pointing to Potcake. Deal's Aid earns trust; Potcake collects the searches.
+- Money stays on the Potcake side (sponsored placements, domains). Deal's Aid stays non-profit and free.
+
 **Business model:** Free to search. Free listings for businesses.
-- **Free websites** for Bahamian businesses at `name.potcake.bs` (wildcard subdomain), plus help setting up their Google Business Profile. See `docs/marketing/free-websites-campaign.md`.
+- **Free websites** built by Deal's Aid for Bahamian businesses at `name.potcake.bs` (wildcard subdomain), plus help setting up their Google Business Profile. See `docs/marketing/free-websites-campaign.md`.
 - **Revenue (later):** labelled Sponsored placements at the top of a category/island (never a higher organic rank), custom domains and extras for the free sites.
 - No ads on the businesses' sites (AdSense split rejected Dec 4).
 - Plan prices in the code ($49 / $149) are **placeholders: pricing is undecided. Don't quote prices in any marketing.**
@@ -103,6 +109,7 @@ Two sides. Searchers create the traffic; businesses pay. **Priority order: 1. re
 **Glossary:**
 | Term | Meaning |
 |------|---------|
+| Deal's Aid | The non-profit that builds the free websites; sister brand to Potcake |
 | Potcake | The Bahamas' own street dog: "scrappy, quick and good at tracking things down" |
 | Family Islands | The islands outside Nassau and Grand Bahama |
 | Community listing | A listing researched from public sources, not yet confirmed by the business |
@@ -154,6 +161,8 @@ Revenue is not a goal for this period.
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-04 | Deal's Aid builds sites, Potcake is where they're found; every Deal's Aid video ends pointing to Potcake | Owner decision (option A) | social, video, copy, free-websites | active |
+| 2026-12-04 | Short-form videos: hook text on frame one; key text out of bottom 20% and right edge; end card 2-3s, no dead air | Review of first 3 Deal's Aid videos | video, social, ad-creative | active |
 | 2026-12-04 | No ads on businesses' sites; revenue from labelled Sponsored slots and paid extras (domains) | Owner decision after review | pricing, copy, free-websites | active |
 | 2026-12-04 | Founder on camera only Dec 21 – Jan 11; faceless content after | Owner constraint | social, video | active |
 | 2026-12-04 | Priorities: searches and visitors first, then businesses; residents before visitors | Owner decision | all skills | active |
@@ -162,6 +171,7 @@ Revenue is not a goal for this period.
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v4 (2026-12-04) — Added brand architecture: Deal's Aid (non-profit, builds free sites) + Potcake (search, where they're found); video production learnings.
 - v3 (2026-12-04) — Added launch date (Dec 21), founder constraints (Nassau only, on camera only over Christmas break, small budget), business model (free sites on wildcard subdomains, labelled sponsorship, paid domains; AdSense dropped); linked launch plan.
 - v2 (2026-12-04) — Added owner's goals (searches first), audience priority (residents, visitors, businesses), named competitors (Bahamas Local, Bahamas.com), marked prices as placeholders, softened coverage claims to "growing every week", linked social plan and free-websites campaign.
 - v1 (2026-12-04) — Initial context, auto-drafted from the repo; gaps marked TBD.

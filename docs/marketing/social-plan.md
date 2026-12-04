@@ -36,7 +36,7 @@ Where Bahamians spend time *(assumed from regional habits; check against your ow
 | Pillar | Share | What it is | Main audience |
 |---|---|---|---|
 | **1. "Potcake, fetch!"** search demos | 30% | Screen-record a real search a Bahamian would type and show what Potcake finds. "Conch salad open late Nassau." "Plummer in Freeport." "Pharmacy open Sunday." | Residents |
-| **2. Free websites** reveals | 25% | Before/after of a business getting its free website, with the owner on camera. See `free-websites-campaign.md`. | Residents + businesses |
+| **2. Free websites** reveals | 25% | Before/after of a business getting its free website from Deal's Aid, with the owner on camera. Post on Deal's Aid accounts and Potcake accounts (collab post on Instagram so it shows on both). See `free-websites-campaign.md`. | Residents + businesses |
 | **3. 16 islands** | 20% | One island a week: hidden gems, where locals eat, how to get there by mail boat or plane. Real photos, real places. | Visitors + island pride |
 | **4. Talk Bahamian** | 15% | The local words Potcake understands: jitney, food store, Briland, "by the pond". Funny, shareable, very local. | Residents |
 | **5. Potcake the dog** | 10% | Real potcake dogs. Partner with a local rescue (e.g. Bahamas Humane Society): feature adoptable potcakes, "help this potcake fetch a home". Dogs make people stop scrolling, and the name makes sense. | Everyone |
