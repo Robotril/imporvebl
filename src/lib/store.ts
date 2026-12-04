@@ -19,7 +19,7 @@ function resolveDir(): string {
     fs.accessSync(preferred, fs.constants.W_OK);
     return preferred;
   } catch {
-    const fallback = path.join(os.tmpdir(), "bahamas-search-data");
+    const fallback = path.join(os.tmpdir(), "potcake-data");
     fs.mkdirSync(fallback, { recursive: true });
     return fallback;
   }

@@ -459,7 +459,7 @@ export async function importListings(_: ImportState, fd: FormData): Promise<Impo
       pending.add(key);
       insert<Omit<Submission, "id"> & { id?: string }>("submissions", {
         type: "new",
-        payload: { ...(raw as Partial<Listing>), islandId, settlement: loc.settlement, contactName: "Potcake research", contactEmail: "research@bahamas-search.invalid" },
+        payload: { ...(raw as Partial<Listing>), islandId, settlement: loc.settlement, contactName: "Potcake research", contactEmail: "research@potcake.invalid" },
         status: "pending",
         createdAt: new Date().toISOString(),
         note: `Research import. Source: ${String(raw.source ?? "not given")}`,
