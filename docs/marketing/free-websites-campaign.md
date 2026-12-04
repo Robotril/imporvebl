@@ -1,5 +1,7 @@
 # Free websites for Bahamian businesses: campaign assessment
 
+> **Decided Dec 4:** AdSense split dropped. Free sites start on a wildcard subdomain (`name.potcake.bs`); custom domains and extras are paid; Potcake earns from labelled Sponsored placements. Pilot is Nassau-only in person; other islands remotely. Dates are in `launch-plan.md`.
+
 December 2026. Reads with `.agents/product-marketing.md`.
 
 ## The idea (owner's version)

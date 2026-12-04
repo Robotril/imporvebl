@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v2
+**Document version:** v3
 **Last updated:** 2026-12-04
 
 > Drafted from the repo (README, `docs/brand/README.md`, `docs/potcake-summary.pdf`, site copy), then updated with the owner's answers (v2). Items marked **TBD** still need input; *(assumed)* marks inferences to confirm.
@@ -10,9 +10,15 @@
 **What it does:** Finds restaurants, hotels, beaches, tours, plumbers, mechanics, clinics and government services on any island, and understands typos, everyday phrases and Bahamian words ("jitney", "food store", "Briland"). When an island has no exact match it says so and shows the closest real options instead of an empty page. Businesses list for free and can pay for labelled placements and analytics.
 **Product category:** Local search / business directory for The Bahamas (how people search: "Bahamas business directory", "[service] in [island]", "things to do in Exuma").
 **Product type:** Two-sided local search platform (consumer search + business listings), web app.
-**Business model:** Free to search. Free listings for businesses. Paid plans exist in the code ($49 / $149 a month) but are **placeholders only: pricing is undecided. Don't quote prices in any marketing.** Under consideration: free websites for Bahamian businesses (see `docs/marketing/free-websites-campaign.md`).
+**Business model:** Free to search. Free listings for businesses.
+- **Free websites** for Bahamian businesses at `name.potcake.bs` (wildcard subdomain), plus help setting up their Google Business Profile. See `docs/marketing/free-websites-campaign.md`.
+- **Revenue (later):** labelled Sponsored placements at the top of a category/island (never a higher organic rank), custom domains and extras for the free sites.
+- No ads on the businesses' sites (AdSense split rejected Dec 4).
+- Plan prices in the code ($49 / $149) are **placeholders: pricing is undecided. Don't quote prices in any marketing.**
 **Live at:** potcake.potcake.workers.dev (custom domain such as potcake.bs is under consideration).
 **Status (Dec 2026):** 530 researched businesses, 55 public places and services, 16 island groups, 46 categories, growing every week. Most listings are community listings not yet claimed by their owners.
+**Launch:** Monday, Dec 21, 2026 (new site, new social accounts). Plan: `docs/marketing/launch-plan.md`.
+**Founder:** a student in Nassau (New Providence). On camera during Christmas break (Dec 21 – Jan 11) only; faceless content during school term. Can't travel to other islands. Small budget: some for ads, none for paid media.
 **Mission framing (owner's words):** "bringing a new technological revolution in Bahamas."
 
 ## Target Audience
@@ -148,11 +154,14 @@ Revenue is not a goal for this period.
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-04 | No ads on businesses' sites; revenue from labelled Sponsored slots and paid extras (domains) | Owner decision after review | pricing, copy, free-websites | active |
+| 2026-12-04 | Founder on camera only Dec 21 – Jan 11; faceless content after | Owner constraint | social, video | active |
 | 2026-12-04 | Priorities: searches and visitors first, then businesses; residents before visitors | Owner decision | all skills | active |
 | 2026-12-04 | Don't publish prices; plan prices are placeholders | Owner decision | copy, pricing, ads | active |
 | 2026-12 | Deals section removed from the site | Owner decision (summary PDF) | site, copy | active |
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v3 (2026-12-04) — Added launch date (Dec 21), founder constraints (Nassau only, on camera only over Christmas break, small budget), business model (free sites on wildcard subdomains, labelled sponsorship, paid domains; AdSense dropped); linked launch plan.
 - v2 (2026-12-04) — Added owner's goals (searches first), audience priority (residents, visitors, businesses), named competitors (Bahamas Local, Bahamas.com), marked prices as placeholders, softened coverage claims to "growing every week", linked social plan and free-websites campaign.
 - v1 (2026-12-04) — Initial context, auto-drafted from the repo; gaps marked TBD.

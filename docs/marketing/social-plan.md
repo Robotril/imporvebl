@@ -1,6 +1,6 @@
 # Potcake social media plan (Dec 2026 – May 2027)
 
-Reads with `.agents/product-marketing.md`. Goal for this period: **more searches and visitors on Potcake**, residents first, then visitors, then businesses. Social is the main growth channel.
+Reads with `.agents/product-marketing.md`. **Dates, the Christmas filming sprint, faceless formats for the school term, the ads budget and free press are in `launch-plan.md`, which overrides the phase table below where they differ.** Goal for this period: **more searches and visitors on Potcake**, residents first, then visitors, then businesses. Social is the main growth channel.
 
 ## What success looks like
 
@@ -49,11 +49,11 @@ New accounts need to earn reach. Scale only what's working.
 
 | Weeks | Phase | Do |
 |---|---|---|
-| 0 (now) | **Set up + warm up** | Claim @potcake (or nearest) on all platforms. Same logo (black head icon), bio "Fetch the islands. Search anything in The Bahamas.", link with UTMs. For 3-7 days, scroll and comment on Bahamian accounts by hand; don't post yet. Save 20 local videos you could remake for Potcake. |
-| 1-4 | **Find the format** | 1 video a day + 1-2 Stories. Try all 5 pillars. Log every post (below). Start the free-website pilot (10 businesses). |
-| 5-8 | **Double down** | Whatever format reliably clears your view floor *and* moves searches becomes 80% of posts; keep 20% testing. Start the weekly "16 islands" series. Up to 2-3 posts a day on TikTok if the format keeps winning. |
-| 9-16 | **Scale** | Bring in Bahamian creators (paid or swap: free website for a video). Run a launch moment (below). Monthly "What The Bahamas searched for" post from real search logs. |
-| 17-24 | **Keep it going** | 1 post a day steady. Review monthly; refresh pillars from what worked. |
+| Dec 4–20 | **Set up + warm up** | Claim @potcake (or nearest) on all platforms. Same logo (black head icon), bio "Fetch the islands. Search anything in The Bahamas.", link with UTMs. For 3-7 days, scroll and comment on Bahamian accounts by hand; don't post yet. Save 20 local videos you could remake for Potcake. |
+| Dec 21 – Jan 11 | **Launch + film the bank** | 1-2 videos a day while on break. Try all 5 pillars. Film 40-60 videos for the school term. Free-website reveals of Nassau businesses. |
+| Jan 12 – Feb | **Double down (faceless)** | Whatever format reliably clears your view floor *and* moves searches becomes 80% of posts; keep 20% testing. Start the weekly "16 islands" series. 4-5 posts a week: Christmas-bank videos plus faceless formats. Boost winners with $5-10/day on Meta. |
+| Mar – Apr | **Scale** | Bahamian creators (swap: free website for a video). "100 free websites" push (below). Monthly "What The Bahamas searched for" post. |
+| May on | **Keep it going** | 1 post a day steady. Review monthly; refresh pillars from what worked. |
 
 If an account can't get a few hundred views a post for a week, pause 2-3 days and change the format. Don't post more of what isn't working.
 
@@ -95,9 +95,9 @@ Bahamian Facebook groups (island community groups, "Nassau buy and sell", expat 
 - Answer real questions helpfully ("Here are the mechanics in Freeport on Potcake: [link]"), as a person, a few times a week. Never paste the same post across groups.
 - Offer group admins something: a free website for their favourite business, or a "group picks" guide.
 
-## Launch moment (weeks 9-12)
+## "100 free websites" push (Mar – Apr)
 
-**"Fetch the islands: 100 free websites."** A public goal of 100 free websites for Bahamian businesses, with a live counter on Potcake, applications open, one reveal a day, and creators and featured businesses sharing. Pitch it to local news and radio (see the `public-relations` skill) as a Bahamian startup bringing small businesses online. This is where "a technological revolution in The Bahamas" fits as the headline.
+**"Fetch the islands: 100 free websites."** A public goal of 100 free websites for Bahamian businesses, with a live counter on Potcake, applications open, one reveal a day, and creators and featured businesses sharing. Pitch it to local news and radio, which is free (see `launch-plan.md` §5 and the `public-relations` skill), as a Nassau student's startup bringing Bahamian businesses online. This is where "a technological revolution in The Bahamas" fits as the headline.
 
 ## Tracking sheet (one row per post)
 
@@ -107,6 +107,5 @@ Every Monday: top 3 and bottom 3 posts, and what made the difference. Change nex
 
 ## Still needed from you
 
-- How many hours a week can you (or a helper) spend on social? This plan assumes about 1 hour a day plus a 3-4 hour batch session.
-- Will you be on camera? A founder face usually grows faster than a logo account.
-- Which handles are free (@potcake, @potcakebs, @potcake242)?
+- Which handles are free (@potcake, @potcakebs, @potcake242, @fetchtheislands)?
+- Monthly ad budget you're comfortable with.
