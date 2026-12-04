@@ -98,7 +98,7 @@ export default async function Home() {
         {/* ── Recently added ──────────────────────────────────── */}
         <section className="frame py-14 md:py-20" aria-labelledby="recent-h">
           <h2 id="recent-h" className="text-[26px] font-semibold">
-            Recently added
+            Local places
           </h2>
           <ul className="mt-6 grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             {d.recent.map((l) => (

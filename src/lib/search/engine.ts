@@ -301,6 +301,10 @@ function scoreDoc(index: Index, d: Doc, u: Understanding, terms: { t: string; w:
   if (l.verification === "public") score += 0.6;
   const completeness = [l.phone, l.website, l.hours, l.photo, l.services?.length].filter(Boolean).length / 5;
   score += completeness * 0.8;
+  // Listings with a real picture come first among similar matches: a photo
+  // more than a logo. Small next to a name or category match, so it reorders
+  // like-for-like results rather than pulling in weak ones.
+  if (l.photo) score += /logo|\.svg(\?|$)|brand|favicon/i.test(l.photo) ? 1.5 : 2.5;
 
   // Audience preference: a gentle nudge, never a filter.
   if (opts.audience) {
