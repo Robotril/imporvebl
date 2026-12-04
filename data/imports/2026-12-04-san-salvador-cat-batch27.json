@@ -1,0 +1,300 @@
+[
+ {
+  "name": "K's Take Away",
+  "categoryId": "food-trucks",
+  "subcategories": [],
+  "description": "Takeaway on Queen's Highway near the airport serving snacks, dinners, souse and stews, plus cold drinks; handy for a picnic.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "san-salvador",
+    "settlement": "Cockburn Town",
+    "lat": 24.0585,
+    "lng": -74.53,
+    "address": "Queen's Highway, Cockburn Town"
+   }
+  ],
+  "phone": "+1 242-331-2125",
+  "services": [],
+  "tags": [
+   "takeaway",
+   "souse",
+   "stew",
+   "near airport"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "san-salvador"
+  ],
+  "source": "Third-party listing (Bahamas Ministry of Tourism, bahamas.com), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "In The Valley \"Take Out\" Restaurant and Bar",
+  "categoryId": "bahamian-food",
+  "subcategories": [],
+  "description": "Island home cooking: conch, fish, chicken, lamb chops and pork chops, steamed, baked or fried. Also known as Down Home.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "san-salvador",
+    "settlement": "North Victoria Hill",
+    "lat": 24.115,
+    "lng": -74.487,
+    "address": "Queen's Highway, North Victoria Hill"
+   }
+  ],
+  "phone": "+1 242-452-1113",
+  "services": [],
+  "tags": [
+   "takeaway",
+   "conch",
+   "home cooking"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "san-salvador"
+  ],
+  "source": "Third-party listing (Bahamas Ministry of Tourism, bahamas.com), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Paradis Restaurant & Bar",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Bahamian, seafood and Caribbean food for breakfast, lunch and dinner, including grouper fingers and jerk chicken.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "san-salvador",
+    "settlement": "Bonefish Bay",
+    "lat": 24.07,
+    "lng": -74.53,
+    "address": "Columbus Plaza, Queen's Highway, Bonefish Bay"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "seafood",
+   "jerk chicken",
+   "breakfast"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "san-salvador"
+  ],
+  "source": "Third-party listing (Discover Bahamas), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Columbus Tavern (San Salvador)",
+  "categoryId": "bahamian-food",
+  "subcategories": [],
+  "description": "Native Bahamian dishes, best known for cracked conch, with barbecue ribs and Bahamian-style pizza.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "san-salvador",
+    "settlement": "North Victoria Hill",
+    "lat": 24.114,
+    "lng": -74.488
+   }
+  ],
+  "services": [],
+  "tags": [
+   "cracked conch",
+   "ribs",
+   "pizza"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "san-salvador"
+  ],
+  "source": "Third-party listing (Discover Bahamas), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Tappan Monument",
+  "categoryId": "parks",
+  "subcategories": [],
+  "description": "A small four-sided stone pillar on the beach at Fernandez Bay, placed in 1951 to honour Columbus. Near mile marker 5 on the main road.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "san-salvador",
+    "settlement": "Fernandez Bay",
+    "lat": 24.03,
+    "lng": -74.531
+   }
+  ],
+  "services": [],
+  "tags": [
+   "history",
+   "columbus",
+   "monument",
+   "free"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "san-salvador"
+  ],
+  "source": "Third-party listing (Frommer's), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Chicago Herald Monument",
+  "categoryId": "parks",
+  "subcategories": [],
+  "description": "A marble plaque from 1891 on the east coast claiming Columbus's first landfall. Reached from mile marker 24 via East Beach and about 3 km on foot along the shore.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "san-salvador",
+    "settlement": "East Beach",
+    "lat": 24.075,
+    "lng": -74.44
+   }
+  ],
+  "services": [],
+  "tags": [
+   "history",
+   "columbus",
+   "monument",
+   "hike"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "san-salvador"
+  ],
+  "source": "Third-party listing (Frommer's), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Columbus Monument (Long Bay)",
+  "categoryId": "parks",
+  "subcategories": [],
+  "description": "A simple monument set up on Christmas Day 1956 at Long Bay, at the likely landing place of Columbus, just north of the Olympic Games Memorial.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "san-salvador",
+    "settlement": "Long Bay",
+    "lat": 24.015,
+    "lng": -74.53
+   }
+  ],
+  "services": [],
+  "tags": [
+   "history",
+   "columbus",
+   "monument",
+   "free"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "san-salvador"
+  ],
+  "source": "Third-party listing (Frommer's), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Olympic Games Memorial",
+  "categoryId": "parks",
+  "subcategories": [],
+  "description": "A 1968 memorial at Long Bay where the Olympic torch for the Mexico City Games was lit after being carried around the island.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "san-salvador",
+    "settlement": "Long Bay",
+    "lat": 24.012,
+    "lng": -74.529
+   }
+  ],
+  "services": [],
+  "tags": [
+   "history",
+   "monument",
+   "free"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "san-salvador"
+  ],
+  "source": "Third-party listing (Frommer's), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Watling's Castle (Sandy Point Estate)",
+  "categoryId": "parks",
+  "subcategories": [],
+  "description": "Substantial plantation ruins about 26 m above sea level near French Bay, at the island's southwestern end.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "san-salvador",
+    "settlement": "French Bay",
+    "lat": 23.95,
+    "lng": -74.55
+   }
+  ],
+  "services": [],
+  "tags": [
+   "history",
+   "ruins",
+   "plantation"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "san-salvador"
+  ],
+  "source": "Third-party listing (Frommer's), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Bridge Inn Car Rentals",
+  "categoryId": "car-rentals",
+  "subcategories": [],
+  "description": "Car rental at the Bridge Inn in New Bight with unlimited mileage; listed as open daily 6:30am to 7:30pm.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "cat-island",
+    "settlement": "New Bight",
+    "lat": 24.29,
+    "lng": -75.42,
+    "address": "Bridge Inn, New Bight"
+   }
+  ],
+  "phone": "+1 242-342-3014",
+  "services": [],
+  "tags": [
+   "car rental",
+   "unlimited mileage"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "cat-island"
+  ],
+  "source": "Third-party listing (Frommer's), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ },
+ {
+  "name": "Lake View Motel",
+  "categoryId": "guest-houses",
+  "subcategories": [],
+  "description": "Two-storey stone motel in southern Cat Island overlooking a lake, with eight rooms; birding and history tours can be arranged.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "cat-island",
+    "settlement": "Port Howe",
+    "lat": 24.135,
+    "lng": -75.32,
+    "address": "Queen's Highway, Port Howe"
+   }
+  ],
+  "phone": "+1 242-342-5090",
+  "services": [],
+  "tags": [
+   "motel",
+   "budget",
+   "birding"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "cat-island"
+  ],
+  "source": "Third-party listing (Bahamas Ministry of Tourism, bahamas.com), checked 2026-12-04. Not yet confirmed with the business. Location pin approximate."
+ }
+]
