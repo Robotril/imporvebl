@@ -1,21 +1,22 @@
 # Product Marketing Context
 
-**Document version:** v1
+**Document version:** v2
 **Last updated:** 2026-12-04
 
-> Drafted from the repo (README, `docs/brand/README.md`, `docs/potcake-summary.pdf`, site copy). Items marked **TBD** need the owner's input; items marked *(assumed)* are inferences to confirm.
+> Drafted from the repo (README, `docs/brand/README.md`, `docs/potcake-summary.pdf`, site copy), then updated with the owner's answers (v2). Items marked **TBD** still need input; *(assumed)* marks inferences to confirm.
 
 ## Product Overview
 **One-liner:** Potcake is the search engine for The Bahamas: one search box for every business, place and public service across all sixteen island groups.
 **What it does:** Finds restaurants, hotels, beaches, tours, plumbers, mechanics, clinics and government services on any island, and understands typos, everyday phrases and Bahamian words ("jitney", "food store", "Briland"). When an island has no exact match it says so and shows the closest real options instead of an empty page. Businesses list for free and can pay for labelled placements and analytics.
 **Product category:** Local search / business directory for The Bahamas (how people search: "Bahamas business directory", "[service] in [island]", "things to do in Exuma").
 **Product type:** Two-sided local search platform (consumer search + business listings), web app.
-**Business model:** Free to search. Businesses: Free listing ($0), Featured ($49/mo), Premium ($149/mo). Prices are proposed, not yet confirmed. Payments not yet live (manual upgrades; Stripe planned).
+**Business model:** Free to search. Free listings for businesses. Paid plans exist in the code ($49 / $149 a month) but are **placeholders only: pricing is undecided. Don't quote prices in any marketing.** Under consideration: free websites for Bahamian businesses (see `docs/marketing/free-websites-campaign.md`).
 **Live at:** potcake.potcake.workers.dev (custom domain such as potcake.bs is under consideration).
-**Status (Dec 2026):** 530 researched businesses, 55 public places and services, 16 island groups, 46 categories. Most listings are community listings not yet claimed by their owners.
+**Status (Dec 2026):** 530 researched businesses, 55 public places and services, 16 island groups, 46 categories, growing every week. Most listings are community listings not yet claimed by their owners.
+**Mission framing (owner's words):** "bringing a new technological revolution in Bahamas."
 
 ## Target Audience
-Two sides. Searchers create the traffic; businesses pay.
+Two sides. Searchers create the traffic; businesses pay. **Priority order: 1. residents, 2. visitors, 3. business owners.**
 
 **Searchers**
 - **Residents** ("I live here"): need everyday services such as a plumber, mechanic, doctor, pharmacy or government office, often on their own island.
@@ -39,9 +40,9 @@ Two sides. Searchers create the traffic; businesses pay.
 ## Personas
 | Persona | Cares about | Challenge | Value we promise |
 |---------|-------------|-----------|------------------|
-| Visitor | Good, real places; not wasting vacation time | Generic travel sites skew to Nassau and big resorts | Every island, local first, honest about what's open |
-| Resident | Getting a job done (repair, appointment, paperwork) | Services are found by word of mouth, Facebook or calling around | One search for every service and public office |
-| Business owner | Customers and calls, low cost, little effort | No website; invisible online; no time for marketing | Free listing in five minutes, no website needed; Premium shows calls and clicks |
+| Resident (priority 1) | Getting a job done (repair, appointment, paperwork) | Services are found by word of mouth, Facebook or calling around | One search for every service and public office |
+| Visitor (priority 2) | Good, real places; not wasting vacation time | Generic travel sites skew to Nassau and big resorts | Every island, local first, honest about what's open |
+| Business owner (priority 3) | Customers and calls, low cost, little effort | No website; invisible online; no time for marketing | Free listing in five minutes, no website needed; Premium shows calls and clicks |
 
 ## Problems & Pain Points
 **Core problem:** Finding local businesses and services in The Bahamas, especially outside Nassau, is hard. Information is scattered across Facebook pages, word of mouth, outdated directories and global sites that cover the islands thinly.
@@ -53,7 +54,9 @@ Two sides. Searchers create the traffic; businesses pay.
 **Emotional tension:** Searchers: "Is this place even still open?" Businesses: "People don't know we exist." **TBD:** owner quotes.
 
 ## Competitive Landscape
-**Direct:** Bahamas directories (e.g. Yellow Pages Bahamas, Bahamas tourism directory) *(assumed; TBD: name the ones customers actually use)* — falls short because listings are stale, search is literal, and coverage of small islands is thin.
+**Direct:**
+- **Bahamas Local** (bahamaslocal.com): the established local business directory. *Falls short because (to verify with a teardown): literal keyword search, ad-heavy pages, listings that go stale.*
+- **Bahamas.com** (Ministry of Tourism): the official visitor site. *Falls short because it's built for tourists and tourism partners, not for a resident who needs a plumber, clinic or government office.*
 **Secondary:** Google Maps / Google Search, TripAdvisor — falls short because they're built for the world, not The Bahamas: weak on Bahamian vocabulary, small-island coverage and public services.
 **Indirect:** Facebook groups, asking friends, calling around — falls short because it's slow, unsearchable and depends on who you know.
 
@@ -72,7 +75,8 @@ Two sides. Searchers create the traffic; businesses pay.
 ## Objections
 | Objection | Response |
 |-----------|----------|
-| (Business) "Why pay when Google and Facebook are free?" | The listing on Potcake is free too. Paid plans add labelled placement in front of people searching your category on your island, plus numbers showing calls and clicks. |
+| (Business) "Why use this when Google and Facebook are free?" | Potcake is free too, and it's built only for The Bahamas. It shows you to people searching for what you do on your island. |
+| (Searcher) "Why not just use Bahamas Local or Google?" | Potcake understands how Bahamians actually search (typos, "jitney", "food store") and covers every island, including public services. |
 | (Business) "Does paying push competitors down?" | No. Paying never changes organic ranking; sponsored slots are separate and labelled. |
 | (Searcher) "Is this information current?" | Every listing shows where its details came from and when; listings unconfirmed for 12 months are flagged; anyone can report a problem. |
 | **TBD** | Add objections heard from real owners. |
@@ -86,10 +90,10 @@ Two sides. Searchers create the traffic; businesses pay.
 **Anxiety:** "Is a new site complete and up to date?" (Businesses: "Is it worth my time?")
 
 ## Customer Language
-**How they describe the problem:** **TBD** (collect verbatim from owners and users).
+**How they describe the problem:** **TBD.** Collect word-for-word from the first business owners in the free-website campaign and from comments on social posts.
 **How they describe us:** **TBD.**
 **Words to use:** local first, every island, fetch, find, Family Islands, Bahamian place names (Briland, Eleuthera, Exuma), free listing, no website needed, labelled, honest.
-**Words to avoid:** "platform" or "solution" in public copy *(assumed)*, "Bahamas Search" (old name), claims of completeness the data can't back ("every business" needs care while coverage is partial).
+**Words to avoid:** "platform" or "solution" in public copy *(assumed)*, "Bahamas Search" (old name), any price figures (undecided), and flat claims of completeness. Say "growing every week" or "more added every week", never "every business in The Bahamas" as a fact.
 **Glossary:**
 | Term | Meaning |
 |------|---------|
@@ -113,7 +117,7 @@ Two sides. Searchers create the traffic; businesses pay.
 - Launch: proud and local, light dog/fetch play, never overclaiming coverage.
 - Errors / empty results: honest, then helpful ("Nothing in Bimini yet; here's the nearest").
 - Sales (to businesses): direct, free first, numbers for paid.
-- Social: **TBD** (which platforms?).
+- Social: playful, proud, very Bahamian; show real places and real people; short. See `docs/marketing/social-plan.md`.
 **Terms we own:** "Fetch the islands", Potcake, "local first".
 **Never use (and why):** "Bahamas Search" (old name); invented stats or reviews (contradicts the trust promise).
 
@@ -132,16 +136,23 @@ Visual identity (from brand guide): black, white and one flash of Junkanoo Gold 
 | Free for business | $0 listing, no website needed, five minutes |
 
 ## Goals
-**Business goal:** **TBD.** *(assumed:* grow searches and get businesses to claim listings, then convert some to paid plans.)
+**Business goal (next 3-6 months, from Dec 2026):**
+1. **Grow searches and visitors (top priority)**, residents first, then visitors.
+2. Get more businesses on the platform (claims and new listings).
+3. Get big on social media as the main growth channel.
+Revenue is not a goal for this period.
 **Conversion action:** Searchers: run a search and call / visit / get directions. Businesses: claim or add a free listing; later upgrade.
-**Current metrics:** **TBD** (search volume, claims, signups). Search logs and `/admin` track empty and weak searches.
+**Current metrics:** **TBD.** Record a baseline now: weekly searches, unique visitors, claims and new listings per week. Search logs and `/admin` already track searches, including empty and weak ones.
 
 ## Learnings
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-04 | Priorities: searches and visitors first, then businesses; residents before visitors | Owner decision | all skills | active |
+| 2026-12-04 | Don't publish prices; plan prices are placeholders | Owner decision | copy, pricing, ads | active |
 | 2026-12 | Deals section removed from the site | Owner decision (summary PDF) | site, copy | active |
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v2 (2026-12-04) — Added owner's goals (searches first), audience priority (residents, visitors, businesses), named competitors (Bahamas Local, Bahamas.com), marked prices as placeholders, softened coverage claims to "growing every week", linked social plan and free-websites campaign.
 - v1 (2026-12-04) — Initial context, auto-drafted from the repo; gaps marked TBD.
