@@ -260,6 +260,51 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/oku-sushi-board.jpg",
+    "alt": "A board of rolls at Oku Sushi Bar",
+    "w": 1400,
+    "h": 751,
+    "credit": "Photo: Potcake",
+    "href": "/business/oku-sushi-bar"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/gourmet-seafood-house-seafood-boil.jpg",
+    "alt": "Seafood boil at Gourmet Seafood House",
+    "w": 1255,
+    "h": 1331,
+    "credit": "Photo: Potcake",
+    "href": "/business/gourmet-seafood-house"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/gourmet-seafood-house-burger.jpg",
+    "alt": "Shrimp-topped burger and curly fries at Gourmet Seafood House",
+    "w": 1400,
+    "h": 808,
+    "credit": "Photo: Potcake",
+    "href": "/business/gourmet-seafood-house"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/british-colonial-pool-beach.jpg",
+    "alt": "The pools and beach at the British Colonial, with the harbour beyond",
+    "w": 1381,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/british-colonial-nassau"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/british-colonial-garden.jpg",
+    "alt": "The gardens at the British Colonial",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/british-colonial-nassau"
+  },
+  {
+    "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/pasta-alfredo-vegetables.jpg",
     "alt": "Ribbon pasta in cream sauce with vegetables, Nassau",
     "w": 1350,

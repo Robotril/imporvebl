@@ -42,6 +42,11 @@ G = [
     (N, "greek-lamb-chops-takeout-2.jpg", "Takeout lamb chops from Acropolis Cafe", (0.05, 0.2, 0.95, 0.95), 0, [], "acropolis-cafe", None),
     (N, "cheeseburger-fries.jpg", "Double cheeseburger at the British Colonial", (0, 0.24, 0.92, 1), 0, [], "british-colonial-nassau", None),
     (N, "twisted-lime-burger.jpg", "Burger and fries at Twisted Lime", (0.04, 0.16, 0.98, 0.86), 90, [], "twisted-lime-restaurant-and-sports-bar", None),
+    (N, "oku-sushi-board.jpg", "A board of rolls at Oku Sushi Bar", (0.2, 0.3, 0.97, 0.85), 0, [], "oku-sushi-bar", None),
+    (N, "gourmet-seafood-house-seafood-boil.jpg", "Seafood boil at Gourmet Seafood House", (0.05, 0.12, 0.88, 0.78), 0, [], "gourmet-seafood-house", None),
+    (N, "gourmet-seafood-house-burger.jpg", "Shrimp-topped burger and curly fries at Gourmet Seafood House", (0, 0.2, 1, 0.97), 0, [], "gourmet-seafood-house", None),
+    (N, "british-colonial-pool-beach.jpg", "The pools and beach at the British Colonial, with the harbour beyond", (0, 0.12, 1, 0.88), 0, [], "british-colonial-nassau", None),
+    (N, "british-colonial-garden.jpg", "The gardens at the British Colonial", None, 0, [], "british-colonial-nassau", None),
     (N, "pasta-alfredo-vegetables.jpg", "Ribbon pasta in cream sauce with vegetables, Nassau", (0.05, 0.15, 0.95, 0.85), 0, [], None, None),
     (N, "island-queen-coconut-water.jpg", "Island Queen coconut water", None, 0, [], None, None),
     # ── Eleuthera ────────────────────────────────────────────
