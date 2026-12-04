@@ -636,9 +636,42 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/lake-pan-poster.jpg",
+    "video": "/photos/gallery/san-salvador/lake-pan.mp4",
+    "alt": "An inland lake on a still afternoon",
+    "w": 720,
+    "h": 1280,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
     "src": "/photos/gallery/san-salvador/tide-pool-ripples.jpg",
     "alt": "Sand ripples in a shallow tide pool",
     "w": 628,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/wing-over-inland-lakes.jpg",
+    "alt": "Coming in to land over San Salvador's inland lakes",
+    "w": 1346,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/queens-highway-sea-wall.jpg",
+    "alt": "The coast road beside the sea wall",
+    "w": 1400,
+    "h": 1157,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/wing-over-clouds-coast.jpg",
+    "alt": "Clouds over the coast from the plane",
+    "w": 1050,
     "h": 1400,
     "credit": "Photo: Potcake"
   }

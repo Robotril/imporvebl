@@ -14,3 +14,7 @@ Supplied 2026-12-04. Our own; credit "Photo: Potcake". Shown in the San Salvador
 | flying-into-san-salvador.jpg | From the plane window: the airport runway, the west-coast beach and reef, and the lakes behind |
 | tide-pool-ripples.jpg | Sand ripples under a shallow tide pool in evening light |
 | clear-pools-below-cliffs.mp4 (+ .jpg poster) | Clear pools in the reef flat below white limestone cliffs (first 3 s only; the rest shows a person) |
+| wing-over-clouds-coast.jpg | Through a hazy plane window: the wing over clouds and the turquoise coast below |
+| wing-over-inland-lakes.jpg | The wing over San Salvador's inland lakes and the airport runway on approach |
+| queens-highway-sea-wall.jpg | Driving the coast road beside the sea wall under a cloudy sky (cropped above the dashboard on the site) |
+| lake-pan.mp4 (+ .jpg poster) | A slow pan across an inland lake with a coconut palm, clouds reflected in the water |

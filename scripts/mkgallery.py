@@ -90,6 +90,9 @@ G = [
     (SS, "lake-palm-reflections.jpg", "Clouds reflected in one of San Salvador's inland lakes", (0, 0, 1, 0.8), 0, [], None, None),
     (SS, "ironshore-tide-pools.jpg", "Tide pools on the ironshore at low tide", None, 0, [], None, None),
     (SS, "tide-pool-ripples.jpg", "Sand ripples in a shallow tide pool", None, 0, [], None, None),
+    (SS, "wing-over-inland-lakes.jpg", "Coming in to land over San Salvador's inland lakes", (0, 0, 1, 0.78), 0, [], None, None),
+    (SS, "queens-highway-sea-wall.jpg", "The coast road beside the sea wall", (0, 0, 1, 0.62), 0, [], None, None),
+    (SS, "wing-over-clouds-coast.jpg", "Clouds over the coast from the plane", None, 0, [], None, None),
 ]
 
 shutil.rmtree(OUT, ignore_errors=True)
@@ -124,6 +127,7 @@ CLIPS = [
     (SS, "lakes-from-above", "Looking out over San Salvador's inland lakes", 2),
     (SS, "iguana-on-beach", "A rock iguana crossing the beach", 4),
     (SS, "clear-pools-below-cliffs", "Clear pools in the reef flat below the cliffs", 7),
+    (SS, "lake-pan", "An inland lake on a still afternoon", 9),
 ]
 for island, base, cap, pos in CLIPS:
     fo = FOLDER[island]
