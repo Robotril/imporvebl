@@ -558,6 +558,89 @@ export const gallery: GalleryItem[] = [
     "w": 1240,
     "h": 1250,
     "credit": "Print on display at a car rental office near Exuma International Airport. Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/rocky-beach-reef.jpg",
+    "alt": "White sand, dark rocks and clear water over the reef, San Salvador",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/flying-into-san-salvador.jpg",
+    "alt": "Flying into San Salvador: the runway, the west-coast beach and the lakes behind",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/lakes-from-above-poster.jpg",
+    "video": "/photos/gallery/san-salvador/lakes-from-above.mp4",
+    "alt": "Looking out over San Salvador's inland lakes",
+    "w": 720,
+    "h": 1280,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/sunset-through-beach-bar.jpg",
+    "alt": "Sunset over calm water, seen from a beach bar",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/iguana-on-beach-poster.jpg",
+    "video": "/photos/gallery/san-salvador/iguana-on-beach.mp4",
+    "alt": "A rock iguana crossing the beach",
+    "w": 960,
+    "h": 540,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/beach-under-casuarinas.jpg",
+    "alt": "A wide beach under the casuarinas",
+    "w": 997,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/lake-palm-reflections.jpg",
+    "alt": "Clouds reflected in one of San Salvador's inland lakes",
+    "w": 1312,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/clear-pools-below-cliffs-poster.jpg",
+    "video": "/photos/gallery/san-salvador/clear-pools-below-cliffs.mp4",
+    "alt": "Clear pools in the reef flat below the cliffs",
+    "w": 960,
+    "h": 540,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/ironshore-tide-pools.jpg",
+    "alt": "Tide pools on the ironshore at low tide",
+    "w": 628,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "san-salvador",
+    "src": "/photos/gallery/san-salvador/tide-pool-ripples.jpg",
+    "alt": "Sand ripples in a shallow tide pool",
+    "w": 628,
+    "h": 1400,
+    "credit": "Photo: Potcake"
   }
 ];
 

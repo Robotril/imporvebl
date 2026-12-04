@@ -21,7 +21,7 @@ export const photos: Record<string, Photo> = {
   "island-exuma": P("bs-exuma-sandbar.jpg", "Turquoise water stretching to a long white sandbar with boats, Exuma", "Potcake", "50% 60%"),
   "island-andros": P("andros-aerial.jpg", "The coast of Andros from the air, with shallow flats and the deep Tongue of the Ocean", "Conch Sound, Andros, Jstuby, CC0"),
   "island-long-island": P("bs-long-island-beach.jpg", "An empty white-sand beach and turquoise water under big clouds, Long Island", "Potcake", "50% 55%"),
-  "island-san-salvador": P("san-salvador.jpg", "An inland lake on San Salvador under a wide sky", "San Salvador, Rüdiger Stehn, CC BY-SA 2.0"),
+  "island-san-salvador": P("bs-san-salvador-beach.jpg", "White sand, dark rocks and clear water over the reef, San Salvador", "Potcake", "50% 55%"),
   "exp-pigs": P("big-major-cay-pigs.jpg", "Pigs wading in clear water at Big Major Cay, Exuma, with gulls on the sand", "Pigs on the beach, cdorobek, CC BY 2.0"),
   "exp-bluehole": P("bs-deans-blue-hole.jpg", "Dean's Blue Hole, Long Island, with the freediving platform on the deep water", "Potcake", "50% 60%"),
   "exp-pinksand": P("pink-sands.jpg", "Pink Sands Beach on Harbour Island, pale pink sand and turquoise water", "Pink Sands Beach, Mike's Birds, CC BY-SA 2.0"),
