@@ -83,6 +83,7 @@ G = [
     (N, "cinko-beet-salad.jpg", "Beet salad at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
     (N, "cinko-coconut-flan.jpg", "Coconut flan with berries at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
     (N, "cinko-lychee-cocktail.jpg", "Lychee cocktail at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
+    (N, "goodies-cracked-conch.jpg", "Cracked conch, fries and a roll from Goodies", None, 0, [], "goodies", None),
     (N, "pineapple-plant.jpg", "A pineapple ripening in a New Providence yard", None, 0, [], None, None),
     (N, "lily-pond-garden.jpg", "Water lilies in a small garden pond", (0, 0, 1, 0.8), 0, [], None, None),
     (N, "island-queen-coconut-water.jpg", "Island Queen coconut water", None, 0, [], None, None),

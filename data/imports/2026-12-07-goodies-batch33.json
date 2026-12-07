@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Goodies",
+  "categoryId": "bahamian-food",
+  "subcategories": [
+   "takeaway"
+  ],
+  "description": "Takeaway serving cracked conch with fries and a roll.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "services": [
+   "Takeout"
+  ],
+  "tags": [
+   "cracked conch",
+   "takeaway",
+   "fries"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Visited by Potcake, checked 2026-12-07. Address not yet confirmed; location pin approximate. Photo by Potcake."
+ }
+]

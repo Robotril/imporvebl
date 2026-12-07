@@ -628,6 +628,15 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/goodies-cracked-conch.jpg",
+    "alt": "Cracked conch, fries and a roll from Goodies",
+    "w": 635,
+    "h": 717,
+    "credit": "Photo: Potcake",
+    "href": "/business/goodies"
+  },
+  {
+    "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/pineapple-plant.jpg",
     "alt": "A pineapple ripening in a New Providence yard",
     "w": 1050,

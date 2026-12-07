@@ -1,0 +1,13 @@
+[
+ {
+  "match": {
+   "name": "Goodies",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/gallery/nassau/goodies-cracked-conch.jpg",
+   "photoCredit": "Photo: Potcake. Cracked conch.",
+   "longDescription": "Goodies is a Bahamian restaurant in Nassau. Takeaway serving cracked conch with fries and a roll. Listed service: Takeout. Good to know: cracked conch, takeaway, fries. Local spots can sell out of popular dishes by late afternoon, so earlier is safer."
+  }
+ }
+]
