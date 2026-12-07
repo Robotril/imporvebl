@@ -116,7 +116,7 @@ G = [
     (LI, "resort-pool-night.jpg", "A resort pool at night, Long Island", None, 0, [], None, None),
     (LI, "resort-garden-walkway.jpg", "A garden walkway at a Long Island resort", None, 0, [], None, None),
     (LI, "resort-rooms-dusk.jpg", "Resort rooms at dusk, Long Island", None, 0, [], None, None),
-    (LI, "resort-cracked-conch.jpg", "Cracked conch at a Long Island resort", None, 0, [], None, None),
+    (LI, "resort-cracked-conch.jpg", "Fish bites at a Long Island resort", None, 0, [], None, None),
     (LI, "under-the-sun-tacos.jpg", "Tacos and fries at It's All Under the Sun", None, 0, [], "its-all-under-the-sun-coffee-cafe", None),
     (LI, "under-the-sun-quesadilla.jpg", "Quesadilla, fries and lemonade at It's All Under the Sun", None, 0, [], "its-all-under-the-sun-coffee-cafe", None),
     (LI, "under-the-sun-burger.jpg", "Burger at It's All Under the Sun", None, 0, [], "its-all-under-the-sun-coffee-cafe", None),

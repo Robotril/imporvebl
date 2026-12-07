@@ -895,7 +895,7 @@ export const gallery: GalleryItem[] = [
   {
     "island": "long-island",
     "src": "/photos/gallery/long-island/resort-cracked-conch.jpg",
-    "alt": "Cracked conch at a Long Island resort",
+    "alt": "Fish bites at a Long Island resort",
     "w": 1050,
     "h": 1400,
     "credit": "Photo: Potcake"
