@@ -1,0 +1,45 @@
+[
+ {
+  "match": {
+   "name": "It's All Under the Sun Coffee Cafe",
+   "islandId": "long-island"
+  },
+  "patch": {
+   "photo": "/photos/gallery/long-island/under-the-sun-tacos.jpg",
+   "photoCredit": "Photo: Potcake. Tacos and fries.",
+   "longDescription": "You'll find It's All Under the Sun Coffee Cafe, a café, in Mangrove Bush, Long Island. Cafe with indoor and outdoor seating serving breakfast and lunch: deli sandwiches, sweet potato fries, coffee, iced tea, salads, lemonade and milkshakes; also sells souvenirs, postcards and handmade jewelry. The address on record is Queen's Highway, Mangrove Bush. Good to know: cafe, breakfast, lunch, souvenirs. You can reach them by phone or by email. Small cafés can close early afternoon; call ahead if you're planning a late visit. This listing was compiled from public listings and a visit and hasn't been confirmed by the business yet. If it's yours, claim it to correct anything."
+  }
+ },
+ {
+  "match": {
+   "name": "Gordon's Beach Bar and Grill",
+   "islandId": "long-island"
+  },
+  "patch": {
+   "photo": "/photos/gallery/long-island/gordons-cracked-conch.jpg",
+   "photoCredit": "Photo: Potcake. Cracked conch and fries.",
+   "longDescription": "You'll find Gordon's Beach Bar and Grill, a bar, in Gordon's, Long Island. Beach bar at Gordon's Beach in the far south of Long Island; known for grouper and cracked conch, with beach chairs and umbrellas to rent. Good to know: beach bar, cracked conch, grouper, beach chairs. Check whether food is served and until what time. This listing was compiled from public listings and a visit and hasn't been confirmed by the business yet. If it's yours, claim it to correct anything."
+  }
+ },
+ {
+  "match": {
+   "name": "Letta's Restaurant",
+   "islandId": "long-island"
+  },
+  "patch": {
+   "photo": "/photos/gallery/long-island/shaded-deck.jpg",
+   "photoCredit": "Photo: Potcake. The deck.",
+   "longDescription": "You'll find Letta's Restaurant, a Bahamian restaurant, in Long Island. Roadside restaurant with a covered patio and deck; the menu boards list burgers, souse, johnny cake and stew fish. Good to know: souse, stew fish, johnny cake, burgers. Local spots can sell out of popular dishes by late afternoon, so earlier is safer."
+  }
+ },
+ {
+  "match": {
+   "name": "Graycliff Hotel & Restaurant",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/gallery/nassau/graycliff-salmon.jpg",
+   "photoCredit": "Photo: Potcake. Salmon with cream sauce."
+  }
+ }
+]

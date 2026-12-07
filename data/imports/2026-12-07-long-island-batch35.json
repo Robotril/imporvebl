@@ -1,0 +1,86 @@
+[
+ {
+  "name": "It's All Under the Sun Coffee Cafe",
+  "categoryId": "cafes",
+  "subcategories": [],
+  "description": "Cafe with indoor and outdoor seating serving breakfast and lunch: deli sandwiches, sweet potato fries, coffee, iced tea, salads, lemonade and milkshakes; also sells souvenirs, postcards and handmade jewelry.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "long-island",
+    "settlement": "Mangrove Bush",
+    "lat": 23.22,
+    "lng": -75.1,
+    "address": "Queen's Highway, Mangrove Bush"
+   }
+  ],
+  "phone": "+1 242-337-0199",
+  "email": "underthesunbahamas@gmail.com",
+  "services": [],
+  "tags": [
+   "cafe",
+   "breakfast",
+   "lunch",
+   "souvenirs"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "long-island"
+  ],
+  "source": "Third-party listing (Bahamas Ministry of Tourism, bahamas.com), checked 2026-12-07. Not yet confirmed with the business. Location pin approximate. Photo by Potcake."
+ },
+ {
+  "name": "Gordon's Beach Bar and Grill",
+  "categoryId": "bars",
+  "subcategories": [],
+  "description": "Beach bar at Gordon's Beach in the far south of Long Island; known for grouper and cracked conch, with beach chairs and umbrellas to rent.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "long-island",
+    "settlement": "Gordon's",
+    "lat": 22.89,
+    "lng": -74.86
+   }
+  ],
+  "services": [],
+  "tags": [
+   "beach bar",
+   "cracked conch",
+   "grouper",
+   "beach chairs"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "long-island"
+  ],
+  "source": "Third-party listings (Wanderlog reviews), checked 2026-12-07, plus a Potcake visit. Not yet confirmed with the business. Location pin approximate. Photo by Potcake."
+ },
+ {
+  "name": "Letta's Restaurant",
+  "categoryId": "bahamian-food",
+  "subcategories": [],
+  "description": "Roadside restaurant with a covered patio and deck; the menu boards list burgers, souse, johnny cake and stew fish.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "long-island",
+    "settlement": "Long Island",
+    "lat": 23.3,
+    "lng": -75.1
+   }
+  ],
+  "services": [],
+  "tags": [
+   "souse",
+   "stew fish",
+   "johnny cake",
+   "burgers"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "long-island"
+  ],
+  "source": "Visited by Potcake, checked 2026-12-07. Address not yet confirmed; location pin approximate. Photo by Potcake."
+ }
+]

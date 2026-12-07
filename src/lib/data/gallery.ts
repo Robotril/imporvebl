@@ -691,6 +691,69 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/graycliff-octopus-salad.jpg",
+    "alt": "Octopus salad at Graycliff",
+    "w": 822,
+    "h": 718,
+    "credit": "Photo: Potcake",
+    "href": "/business/graycliff-hotel-and-restaurant"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/graycliff-salmon.jpg",
+    "alt": "Salmon with cream sauce at Graycliff",
+    "w": 1012,
+    "h": 633,
+    "credit": "Photo: Potcake",
+    "href": "/business/graycliff-hotel-and-restaurant"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/graycliff-sliders.jpg",
+    "alt": "Sliders and fries at Graycliff",
+    "w": 1125,
+    "h": 844,
+    "credit": "Photo: Potcake",
+    "href": "/business/graycliff-hotel-and-restaurant"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/social-house-dynamite-shrimp.jpg",
+    "alt": "Dynamite shrimp at Social House",
+    "w": 1125,
+    "h": 844,
+    "credit": "Photo: Potcake",
+    "href": "/business/social-house"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/social-house-crispy-rice-2.jpg",
+    "alt": "Crispy rice at Social House",
+    "w": 1125,
+    "h": 693,
+    "credit": "Photo: Potcake",
+    "href": "/business/social-house"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/social-house-caesar.jpg",
+    "alt": "Caesar salad at Social House",
+    "w": 1125,
+    "h": 743,
+    "credit": "Photo: Potcake",
+    "href": "/business/social-house"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/social-house-grilled-burger.jpg",
+    "alt": "Grilled burger with an onion ring at Social House",
+    "w": 1125,
+    "h": 844,
+    "credit": "Photo: Potcake",
+    "href": "/business/social-house"
+  },
+  {
+    "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/pineapple-plant.jpg",
     "alt": "A pineapple ripening in a New Providence yard",
     "w": 1050,
@@ -752,6 +815,117 @@ export const gallery: GalleryItem[] = [
     "w": 1050,
     "h": 1400,
     "credit": "Photo: Potcake"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/dogs-on-the-beach.jpg",
+    "alt": "Two dogs on a Long Island beach",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/shaded-deck.jpg",
+    "alt": "The deck at Letta's",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/lettas-restaurant"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/roadside-restaurant-patio.jpg",
+    "alt": "Under the roof at Letta's, with the menu boards",
+    "w": 968,
+    "h": 909,
+    "credit": "Photo: Potcake",
+    "href": "/business/lettas-restaurant"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/lettas-menu-signs.jpg",
+    "alt": "Menu signs at Letta's",
+    "w": 945,
+    "h": 585,
+    "credit": "Photo: Potcake",
+    "href": "/business/lettas-restaurant"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/gordons-cracked-conch.jpg",
+    "alt": "Cracked conch and fries at Gordon's Beach Bar and Grill",
+    "w": 1125,
+    "h": 844,
+    "credit": "Photo: Potcake",
+    "href": "/business/gordons-beach-bar-and-grill"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/resort-main-building-night.jpg",
+    "alt": "A Long Island resort at dusk",
+    "w": 1125,
+    "h": 735,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/resort-pool-night.jpg",
+    "alt": "A resort pool at night, Long Island",
+    "w": 1125,
+    "h": 1095,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/resort-garden-walkway.jpg",
+    "alt": "A garden walkway at a Long Island resort",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/resort-rooms-dusk.jpg",
+    "alt": "Resort rooms at dusk, Long Island",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/resort-cracked-conch.jpg",
+    "alt": "Cracked conch at a Long Island resort",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/under-the-sun-tacos.jpg",
+    "alt": "Tacos and fries at It's All Under the Sun",
+    "w": 956,
+    "h": 844,
+    "credit": "Photo: Potcake",
+    "href": "/business/its-all-under-the-sun-coffee-cafe"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/under-the-sun-quesadilla.jpg",
+    "alt": "Quesadilla, fries and lemonade at It's All Under the Sun",
+    "w": 1046,
+    "h": 844,
+    "credit": "Photo: Potcake",
+    "href": "/business/its-all-under-the-sun-coffee-cafe"
+  },
+  {
+    "island": "long-island",
+    "src": "/photos/gallery/long-island/under-the-sun-burger.jpg",
+    "alt": "Burger at It's All Under the Sun",
+    "w": 1125,
+    "h": 717,
+    "credit": "Photo: Potcake",
+    "href": "/business/its-all-under-the-sun-coffee-cafe"
   },
   {
     "island": "long-island",
@@ -986,6 +1160,30 @@ export const gallery: GalleryItem[] = [
     "h": 1080,
     "credit": "Photo: Potcake",
     "href": "/business/augusta-bay"
+  },
+  {
+    "island": "exuma",
+    "src": "/photos/gallery/exuma/steps-down-to-the-sea.jpg",
+    "alt": "Steps down to the sea, Exuma",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "exuma",
+    "src": "/photos/gallery/exuma/waves-on-the-rocks.jpg",
+    "alt": "Waves on the rocks, Exuma",
+    "w": 1125,
+    "h": 1230,
+    "credit": "Photo: Potcake"
+  },
+  {
+    "island": "exuma",
+    "src": "/photos/gallery/exuma/beach-through-casuarinas.jpg",
+    "alt": "A beach through the casuarinas, Exuma",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake"
   },
   {
     "island": "exuma",
