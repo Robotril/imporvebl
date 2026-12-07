@@ -664,6 +664,33 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/british-colonial-cheeseburger.jpg",
+    "alt": "Cheeseburger and fries at the British Colonial",
+    "w": 990,
+    "h": 784,
+    "credit": "Photo: Potcake",
+    "href": "/business/british-colonial-nassau"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/british-colonial-crispy-roll.jpg",
+    "alt": "Crispy-topped sushi roll at the British Colonial",
+    "w": 1012,
+    "h": 456,
+    "credit": "Photo: Potcake",
+    "href": "/business/british-colonial-nassau"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/bamboo-shack-cracked-conch.jpg",
+    "alt": "Cracked conch and fries from Bamboo Shack",
+    "w": 1001,
+    "h": 1227,
+    "credit": "Photo: Potcake",
+    "href": "/business/bamboo-shack-gladstone-road"
+  },
+  {
+    "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/pineapple-plant.jpg",
     "alt": "A pineapple ripening in a New Providence yard",
     "w": 1050,
