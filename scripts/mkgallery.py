@@ -71,18 +71,18 @@ G = [
     (N, "oku-dynamite-shrimp.jpg", "Dynamite shrimp at Oku", None, 0, [], "oku-sushi-bar", None),
     (N, "oku-fried-rice.jpg", "Fried rice with a poached egg at Oku", None, 0, [], "oku-sushi-bar", None),
     (N, "oku-caesar-salad.jpg", "Caesar salad at Oku", None, 0, [], "oku-sushi-bar", None),
-    (N, "../_cropped_anuk-glazed-wings.jpg", "Glazed wings at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
-    (N, "../_cropped_anuk-tacos-and-corn.jpg", "Tacos, street corn and a cocktail at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
-    (N, "../_cropped_anuk-salmon-sandwich.jpg", "Grilled salmon sandwich at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
-    (N, "../_cropped_anuk-burger-and-fries.jpg", "Burger and fries at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
-    (N, "../_cropped_anuk-mash-and-fries.jpg", "Mashed potatoes and fries at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
-    (N, "../_cropped_cinko-fish-curry.jpg", "Fish in coconut curry at Cinko, Baha Mar", None, 0, [], "cinko-asian-latino-grill", None),
-    (N, "../_cropped_cinko-chicken-skewers.jpg", "Chicken skewers with chimichurri potatoes at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
-    (N, "../_cropped_cinko-short-rib-tacos.jpg", "Short rib tacos at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
-    (N, "../_cropped_cinko-crispy-roll.jpg", "Crispy-topped roll at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
-    (N, "../_cropped_cinko-beet-salad.jpg", "Beet salad at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
-    (N, "../_cropped_cinko-coconut-flan.jpg", "Coconut flan with berries at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
-    (N, "../_cropped_cinko-lychee-cocktail.jpg", "Lychee cocktail at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
+    (N, "anuk-glazed-wings.jpg", "Glazed wings at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
+    (N, "anuk-tacos-and-corn.jpg", "Tacos, street corn and a cocktail at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
+    (N, "anuk-salmon-sandwich.jpg", "Grilled salmon sandwich at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
+    (N, "anuk-burger-and-fries.jpg", "Burger and fries at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
+    (N, "anuk-mash-and-fries.jpg", "Mashed potatoes and fries at Anuk", None, 0, [], "anuk-restaurant-and-lounge", None),
+    (N, "cinko-fish-curry.jpg", "Fish in coconut curry at Cinko, Baha Mar", None, 0, [], "cinko-asian-latino-grill", None),
+    (N, "cinko-chicken-skewers.jpg", "Chicken skewers with chimichurri potatoes at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
+    (N, "cinko-short-rib-tacos.jpg", "Short rib tacos at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
+    (N, "cinko-crispy-roll.jpg", "Crispy-topped roll at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
+    (N, "cinko-beet-salad.jpg", "Beet salad at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
+    (N, "cinko-coconut-flan.jpg", "Coconut flan with berries at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
+    (N, "cinko-lychee-cocktail.jpg", "Lychee cocktail at Cinko", None, 0, [], "cinko-asian-latino-grill", None),
     (N, "pineapple-plant.jpg", "A pineapple ripening in a New Providence yard", None, 0, [], None, None),
     (N, "lily-pond-garden.jpg", "Water lilies in a small garden pond", (0, 0, 1, 0.8), 0, [], None, None),
     (N, "island-queen-coconut-water.jpg", "Island Queen coconut water", None, 0, [], None, None),
@@ -116,12 +116,12 @@ G = [
     (LI, "sheep-by-wooden-shed.jpg", "Sheep in the shade", None, 0, [], None, None),
     (LI, "goat-by-wooden-shed-van.jpg", "A goat resting in the shade", None, 0, [(0.86, 0.23, 0.96, 0.29)], None, None),
     # ── Exuma ────────────────────────────────────────────────
-    (EX, "../_cropped_shirleys-fried-fish-plate.jpg", "Fried fish, peas 'n' rice and coleslaw from Shirley's, Exuma", None, 0, [], "shirleys-seafood-restaurant", None),
-    (EX, "../_cropped_shirleys-seafood-pasta.jpg", "Seafood pasta from Shirley's", None, 0, [], "shirleys-seafood-restaurant", None),
-    (EX, "../_cropped_shirleys-mac-and-veg.jpg", "Baked mac and cheese with vegetables from Shirley's", None, 0, [], "shirleys-seafood-restaurant", None),
-    (EX, "../_cropped_augusta-bay-breakfast.jpg", "Breakfast at Augusta Bay, Exuma", None, 0, [], "augusta-bay", None),
-    (EX, "../_cropped_augusta-bay-pancakes.jpg", "Pancakes at Augusta Bay", None, 0, [], "augusta-bay", None),
-    (EX, "../_cropped_augusta-bay-breakfast-2.jpg", "Eggs, bacon and potatoes at Augusta Bay", None, 0, [], "augusta-bay", None),
+    (EX, "shirleys-fried-fish-plate.jpg", "Fried fish, peas 'n' rice and coleslaw from Shirley's, Exuma", None, 0, [], "shirleys-seafood-restaurant", None),
+    (EX, "shirleys-seafood-pasta.jpg", "Seafood pasta from Shirley's", None, 0, [], "shirleys-seafood-restaurant", None),
+    (EX, "shirleys-mac-and-veg.jpg", "Baked mac and cheese with vegetables from Shirley's", None, 0, [], "shirleys-seafood-restaurant", None),
+    (EX, "augusta-bay-breakfast.jpg", "Breakfast at Augusta Bay, Exuma", None, 0, [], "augusta-bay", None),
+    (EX, "augusta-bay-pancakes.jpg", "Pancakes at Augusta Bay", None, 0, [], "augusta-bay", None),
+    (EX, "augusta-bay-breakfast-2.jpg", "Eggs, bacon and potatoes at Augusta Bay", None, 0, [], "augusta-bay", None),
     (EX, "sandbar-boats-turquoise.jpg", "Boats on a sandbar in the Exuma shallows", (0, 0, 1, 0.8), 0, [], None, None),
     (EX, "sandbar-boats-branch.jpg", "Looking out to the sandbar", None, 0, [], None, None),
     (EX, "shipwreck-shallows-1.jpg", "A shipwreck in the shallows off a white beach", None, 0, [], None, None),
@@ -158,7 +158,7 @@ for island, f, cap, box, rot, blurs, slug, credit in G:
         im = im.crop((int(box[0] * w), int(box[1] * h), int(box[2] * w), int(box[3] * h)))
     im.thumbnail((1400, 1400))
     os.makedirs(f"{OUT}/{FOLDER[island]}", exist_ok=True)
-    name = re.sub(r"\.jpg$", "", f).replace("../_cropped_", "")
+    name = re.sub(r"\.jpg$", "", f).replace("", "")
     im.save(f"{OUT}/{FOLDER[island]}/{name}.jpg", quality=80, optimize=True, progressive=True)
     it = {"island": island, "src": f"/photos/gallery/{FOLDER[island]}/{name}.jpg", "alt": cap, "w": im.width, "h": im.height, "credit": credit or BS}
     if slug:
