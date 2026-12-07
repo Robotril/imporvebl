@@ -637,6 +637,33 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/out-east-wings-wedges.jpg",
+    "alt": "Wings and potato wedges from Out East",
+    "w": 1265,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/out-east-restaurant"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/out-east-wings-wedges-2.jpg",
+    "alt": "Glazed wings over wedges from Out East",
+    "w": 1309,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/out-east-restaurant"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/out-east-wings-wedges-3.jpg",
+    "alt": "Wings and wedges with ketchup from Out East",
+    "w": 1312,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/out-east-restaurant"
+  },
+  {
+    "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/pineapple-plant.jpg",
     "alt": "A pineapple ripening in a New Providence yard",
     "w": 1050,

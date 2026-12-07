@@ -1,0 +1,13 @@
+[
+ {
+  "match": {
+   "name": "Out East Restaurant",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/gallery/nassau/out-east-wings-wedges.jpg",
+   "photoCredit": "Photo: Potcake. Wings and wedges.",
+   "longDescription": "Out East Restaurant is a restaurant located in Eastern New Providence, Nassau & Paradise Island. Takeaway serving glazed fried chicken wings with potato wedges. Listed service: Takeout. Good to know: wings, wedges, takeaway, chicken. Many island restaurants take cash and cards, but smaller spots may prefer cash."
+  }
+ }
+]

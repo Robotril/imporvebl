@@ -1,0 +1,33 @@
+[
+ {
+  "name": "Out East Restaurant",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "takeaway"
+  ],
+  "description": "Takeaway serving glazed fried chicken wings with potato wedges.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Eastern New Providence",
+    "lat": 25.06,
+    "lng": -77.3
+   }
+  ],
+  "services": [
+   "Takeout"
+  ],
+  "tags": [
+   "wings",
+   "wedges",
+   "takeaway",
+   "chicken"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Visited by Potcake, checked 2026-12-07. Address not yet confirmed; location pin approximate. Photo by Potcake."
+ }
+]
