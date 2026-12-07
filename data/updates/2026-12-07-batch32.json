@@ -1,0 +1,43 @@
+[
+ {
+  "match": {
+   "name": "Anuk Restaurant and Lounge",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/gallery/nassau/anuk-tacos-and-corn.jpg",
+   "photoCredit": "Photo: Potcake. Tacos, street corn and a cocktail."
+  }
+ },
+ {
+  "match": {
+   "name": "Cinko Asian Latino Grill",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/gallery/nassau/cinko-fish-curry.jpg",
+   "photoCredit": "Photo: Potcake. Fish in coconut curry.",
+   "longDescription": "Cinko Asian Latino Grill is a restaurant located in Cable Beach, Nassau & Paradise Island. Kosher Asian-Latino grill inside the Grand Hyatt Baha Mar, certified by Chabad of The Bahamas; dinner Sunday to Thursday. The address on record is Grand Hyatt Baha Mar, Cable Beach, Nassau. Listed service: Dine-in. Good to know: kosher, asian, latin, baha mar. You can reach them through its website. Opening hours are shown below as published by the business; they haven't been confirmed by Potcake yet. Opening hours on the islands can change with the season, so it's worth calling before you head over."
+  }
+ },
+ {
+  "match": {
+   "name": "Shirley's Seafood Restaurant",
+   "islandId": "exuma"
+  },
+  "patch": {
+   "photo": "/photos/gallery/exuma/shirleys-fried-fish-plate.jpg",
+   "photoCredit": "Photo: Potcake. Fried fish plate."
+  }
+ },
+ {
+  "match": {
+   "name": "Augusta Bay",
+   "islandId": "exuma"
+  },
+  "patch": {
+   "photo": "/photos/gallery/exuma/augusta-bay-breakfast.jpg",
+   "photoCredit": "Photo: Potcake. Breakfast."
+  }
+ }
+]

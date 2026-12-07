@@ -520,6 +520,114 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/anuk-glazed-wings.jpg",
+    "alt": "Glazed wings at Anuk",
+    "w": 943,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/anuk-restaurant-and-lounge"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/anuk-tacos-and-corn.jpg",
+    "alt": "Tacos, street corn and a cocktail at Anuk",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/anuk-restaurant-and-lounge"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/anuk-salmon-sandwich.jpg",
+    "alt": "Grilled salmon sandwich at Anuk",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/anuk-restaurant-and-lounge"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/anuk-burger-and-fries.jpg",
+    "alt": "Burger and fries at Anuk",
+    "w": 810,
+    "h": 1050,
+    "credit": "Photo: Potcake",
+    "href": "/business/anuk-restaurant-and-lounge"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/anuk-mash-and-fries.jpg",
+    "alt": "Mashed potatoes and fries at Anuk",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/anuk-restaurant-and-lounge"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/cinko-fish-curry.jpg",
+    "alt": "Fish in coconut curry at Cinko, Baha Mar",
+    "w": 844,
+    "h": 1020,
+    "credit": "Photo: Potcake",
+    "href": "/business/cinko-asian-latino-grill"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/cinko-chicken-skewers.jpg",
+    "alt": "Chicken skewers with chimichurri potatoes at Cinko",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/cinko-asian-latino-grill"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/cinko-short-rib-tacos.jpg",
+    "alt": "Short rib tacos at Cinko",
+    "w": 855,
+    "h": 1320,
+    "credit": "Photo: Potcake",
+    "href": "/business/cinko-asian-latino-grill"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/cinko-crispy-roll.jpg",
+    "alt": "Crispy-topped roll at Cinko",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/cinko-asian-latino-grill"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/cinko-beet-salad.jpg",
+    "alt": "Beet salad at Cinko",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/cinko-asian-latino-grill"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/cinko-coconut-flan.jpg",
+    "alt": "Coconut flan with berries at Cinko",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/cinko-asian-latino-grill"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/cinko-lychee-cocktail.jpg",
+    "alt": "Lychee cocktail at Cinko",
+    "w": 1050,
+    "h": 1400,
+    "credit": "Photo: Potcake",
+    "href": "/business/cinko-asian-latino-grill"
+  },
+  {
+    "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/pineapple-plant.jpg",
     "alt": "A pineapple ripening in a New Providence yard",
     "w": 1050,
@@ -761,6 +869,60 @@ export const gallery: GalleryItem[] = [
     "w": 1050,
     "h": 1400,
     "credit": "Photo: Potcake"
+  },
+  {
+    "island": "exuma",
+    "src": "/photos/gallery/exuma/shirleys-fried-fish-plate.jpg",
+    "alt": "Fried fish, peas 'n' rice and coleslaw from Shirley's, Exuma",
+    "w": 844,
+    "h": 844,
+    "credit": "Photo: Potcake",
+    "href": "/business/shirleys-seafood-restaurant"
+  },
+  {
+    "island": "exuma",
+    "src": "/photos/gallery/exuma/shirleys-seafood-pasta.jpg",
+    "alt": "Seafood pasta from Shirley's",
+    "w": 990,
+    "h": 725,
+    "credit": "Photo: Potcake",
+    "href": "/business/shirleys-seafood-restaurant"
+  },
+  {
+    "island": "exuma",
+    "src": "/photos/gallery/exuma/shirleys-mac-and-veg.jpg",
+    "alt": "Baked mac and cheese with vegetables from Shirley's",
+    "w": 1125,
+    "h": 1066,
+    "credit": "Photo: Potcake",
+    "href": "/business/shirleys-seafood-restaurant"
+  },
+  {
+    "island": "exuma",
+    "src": "/photos/gallery/exuma/augusta-bay-breakfast.jpg",
+    "alt": "Breakfast at Augusta Bay, Exuma",
+    "w": 1125,
+    "h": 1275,
+    "credit": "Photo: Potcake",
+    "href": "/business/augusta-bay"
+  },
+  {
+    "island": "exuma",
+    "src": "/photos/gallery/exuma/augusta-bay-pancakes.jpg",
+    "alt": "Pancakes at Augusta Bay",
+    "w": 1035,
+    "h": 1125,
+    "credit": "Photo: Potcake",
+    "href": "/business/augusta-bay"
+  },
+  {
+    "island": "exuma",
+    "src": "/photos/gallery/exuma/augusta-bay-breakfast-2.jpg",
+    "alt": "Eggs, bacon and potatoes at Augusta Bay",
+    "w": 1035,
+    "h": 1080,
+    "credit": "Photo: Potcake",
+    "href": "/business/augusta-bay"
   },
   {
     "island": "exuma",
