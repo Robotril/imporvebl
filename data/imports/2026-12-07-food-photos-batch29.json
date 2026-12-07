@@ -1,0 +1,61 @@
+[
+ {
+  "name": "Anuk Restaurant and Lounge",
+  "categoryId": "restaurants",
+  "subcategories": [],
+  "description": "Latin American restaurant and lounge on West Bay Street at Cable Beach West.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Cable Beach",
+    "lat": 25.0745,
+    "lng": -77.42,
+    "address": "Cable Beach West, West Bay Street, Nassau"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "latin american",
+   "lounge",
+   "dinner"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party listing (OpenTable), checked 2026-12-07. Not yet confirmed with the business. Location pin approximate. Photo by Potcake."
+ },
+ {
+  "name": "Tropical Gyros",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "mediterranean"
+  ],
+  "description": "Mediterranean-style gyro restaurant in Nassau serving plates such as grilled salmon with rice, salad and plantain; delivery through local apps.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "services": [
+   "Takeout",
+   "Delivery"
+  ],
+  "tags": [
+   "gyros",
+   "mediterranean",
+   "takeout",
+   "delivery"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party listings (Discover Bahamas article, delivery partner page), checked 2026-12-07. Location not yet confirmed; pin approximate. Photo by Potcake."
+ }
+]

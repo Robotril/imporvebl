@@ -313,6 +313,51 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/bamboo-shack-chicken-fries.jpg",
+    "alt": "Chicken and fries from Bamboo Shack",
+    "w": 1046,
+    "h": 1315,
+    "credit": "Photo: Potcake",
+    "href": "/business/bamboo-shack-at-da-port"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/anuk-glazed-salmon.jpg",
+    "alt": "Glazed salmon with vegetables at Anuk",
+    "w": 691,
+    "h": 758,
+    "credit": "Photo: Potcake",
+    "href": "/business/anuk-restaurant-and-lounge"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/sushi-rokkan-bento.jpg",
+    "alt": "Bento box with tempura, salmon and rolls at Sushi Rokkan",
+    "w": 768,
+    "h": 779,
+    "credit": "Photo: Potcake",
+    "href": "/business/sushi-rokkan"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/tropical-gyros-salmon-plate.jpg",
+    "alt": "Salmon, rice, salad and plantain from Tropical Gyros",
+    "w": 714,
+    "h": 901,
+    "credit": "Photo: Potcake",
+    "href": "/business/tropical-gyros"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/oasis-lasagna.jpg",
+    "alt": "Lasagna at Oasis",
+    "w": 737,
+    "h": 716,
+    "credit": "Photo: Potcake",
+    "href": "/business/oasis-bar-and-bistro"
+  },
+  {
+    "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/pineapple-plant.jpg",
     "alt": "A pineapple ripening in a New Providence yard",
     "w": 1050,

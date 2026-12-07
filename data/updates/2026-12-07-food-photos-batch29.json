@@ -1,0 +1,54 @@
+[
+ {
+  "match": {
+   "name": "Bamboo Shack at da Port",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/bamboo-shack-chicken-fries.jpg",
+   "photoCredit": "Photo: Potcake. Chicken and fries."
+  }
+ },
+ {
+  "match": {
+   "name": "Sushi Rokkan",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/sushi-rokkan-bento.jpg",
+   "photoCredit": "Photo: Potcake. Bento box."
+  }
+ },
+ {
+  "match": {
+   "name": "Oasis Bar & Bistro",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/oasis-lasagna.jpg",
+   "photoCredit": "Photo: Potcake. Lasagna."
+  }
+ },
+ {
+  "match": {
+   "name": "Anuk Restaurant and Lounge",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/anuk-glazed-salmon.jpg",
+   "photoCredit": "Photo: Potcake. Glazed salmon.",
+   "longDescription": "You'll find Anuk Restaurant and Lounge, a restaurant, in Cable Beach, Nassau & Paradise Island. Latin American restaurant and lounge on West Bay Street at Cable Beach West. The address on record is Cable Beach West, West Bay Street, Nassau. Good to know: latin american, lounge, dinner. Many island restaurants take cash and cards, but smaller spots may prefer cash. This listing was compiled from public listings and hasn't been confirmed by the business yet. If it's yours, claim it to correct anything."
+  }
+ },
+ {
+  "match": {
+   "name": "Tropical Gyros",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/tropical-gyros-salmon-plate.jpg",
+   "photoCredit": "Photo: Potcake. Salmon plate.",
+   "longDescription": "Tropical Gyros is a restaurant in Nassau. Mediterranean-style gyro restaurant in Nassau serving plates such as grilled salmon with rice, salad and plantain; delivery through local apps. Services listed include Takeout and Delivery. Good to know: gyros, mediterranean, takeout, delivery. Many island restaurants take cash and cards, but smaller spots may prefer cash. This listing was compiled from public listings and hasn't been confirmed by the business yet. If it's yours, claim it to correct anything."
+  }
+ }
+]
