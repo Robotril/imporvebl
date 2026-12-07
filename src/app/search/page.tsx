@@ -9,6 +9,7 @@ import GoogleMap from "@/components/GoogleMap";
 import FilterForm from "@/components/FilterForm";
 import ResponsiveDetails from "@/components/ResponsiveDetails";
 import { Notice } from "@/components/ui";
+import SearchSummary from "@/components/SearchSummary";
 import { runSearch } from "@/lib/search/service";
 import type { SortKey } from "@/lib/search/engine";
 import { getAudience } from "@/lib/session";
@@ -228,6 +229,8 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
                   <Notice tone="warn">{n}</Notice>
                 </div>
               ))}
+
+              {q && res.results.length > 0 && page === 1 && <SearchSummary q={q} island={filters.island} />}
 
               {res.sponsored.length > 0 && (
                 <div className="mt-8" aria-label="Sponsored results">

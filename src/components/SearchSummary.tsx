@@ -1,0 +1,69 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+
+// The AI summary box above the results. Loads after the page so search stays fast;
+// shows nothing at all if there's no summary.
+type Ref = { n: number; name: string; slug: string };
+
+export default function SearchSummary({ q, island }: { q: string; island?: string }) {
+  const [state, setState] = useState<{ loading: boolean; text: string; refs: Ref[] }>({ loading: true, text: "", refs: [] });
+
+  useEffect(() => {
+    let live = true;
+    setState({ loading: true, text: "", refs: [] });
+    const p = new URLSearchParams({ q });
+    if (island) p.set("island", island);
+    fetch(`/api/summary?${p}`)
+      .then((r) => (r.ok ? r.json() : { text: "", refs: [] }))
+      .then((d) => live && setState({ loading: false, text: d.text ?? "", refs: d.refs ?? [] }))
+      .catch(() => live && setState({ loading: false, text: "", refs: [] }));
+    return () => {
+      live = false;
+    };
+  }, [q, island]);
+
+  if (!state.loading && !state.text) return null;
+
+  // Turn "[2]" markers into links to the listing.
+  const bySlug = new Map(state.refs.map((r) => [r.n, r]));
+  const parts = state.text.split(/(\[\d+\])/g).map((part, i) => {
+    const m = part.match(/^\[(\d+)\]$/);
+    const ref = m ? bySlug.get(Number(m[1])) : undefined;
+    if (m && ref) return null;
+    if (m) return null;
+    // Link the business name that precedes a marker.
+    const next = state.text.split(/(\[\d+\])/g)[i + 1]?.match(/^\[(\d+)\]$/);
+    const r = next ? bySlug.get(Number(next[1])) : undefined;
+    if (r && part.includes(r.name)) {
+      const at = part.lastIndexOf(r.name);
+      return (
+        <span key={i}>
+          {part.slice(0, at)}
+          <Link href={`/business/${r.slug}`} className="link font-medium">
+            {r.name}
+          </Link>
+          {part.slice(at + r.name.length)}
+        </span>
+      );
+    }
+    return <span key={i}>{part}</span>;
+  });
+
+  return (
+    <section aria-label="AI summary" className="mt-6 rounded-2xl bg-sand-2 px-5 py-4">
+      <p className="text-small font-semibold text-muted">AI summary</p>
+      {state.loading ? (
+        <div className="mt-2 space-y-2" aria-busy="true">
+          <div className="h-3 w-11/12 animate-pulse rounded bg-sand-3" />
+          <div className="h-3 w-4/5 animate-pulse rounded bg-sand-3" />
+        </div>
+      ) : (
+        <>
+          <p className="mt-1 text-[16px] leading-relaxed">{parts}</p>
+          <p className="mt-2 text-small text-muted">Written by AI from the results below. Check details with the business before you go.</p>
+        </>
+      )}
+    </section>
+  );
+}
