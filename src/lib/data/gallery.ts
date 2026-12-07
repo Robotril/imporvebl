@@ -358,6 +358,24 @@ export const gallery: GalleryItem[] = [
   },
   {
     "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/social-house-crispy-rice.jpg",
+    "alt": "Spicy crispy rice at Social House",
+    "w": 990,
+    "h": 500,
+    "credit": "Photo: Potcake",
+    "href": "/business/social-house"
+  },
+  {
+    "island": "nassau-paradise-island",
+    "src": "/photos/gallery/nassau/social-house-burger.jpg",
+    "alt": "Burger and fries at Social House",
+    "w": 1057,
+    "h": 693,
+    "credit": "Photo: Potcake",
+    "href": "/business/social-house"
+  },
+  {
+    "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/pineapple-plant.jpg",
     "alt": "A pineapple ripening in a New Providence yard",
     "w": 1050,

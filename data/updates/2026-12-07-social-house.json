@@ -1,0 +1,13 @@
+[
+ {
+  "match": {
+   "name": "Social House",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/social-house-crispy-rice.jpg",
+   "photoCredit": "Photo: Potcake. Spicy crispy rice.",
+   "phone": "+1 242-603-7646"
+  }
+ }
+]

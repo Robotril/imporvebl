@@ -53,6 +53,8 @@ G = [
     (N, "sushi-rokkan-bento.jpg", "Bento box with tempura, salmon and rolls at Sushi Rokkan", (0, 0.12, 1, 0.88), 0, [], "sushi-rokkan", None),
     (N, "tropical-gyros-salmon-plate.jpg", "Salmon, rice, salad and plantain from Tropical Gyros", (0, 0, 0.93, 0.88), 0, [], "tropical-gyros", None),
     (N, "oasis-lasagna.jpg", "Lasagna at Oasis", (0.02, 0.25, 0.98, 0.95), 0, [], "oasis-bar-and-bistro", None),
+    (N, "social-house-crispy-rice.jpg", "Spicy crispy rice at Social House", (0, 0.345, 0.88, 0.679), 0, [], "social-house", None),
+    (N, "social-house-burger.jpg", "Burger and fries at Social House", (0, 0.378, 0.94, 0.842), 0, [], "social-house", None),
     (N, "pineapple-plant.jpg", "A pineapple ripening in a New Providence yard", None, 0, [], None, None),
     (N, "lily-pond-garden.jpg", "Water lilies in a small garden pond", (0, 0, 1, 0.8), 0, [], None, None),
     (N, "island-queen-coconut-water.jpg", "Island Queen coconut water", None, 0, [], None, None),
