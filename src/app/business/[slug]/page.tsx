@@ -19,6 +19,8 @@ import { openState, formatTime } from "@/lib/search/hours";
 import { runSearch } from "@/lib/search/service";
 import { categoryById } from "@/lib/data/categories";
 import { islandById } from "@/lib/data/islands";
+import { gallery } from "@/lib/data/gallery";
+import IslandGallery from "@/components/IslandGallery";
 import { categoryName, DAY_NAMES, placeLine, priceLabel, searchHref, siteUrl, telHref } from "@/lib/format";
 
 type P = { params: Promise<{ slug: string }> };
@@ -280,6 +282,8 @@ export default async function BusinessPage({ params }: P) {
             )}
           </aside>
         </section>
+
+        <IslandGallery items={gallery.filter((g) => g.href === `/business/${l.slug}`)} island={l.name} title={`Photos of ${l.name}`} intro="Taken by Potcake on a visit." linkTiles={false} />
 
         <section className="bg-sand-2 py-20" aria-labelledby="reviews-h">
           <div className="frame grid gap-12 lg:grid-cols-12">
