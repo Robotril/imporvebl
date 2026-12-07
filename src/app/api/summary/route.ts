@@ -28,13 +28,13 @@ export async function GET(req: NextRequest) {
   const q = (p.get("q") ?? "").trim().slice(0, 120);
   const island = p.get("island") ?? undefined;
   if (q.length < 2) return NextResponse.json({ text: "" });
-  if (!process.env.ANTHROPIC_API_KEY) return NextResponse.json({ text: "" });
+  if (!process.env.ANTHROPIC_API_KEY) return NextResponse.json(p.get("debug") === "1" ? { text: "", why: "no key" } : { text: "" });
 
   // Shared edge cache (Cloudflare) keyed by the normalised query.
   const key = new Request(`https://cache.potcake/summary?q=${encodeURIComponent(q.toLowerCase())}&island=${island ?? ""}`);
   const cache = (globalThis as unknown as { caches?: { default?: Cache } }).caches?.default;
   const hit = cache ? await cache.match(key) : undefined;
-  if (hit) return new NextResponse(hit.body, { headers: { "content-type": "application/json", "x-summary-cache": "hit" } });
+  if (hit && p.get("debug") !== "1") return new NextResponse(hit.body, { headers: { "content-type": "application/json", "x-summary-cache": "hit" } });
 
   if (!rateLimit(`summary:${clientKey(req.headers)}`, 20, 60_000)) return NextResponse.json({ text: "" }, { status: 429 });
 
@@ -57,6 +57,7 @@ export async function GET(req: NextRequest) {
   });
 
   let text = "";
+  let why = "";
   try {
     const client = new Anthropic();
     const msg = await client.messages.create({
@@ -68,10 +69,13 @@ export async function GET(req: NextRequest) {
       messages: [{ role: "user", content: `Search: ${q}${island ? ` (island: ${island})` : ""}\n\nResults:\n\n${lines.join("\n\n")}` }],
     });
     if (msg.stop_reason !== "refusal") text = msg.content.map((b) => (b.type === "text" ? b.text : "")).join("").trim();
+    else why = "refusal";
+    if (!text && !why) why = `empty (${msg.stop_reason})`;
   } catch (e) {
-    console.error("summary failed", e instanceof Anthropic.APIError ? `${e.status} ${e.message}` : e);
-    return NextResponse.json({ text: "" });
+    why = e instanceof Anthropic.APIError ? `api ${e.status}: ${String(e.message).slice(0, 160)}` : `error: ${String(e).slice(0, 160)}`;
+    console.error("summary failed", why);
   }
+  if (!text) return NextResponse.json(p.get("debug") === "1" ? { text: "", why } : { text: "" });
 
   const refs = top.map((r, i) => ({ n: i + 1, name: r.listing.name, slug: r.listing.slug })).filter((r) => text.includes(`[${r.n}]`));
   const body: Summary = { text, refs };
