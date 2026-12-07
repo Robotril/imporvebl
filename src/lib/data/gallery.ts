@@ -314,11 +314,11 @@ export const gallery: GalleryItem[] = [
   {
     "island": "nassau-paradise-island",
     "src": "/photos/gallery/nassau/bamboo-shack-chicken-fries.jpg",
-    "alt": "Chicken and fries from Bamboo Shack",
+    "alt": "Chicken and fries from Bamboo Shack on Gladstone Road",
     "w": 1046,
     "h": 1315,
     "credit": "Photo: Potcake",
-    "href": "/business/bamboo-shack-at-da-port"
+    "href": "/business/bamboo-shack-gladstone-road"
   },
   {
     "island": "nassau-paradise-island",

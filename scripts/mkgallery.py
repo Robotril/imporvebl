@@ -48,7 +48,7 @@ G = [
     (N, "british-colonial-pool-beach.jpg", "The pools and beach at the British Colonial, with the harbour beyond", (0, 0.12, 1, 0.88), 0, [], "british-colonial-nassau", None),
     (N, "british-colonial-garden.jpg", "The gardens at the British Colonial", None, 0, [], "british-colonial-nassau", None),
     (N, "pasta-alfredo-vegetables.jpg", "Ribbon pasta in cream sauce with vegetables, Nassau", (0.05, 0.15, 0.95, 0.85), 0, [], None, None),
-    (N, "bamboo-shack-chicken-fries.jpg", "Chicken and fries from Bamboo Shack", (0.04, 0.08, 0.97, 0.98), 0, [], "bamboo-shack-at-da-port", None),
+    (N, "bamboo-shack-chicken-fries.jpg", "Chicken and fries from Bamboo Shack on Gladstone Road", (0.04, 0.08, 0.97, 0.98), 0, [], "bamboo-shack-gladstone-road", None),
     (N, "anuk-glazed-salmon.jpg", "Glazed salmon with vegetables at Anuk", (0.05, 0.18, 0.95, 0.92), 0, [], "anuk-restaurant-and-lounge", None),
     (N, "sushi-rokkan-bento.jpg", "Bento box with tempura, salmon and rolls at Sushi Rokkan", (0, 0.12, 1, 0.88), 0, [], "sushi-rokkan", None),
     (N, "tropical-gyros-salmon-plate.jpg", "Salmon, rice, salad and plantain from Tropical Gyros", (0, 0, 0.93, 0.88), 0, [], "tropical-gyros", None),

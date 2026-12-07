@@ -1,0 +1,23 @@
+[
+ {
+  "match": {
+   "name": "Bamboo Shack (Gladstone Road)",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/bamboo-shack-chicken-fries.jpg",
+   "photoCredit": "Photo: Potcake. Chicken and fries.",
+   "longDescription": "Bamboo Shack (Gladstone Road) is a restaurant located on Gladstone Road, Nassau & Paradise Island. Bamboo Shack branch on Gladstone Road, part of the local chain known for fried chicken and fries. The address on record is Gladstone Road, Nassau. Listed service: Takeout. Good to know: chicken, fries, fast food, takeout. Many island restaurants take cash and cards, but smaller spots may prefer cash."
+  }
+ },
+ {
+  "match": {
+   "name": "Bamboo Shack at da Port",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": null,
+   "photoCredit": null
+  }
+ }
+]
