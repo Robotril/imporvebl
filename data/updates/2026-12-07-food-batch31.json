@@ -1,0 +1,57 @@
+[
+ {
+  "match": {
+   "name": "Katsuya Baha Mar",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/katsuya-spicy-ramen.jpg",
+   "photoCredit": "Photo: Potcake. Spicy ramen.",
+   "longDescription": "Katsuya Baha Mar is a restaurant located in Cable Beach, Nassau & Paradise Island. Sushi and robata restaurant by chef Katsuya Uechi, with interiors by Philippe Starck, beside the Baha Mar casino. Dinner service. The address on record is 1 Baha Mar Blvd, Baha Mar, Nassau. Good to know: sushi, japanese, baha mar, dinner. Many island restaurants take cash and cards, but smaller spots may prefer cash. This listing is partly based on a visit and hasn't been confirmed by the business yet. If it's yours, claim it to correct anything."
+  }
+ },
+ {
+  "match": {
+   "name": "Namul Korean Restaurant",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/namul-sizzling-short-rib.jpg",
+   "photoCredit": "Photo: Potcake. Sizzling short rib.",
+   "longDescription": "Namul Korean Restaurant is a restaurant located in Old Fort Bay, Nassau & Paradise Island. Korean restaurant in Old Fort Bay Town Centre serving lunch and dinner; dishes include sizzling short rib, beef soup and calamari. The address on record is Old Fort Bay Town Centre B4, Unit 6, Windsor Field Road, Nassau. Good to know: korean, bbq, lunch, dinner. You can reach them by phone. Opening hours on the islands can change with the season, so it's worth calling before you head over. This listing is partly based on a visit and hasn't been confirmed by the business yet. If it's yours, claim it to correct anything."
+  }
+ },
+ {
+  "match": {
+   "name": "Taqueria Don Flamingo",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/don-flamingo-tacos.jpg",
+   "photoCredit": "Photo: Potcake. Tacos.",
+   "longDescription": "Taqueria Don Flamingo is a restaurant located in Nassau. Taqueria serving tacos such as birria, braised beef and fish with slaw. Good to know: tacos, mexican, birria, takeout. Many island restaurants take cash and cards, but smaller spots may prefer cash."
+  }
+ },
+ {
+  "match": {
+   "name": "People's Best Grill",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/peoples-best-grill-ribs-plate.jpg",
+   "photoCredit": "Photo: Potcake. Ribs plate.",
+   "longDescription": "People's Best Grill is a Bahamian restaurant located in Nassau. Grill serving takeout plates of barbecue ribs with sides such as mac and cheese, pasta salad and a roll. Good to know: bbq, ribs, takeout, mac and cheese. Local spots can sell out of popular dishes by late afternoon, so earlier is safer."
+  }
+ },
+ {
+  "match": {
+   "name": "Social House",
+   "islandId": "nassau-paradise-island"
+  },
+  "patch": {
+   "photo": "/photos/listings/social-house-crispy-rice.jpg",
+   "photoCredit": "Photo: Potcake. Spicy crispy rice.",
+   "phone": "+1 242-603-7646"
+  }
+ }
+]

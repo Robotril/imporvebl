@@ -1,0 +1,120 @@
+[
+ {
+  "name": "Katsuya Baha Mar",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "sushi",
+   "japanese"
+  ],
+  "description": "Sushi and robata restaurant by chef Katsuya Uechi, with interiors by Philippe Starck, beside the Baha Mar casino. Dinner service.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Cable Beach",
+    "lat": 25.076,
+    "lng": -77.409,
+    "address": "1 Baha Mar Blvd, Baha Mar, Nassau"
+   }
+  ],
+  "services": [],
+  "tags": [
+   "sushi",
+   "japanese",
+   "baha mar",
+   "dinner"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party listings (OpenTable, Nassau Paradise Island tourism), checked 2026-12-07. Not yet confirmed with the business. Photo by Potcake."
+ },
+ {
+  "name": "Namul Korean Restaurant",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "korean"
+  ],
+  "description": "Korean restaurant in Old Fort Bay Town Centre serving lunch and dinner; dishes include sizzling short rib, beef soup and calamari.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Old Fort Bay",
+    "lat": 25.031,
+    "lng": -77.518,
+    "address": "Old Fort Bay Town Centre B4, Unit 6, Windsor Field Road, Nassau"
+   }
+  ],
+  "phone": "+1 242-377-0044",
+  "services": [],
+  "tags": [
+   "korean",
+   "bbq",
+   "lunch",
+   "dinner"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Third-party listing (OpenTable), checked 2026-12-07. Not yet confirmed with the business. Photo by Potcake."
+ },
+ {
+  "name": "Taqueria Don Flamingo",
+  "categoryId": "restaurants",
+  "subcategories": [
+   "mexican"
+  ],
+  "description": "Taqueria serving tacos such as birria, braised beef and fish with slaw.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "services": [],
+  "tags": [
+   "tacos",
+   "mexican",
+   "birria",
+   "takeout"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Visited by Potcake, checked 2026-12-07. Address not yet confirmed; location pin approximate. Photo by Potcake."
+ },
+ {
+  "name": "People's Best Grill",
+  "categoryId": "bahamian-food",
+  "subcategories": [],
+  "description": "Grill serving takeout plates of barbecue ribs with sides such as mac and cheese, pasta salad and a roll.",
+  "locations": [
+   {
+    "id": "1",
+    "islandId": "nassau-paradise-island",
+    "settlement": "Nassau",
+    "lat": 25.06,
+    "lng": -77.345
+   }
+  ],
+  "services": [],
+  "tags": [
+   "bbq",
+   "ribs",
+   "takeout",
+   "mac and cheese"
+  ],
+  "mobile": false,
+  "servesIslands": [
+   "nassau-paradise-island"
+  ],
+  "source": "Visited by Potcake, checked 2026-12-07. Address not yet confirmed; location pin approximate. Photo by Potcake."
+ }
+]
