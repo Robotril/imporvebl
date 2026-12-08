@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { getSession } from "@/lib/session";
 import MobileNav from "./MobileNav";
-import { PaletteButton } from "./CommandPalette";
 
 export const NAV = [
   { href: "/businesses", label: "Categories" },
@@ -29,18 +28,17 @@ export default async function SiteHeader({ tone = "light" }: { tone?: "dark" | "
     <header className={`${dark ? "bg-ocean text-ink" : "bg-sand text-ink"} relative z-30`}>
       <div className="frame flex h-[72px] items-center justify-between gap-6">
         <Wordmark tone={dark ? "dark" : "light"} />
-        <nav aria-label="Main" className="hidden items-center gap-7 text-[16px] font-medium lg:flex">
-          {NAV.map((n) => (
-            <Link key={n.href} href={n.href} className={`transition-colors ${dark ? "hover:text-bank-2" : "hover:text-bank-ink"}`}>
-              {n.label}
+        <div className="hidden items-center gap-7 lg:flex">
+          <nav aria-label="Main" className="flex items-center gap-7 text-[16px] font-medium">
+            {NAV.map((n) => (
+              <Link key={n.href} href={n.href} className={`transition-colors ${dark ? "hover:text-bank-2" : "hover:text-bank-ink"}`}>
+                {n.label}
+              </Link>
+            ))}
+            <Link href={account.href} className={`transition-colors ${dark ? "hover:text-bank-2" : "hover:text-bank-ink"}`}>
+              {account.label}
             </Link>
-          ))}
-        </nav>
-        <div className="hidden items-center gap-5 lg:flex">
-          <PaletteButton />
-          <Link href={account.href} className={`text-[16px] font-medium ${dark ? "hover:text-bank-2" : "hover:text-bank-ink"}`}>
-            {account.label}
-          </Link>
+          </nav>
           <Link href="/list-your-business" className={`btn ${dark ? "btn-primary" : "btn-dark"} min-h-[42px] text-[15px]`}>
             List Your Business
           </Link>
