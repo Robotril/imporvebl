@@ -3,8 +3,10 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 // The Potcake summary (AI) box above the results. Loads after the page so search stays fast;
-// shows nothing at all if there's no summary.
+// always shows a reply, even for unclear searches or when the AI is unavailable.
 type Ref = { n: number; name: string; slug: string };
+// Shown if the summary can't be loaded at all, so the box always says something.
+const OFFLINE = "I couldn't put a summary together just now. Have a look at the results below, or try your search again in a moment.";
 
 export default function SearchSummary({ q, island }: { q: string; island?: string }) {
   const [state, setState] = useState<{ loading: boolean; text: string; joke: string; refs: Ref[] }>({ loading: true, text: "", joke: "", refs: [] });
@@ -15,15 +17,13 @@ export default function SearchSummary({ q, island }: { q: string; island?: strin
     const p = new URLSearchParams({ q });
     if (island) p.set("island", island);
     fetch(`/api/summary?${p}`)
-      .then((r) => (r.ok ? r.json() : { text: "", refs: [] }))
-      .then((d) => live && setState({ loading: false, text: d.text ?? "", joke: d.joke ?? "", refs: d.refs ?? [] }))
-      .catch(() => live && setState({ loading: false, text: "", joke: "", refs: [] }));
+      .then((r): Promise<{ text?: string; joke?: string; refs?: Ref[] }> => (r.ok ? r.json() : Promise.resolve({})))
+      .catch((): { text?: string; joke?: string; refs?: Ref[] } => ({}))
+      .then((d) => live && setState({ loading: false, text: d.text || OFFLINE, joke: d.text ? (d.joke ?? "") : "", refs: d.refs ?? [] }));
     return () => {
       live = false;
     };
   }, [q, island]);
-
-  if (!state.loading && !state.text) return null;
 
   // Turn "[2]" markers into links to the listing.
   const bySlug = new Map(state.refs.map((r) => [r.n, r]));

@@ -230,7 +230,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
                 </div>
               ))}
 
-              {q && res.results.length > 0 && page === 1 && <SearchSummary q={q} island={filters.island} />}
+              {q && page === 1 && <SearchSummary q={q} island={filters.island} />}
 
               {res.sponsored.length > 0 && (
                 <div className="mt-8" aria-label="Sponsored results">
