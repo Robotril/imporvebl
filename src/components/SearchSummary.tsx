@@ -2,22 +2,22 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
-// The AI summary box above the results. Loads after the page so search stays fast;
+// The Potcake summary (AI) box above the results. Loads after the page so search stays fast;
 // shows nothing at all if there's no summary.
 type Ref = { n: number; name: string; slug: string };
 
 export default function SearchSummary({ q, island }: { q: string; island?: string }) {
-  const [state, setState] = useState<{ loading: boolean; text: string; refs: Ref[] }>({ loading: true, text: "", refs: [] });
+  const [state, setState] = useState<{ loading: boolean; text: string; joke: string; refs: Ref[] }>({ loading: true, text: "", joke: "", refs: [] });
 
   useEffect(() => {
     let live = true;
-    setState({ loading: true, text: "", refs: [] });
+    setState({ loading: true, text: "", joke: "", refs: [] });
     const p = new URLSearchParams({ q });
     if (island) p.set("island", island);
     fetch(`/api/summary?${p}`)
       .then((r) => (r.ok ? r.json() : { text: "", refs: [] }))
-      .then((d) => live && setState({ loading: false, text: d.text ?? "", refs: d.refs ?? [] }))
-      .catch(() => live && setState({ loading: false, text: "", refs: [] }));
+      .then((d) => live && setState({ loading: false, text: d.text ?? "", joke: d.joke ?? "", refs: d.refs ?? [] }))
+      .catch(() => live && setState({ loading: false, text: "", joke: "", refs: [] }));
     return () => {
       live = false;
     };
@@ -51,8 +51,8 @@ export default function SearchSummary({ q, island }: { q: string; island?: strin
   });
 
   return (
-    <section aria-label="AI summary" className="mt-6 rounded-2xl bg-sand-2 px-5 py-4">
-      <p className="text-small font-semibold text-muted">AI summary</p>
+    <section aria-label="Potcake summary" className="mt-6 rounded-2xl bg-sand-2 px-5 py-4">
+      <p className="text-small font-semibold text-muted">Potcake summary</p>
       {state.loading ? (
         <div className="mt-2 space-y-2" aria-busy="true">
           <div className="h-3 w-11/12 animate-pulse rounded bg-sand-3" />
@@ -61,6 +61,7 @@ export default function SearchSummary({ q, island }: { q: string; island?: strin
       ) : (
         <>
           <p className="mt-1 text-[16px] leading-relaxed">{parts}</p>
+          {state.joke && <p className="mt-2 text-[15px] italic">🐾 {state.joke}</p>}
           <p className="mt-2 text-small text-muted">Written by AI from the results below. Check details with the business before you go.</p>
         </>
       )}
